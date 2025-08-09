@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { BookOpen, CheckCircle, GraduationCap } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
+import { ThemeToggle } from './theme-toggle';
 
 const navLinks = [
   { href: '/lessons', label: 'Lessons', icon: BookOpen },
@@ -20,7 +21,7 @@ export default function Header() {
           <GraduationCap className="h-6 w-6 text-primary" />
           <span className="font-bold">EngExplorer</span>
         </Link>
-        <nav className="flex items-center space-x-6 text-sm font-medium">
+        <nav className="flex flex-1 items-center space-x-6 text-sm font-medium">
           {navLinks.map(({ href, label, icon: Icon }) => (
             <Link
               key={href}
@@ -35,6 +36,7 @@ export default function Header() {
             </Link>
           ))}
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );
