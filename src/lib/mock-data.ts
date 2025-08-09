@@ -613,6 +613,166 @@ export const mockLessons: Lesson[] = [
       },
     ],
   },
+  {
+    id: 'unit-5',
+    unit: 'Unit 5',
+    title: 'Young Role Models',
+    grammar: [
+      {
+        rule: 'Past Simple',
+        rule_ar: 'الماضي البسيط',
+        examples: [
+          { en: 'She won the competition last year.', ar: 'فازت في المسابقة العام الماضي.' },
+          { en: 'They visited the museum yesterday.', ar: 'زاروا المتحف أمس.' },
+          { en: 'He worked hard to achieve his goal.', ar: 'عمل بجد لتحقيق هدفه.' },
+          { en: 'I watched a documentary about famous scientists.', ar: 'شاهدت فيلمًا وثائقيًا عن العلماء المشهورين.' },
+        ],
+      },
+      {
+        rule: 'Present Perfect',
+        rule_ar: 'المضارع التام',
+        examples: [
+          { en: 'She has written three books.', ar: 'لقد كتبت ثلاثة كتب.' },
+          { en: 'I have met many inspiring people.', ar: 'لقد قابلت الكثير من الأشخاص الملهمين.' },
+          { en: 'They have won several awards.', ar: 'لقد فازوا بعدة جوائز.' },
+          { en: 'He has travelled to many countries.', ar: 'لقد سافر إلى العديد من الدول.' },
+        ],
+      },
+      {
+        rule: 'Past Simple vs Present Perfect',
+        rule_ar: 'الماضي البسيط مقابل المضارع التام',
+        examples: [
+          {
+            en: 'I met her in 2019. (Past Simple - specific time)',
+            ar: 'قابلتها في عام 2019. (ماضي بسيط - وقت محدد)',
+          },
+          {
+            en: 'I have met her before. (Present Perfect - no specific time)',
+            ar: 'لقد قابلتها من قبل. (مضارع تام - بدون وقت محدد)',
+          },
+          { en: 'He visited Cairo last summer. (Past Simple)', ar: 'زار القاهرة الصيف الماضي. (ماضي بسيط)' },
+          {
+            en: 'He has visited Cairo many times. (Present Perfect)',
+            ar: 'لقد زار القاهرة مرات عديدة. (مضارع تام)',
+          },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'role model', ar: 'قدوة' },
+      { en: 'achievement', ar: 'إنجاز' },
+      { en: 'award', ar: 'جائزة' },
+      { en: 'charity work', ar: 'عمل خيري' },
+      { en: 'success', ar: 'نجاح' },
+      { en: 'inspiration', ar: 'إلهام' },
+      { en: 'competition', ar: 'مسابقة' },
+      { en: 'winner', ar: 'فائز' },
+      { en: 'to achieve', ar: 'يحقق' },
+      { en: 'to inspire', ar: 'يلهم' },
+      { en: 'goal', ar: 'هدف' },
+      { en: 'effort', ar: 'جهد' },
+      { en: 'famous', ar: 'مشهور' },
+      { en: 'hard-working', ar: 'مجتهد' },
+      { en: 'talented', ar: 'موهوب' },
+    ],
+    quizzes: [
+      {
+        question: 'She ____ the competition last year.',
+        options: ['win', 'won', 'wins', 'winning'],
+        answer: 'won',
+      },
+      {
+        question: 'They ____ the museum yesterday.',
+        options: ['visit', 'visited', 'visiting', 'visits'],
+        answer: 'visited',
+      },
+      {
+        question: 'He ____ hard to achieve his goal.',
+        options: ['work', 'worked', 'works', 'working'],
+        answer: 'worked',
+      },
+      {
+        question: 'I ____ a documentary about famous scientists.',
+        options: ['watch', 'watched', 'watching', 'watches'],
+        answer: 'watched',
+      },
+      {
+        question: 'She ____ three books.',
+        options: ['has written', 'wrote', 'writes', 'writing'],
+        answer: 'has written',
+      },
+      {
+        question: 'I ____ many inspiring people.',
+        options: ['have met', 'met', 'meets', 'meeting'],
+        answer: 'have met',
+      },
+      {
+        question: 'They ____ several awards.',
+        options: ['have won', 'won', 'wins', 'winning'],
+        answer: 'have won',
+      },
+      {
+        question: 'He ____ to many countries.',
+        options: ['has travelled', 'travelled', 'travels', 'travelling'],
+        answer: 'has travelled',
+      },
+      {
+        question: 'I ____ her in 2019.',
+        options: ['met', 'meet', 'have met', 'meeting'],
+        answer: 'met',
+      },
+      {
+        question: 'He ____ Cairo many times.',
+        options: ['has visited', 'visited', 'visits', 'visiting'],
+        answer: 'has visited',
+      },
+      {
+        question: 'A person we admire and want to be like is a ____.',
+        options: ['goal', 'role model', 'winner', 'talent'],
+        answer: 'role model',
+      },
+      {
+        question: 'Something you get for doing something good is an ____.',
+        options: ['award', 'goal', 'effort', 'achievement'],
+        answer: 'award',
+      },
+      {
+        question: 'Helping poor people without expecting money is ____.',
+        options: ['charity work', 'competition', 'success', 'goal'],
+        answer: 'charity work',
+      },
+      {
+        question: 'The act of reaching something you want is an ____.',
+        options: ['award', 'goal', 'achievement', 'winner'],
+        answer: 'achievement',
+      },
+      {
+        question: 'When you feel motivated by someone, they give you ____.',
+        options: ['effort', 'goal', 'inspiration', 'talent'],
+        answer: 'inspiration',
+      },
+      {
+        question: 'A person who gets first place in a contest is a ____.',
+        options: ['winner', 'role model', 'goal', 'effort'],
+        answer: 'winner',
+      },
+      {
+        question: 'He is very ____. He always works hard.',
+        options: ['hard-working', 'famous', 'talented', 'successful'],
+        answer: 'hard-working',
+      },
+      {
+        question: 'She is very ____. She can sing and play the piano well.',
+        options: ['talented', 'famous', 'hard-working', 'successful'],
+        answer: 'talented',
+      },
+      {
+        question: 'He ____ an award for his charity work.',
+        options: ['won', 'win', 'wins', 'winning'],
+        answer: 'won',
+      },
+    ],
+  },
 ];
 
     
