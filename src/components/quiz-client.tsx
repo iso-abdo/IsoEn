@@ -1,6 +1,6 @@
 'use client';
 
-import type { Quiz } from '@/types';
+import type { Question } from '@/types';
 import { useState } from 'react';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -11,12 +11,16 @@ import { CheckCircle, XCircle, RefreshCw } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 interface QuizClientProps {
-  quiz: Quiz;
+  quiz: {
+    id: string;
+    title: string;
+    questions: Question[];
+  };
 }
 
 export default function QuizClient({ quiz }: QuizClientProps) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
-  const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number>>({});
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<number, string>>({});
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const currentQuestion = quiz.questions[currentQuestionIndex];
@@ -40,7 +44,7 @@ export default function QuizClient({ quiz }: QuizClientProps) {
 
   const score =
     Object.values(selectedAnswers).reduce((correct, answer, index) => {
-      if (answer === quiz.questions[index].correctIndex) {
+      if (answer === quiz.questions[index].answer) {
         return correct + 1;
       }
       return correct;
@@ -61,11 +65,10 @@ export default function QuizClient({ quiz }: QuizClientProps) {
           <div className="space-y-4">
             {quiz.questions.map((q, index) => {
               const userAnswer = selectedAnswers[index];
-              const isCorrect = userAnswer === q.correctIndex;
+              const isCorrect = userAnswer === q.answer;
               return (
                 <div key={index} className="border p-4 rounded-md">
-                  <p className="font-medium">{q.question_en}</p>
-                  <p className="font-arabic text-muted-foreground">{q.question_ar}</p>
+                  <p className="font-medium">{q.question}</p>
                   <div className="mt-2 flex items-center gap-2">
                     {isCorrect ? (
                       <CheckCircle className="h-5 w-5 text-green-500" />
@@ -73,12 +76,12 @@ export default function QuizClient({ quiz }: QuizClientProps) {
                       <XCircle className="h-5 w-5 text-red-500" />
                     )}
                     <p className={cn(isCorrect ? 'text-green-500' : 'text-red-500')}>
-                      Your answer: {q.options[userAnswer]?.en ?? 'Not answered'}
+                      Your answer: {userAnswer ?? 'Not answered'}
                     </p>
                   </div>
                   {!isCorrect && (
                     <p className="text-sm text-green-600">
-                      Correct answer: {q.options[q.correctIndex].en}
+                      Correct answer: {q.answer}
                     </p>
                   )}
                 </div>
@@ -102,25 +105,23 @@ export default function QuizClient({ quiz }: QuizClientProps) {
         <CardTitle className="text-lg">
           Question {currentQuestionIndex + 1} of {quiz.questions.length}
         </CardTitle>
-        <p className="font-medium text-xl">{currentQuestion.question_en}</p>
-        <p className="font-arabic text-muted-foreground text-lg">{currentQuestion.question_ar}</p>
+        <p className="font-medium text-xl">{currentQuestion.question}</p>
       </CardHeader>
       <CardContent>
         <RadioGroup
-          value={selectedAnswers[currentQuestionIndex]?.toString()}
+          value={selectedAnswers[currentQuestionIndex]}
           onValueChange={(value) =>
             setSelectedAnswers({
               ...selectedAnswers,
-              [currentQuestionIndex]: parseInt(value),
+              [currentQuestionIndex]: value,
             })
           }
         >
           {currentQuestion.options.map((option, index) => (
             <div key={index} className="flex items-center space-x-2 p-3 border rounded-md has-[:checked]:bg-accent">
-              <RadioGroupItem value={index.toString()} id={`option-${index}`} />
+              <RadioGroupItem value={option} id={`option-${index}`} />
               <Label htmlFor={`option-${index}`} className="flex-1 cursor-pointer">
-                <span className="block">{option.en}</span>
-                <span className="block font-arabic text-muted-foreground" dir="rtl">{option.ar}</span>
+                <span className="block">{option}</span>
               </Label>
             </div>
           ))}

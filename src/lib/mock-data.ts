@@ -1,115 +1,160 @@
-import type { Lesson, Quiz } from '@/types';
+import type { Lesson } from '@/types';
 
 export const mockLessons: Lesson[] = [
   {
-    id: '1',
+    id: 'unit-1',
     unit: 'Unit 1',
-    title_en: 'Greetings and Introductions',
-    title_ar: 'التحيات والتعارف',
-    content_en:
-      'This lesson covers common phrases used for greetings and introductions in English. You will learn how to say hello, ask someone their name, and introduce yourself.',
-    content_ar:
-      'يغطي هذا الدرس العبارات الشائعة المستخدمة في التحيات والتعارف باللغة الإنجليزية. ستتعلم كيف تقول مرحباً، وتسأل شخصاً عن اسمه، وتقدم نفسك.',
-    examples: [
-      { en: 'Hello', ar: 'مرحباً', type: 'word' },
-      { en: 'What is your name?', ar: 'ما اسمك؟', type: 'sentence' },
-      { en: 'My name is John.', ar: 'اسمي جون.', type: 'sentence' },
-      { en: 'Goodbye', ar: 'وداعاً', type: 'word' },
-    ],
-  },
-  {
-    id: '2',
-    unit: 'Unit 1',
-    title_en: 'Talking About Family',
-    title_ar: 'التحدث عن العائلة',
-    content_en: 'Learn vocabulary related to family members and how to describe your family.',
-    content_ar: 'تعلم المفردات المتعلقة بأفراد الأسرة وكيفية وصف عائلتك.',
-    examples: [
-      { en: 'Father', ar: 'أب', type: 'word' },
-      { en: 'Mother', ar: 'أم', type: 'word' },
-      { en: 'This is my sister.', ar: 'هذه أختي.', type: 'sentence' },
-      { en: 'I have two brothers.', ar: 'لدي أخوين.', type: 'sentence' },
-    ],
-  },
-  {
-    id: '3',
-    unit: 'Unit 2',
-    title_en: 'Numbers and Counting',
-    title_ar: 'الأرقام والعد',
-    content_en: 'Learn how to count from 1 to 100 and use numbers in sentences.',
-    content_ar: 'تعلم كيفية العد من 1 إلى 100 واستخدام الأرقام في الجمل.',
-    examples: [
-        { en: 'One', ar: 'واحد', type: 'word' },
-        { en: 'Ten', ar: 'عشرة', type: 'word' },
-        { en: 'I have three books.', ar: 'لدي ثلاثة كتب.', type: 'sentence' },
-    ]
-  }
-];
-
-export const mockQuizzes: Quiz[] = [
-  {
-    id: 'unit1',
-    unit: 'Unit 1: Greetings',
-    title_en: 'Quiz on Greetings',
-    title_ar: 'اختبار في التحيات',
-    questions: [
+    title: 'Around Town',
+    grammar: [
       {
-        question_en: "How do you say 'Hello' in Arabic?",
-        question_ar: "كيف تقول 'Hello' باللغة العربية؟",
-        options: [
-          { en: 'Shukran', ar: 'شكراً' },
-          { en: 'Marhaban', ar: 'مرحباً' },
-          { en: "Ma'a as-salama", ar: 'مع السلامة' },
+        rule: 'Present Simple for scheduled events',
+        rule_ar: 'المضارع البسيط للأحداث المجدولة',
+        examples: [
+          { en: 'The train leaves at 8:20.', ar: 'يغادر القطار في الساعة 8:20.' },
+          { en: 'The museum opens at 9 am.', ar: 'يفتح المتحف في الساعة 9 صباحًا.' },
+          { en: 'The film starts at nine o\'clock.', ar: 'يبدأ الفيلم في الساعة التاسعة.' },
+          { en: 'The library closes at 5 pm.', ar: 'تغلق المكتبة الساعة 5 مساءً.' },
         ],
-        correctIndex: 1,
       },
       {
-        question_en: "What does 'What is your name?' mean in Arabic?",
-        question_ar: "ما معنى 'What is your name?' باللغة العربية؟",
-        options: [
-          { en: 'Kayfa haluk?', ar: 'كيف حالك؟' },
-          { en: 'Kam umruk?', ar: 'كم عمرك؟' },
-          { en: 'Ma ismuk?', ar: 'ما اسمك؟' },
+        rule: 'Prepositions of time',
+        rule_ar: 'حروف الجر الخاصة بالوقت',
+        examples: [
+          { en: 'I have tennis lessons at 9 am.', ar: 'لديّ دروس تنس في الساعة 9 صباحًا.' },
+          { en: 'We go to the park on Saturday mornings.', ar: 'نذهب إلى الحديقة صباح أيام السبت.' },
+          { en: 'The shop is closed on Fridays.', ar: 'المتجر مغلق أيام الجمعة.' },
+          { en: 'They visit their grandparents in the afternoon.', ar: 'يزورون أجدادهم بعد الظهر.' },
         ],
-        correctIndex: 2,
       },
-       {
-        question_en: "Which of these is a family member?",
-        question_ar: "أي من هؤلاء هو فرد من أفراد العائلة؟",
-        options: [
-          { en: 'Friend', ar: 'صديق' },
-          { en: 'Brother', ar: 'أخ' },
-          { en: 'Teacher', ar: 'معلم' },
+      {
+        rule: 'Prepositions of place',
+        rule_ar: 'حروف الجر الخاصة بالمكان',
+        examples: [
+          { en: 'The museum is next to the library.', ar: 'المتحف بجوار المكتبة.' },
+          { en: 'The bank is opposite the station.', ar: 'البنك مقابل المحطة.' },
+          { en: 'The market is between the restaurant and the park.', ar: 'السوق بين المطعم والحديقة.' },
+          { en: 'The aquarium is on the corner of the street.', ar: 'حوض الأسماك في زاوية الشارع.' },
         ],
-        correctIndex: 1,
       },
     ],
-  },
-  {
-    id: 'unit2',
-    unit: 'Unit 2: Family',
-    title_en: 'Quiz on Family Members',
-    title_ar: 'اختبار في أفراد العائلة',
-    questions: [
+    vocabulary: [
+      { en: 'museum', ar: 'متحف' },
+      { en: 'aquarium', ar: 'حوض أسماك' },
+      { en: 'botanical garden', ar: 'حديقة نباتية' },
+      { en: 'station', ar: 'محطة' },
+      { en: 'platform', ar: 'رصيف القطار' },
+      { en: 'tram', ar: 'ترام' },
+      { en: 'ferry', ar: 'عبّارة' },
+      { en: 'market', ar: 'سوق' },
+      { en: 'restaurant', ar: 'مطعم' },
+      { en: 'straight on', ar: 'امشِ للأمام' },
+      { en: 'turn left', ar: 'انعطف يسارًا' },
+      { en: 'turn right', ar: 'انعطف يمينًا' },
+      { en: 'go past', ar: 'تجاوز' },
+      { en: 'between', ar: 'بين' },
+      { en: 'opposite', ar: 'مقابل' },
+      { en: 'next to', ar: 'بجوار' },
+    ],
+    quizzes: [
       {
-        question_en: "The word for 'Mother' in Arabic is:",
-        question_ar: "كلمة 'Mother' باللغة العربية هي:",
-        options: [
-          { en: 'Ab', ar: 'أب' },
-          { en: 'Umm', ar: 'أم' },
-          { en: 'Ukht', ar: 'أخت' },
-        ],
-        correctIndex: 1,
+        question: 'The museum ____ at 9 am.',
+        options: ['open', 'opens', 'opening', 'opened'],
+        answer: 'opens',
       },
       {
-        question_en: "How do you say 'I have one sister'?",
-        question_ar: "كيف تقول 'I have one sister'؟",
-        options: [
-          { en: 'Indi akh wahid', ar: 'عندي أخ واحد' },
-          { en: 'Indi ab wahid', ar: 'عندي أب واحد' },
-          { en: 'Indi ukht wahida', ar: 'عندي أخت واحدة' },
-        ],
-        correctIndex: 2,
+        question: 'The bank is ____ the station.',
+        options: ['next to', 'opposite', 'between', 'on'],
+        answer: 'opposite',
+      },
+      {
+        question: 'We have English ____ 10 am on Thursdays.',
+        options: ['on', 'in', 'at', 'by'],
+        answer: 'at',
+      },
+      {
+        question: 'I often go to Lake Timsah ____ Friday afternoons.',
+        options: ['at', 'in', 'on', 'by'],
+        answer: 'on',
+      },
+      {
+        question: 'A: How do I get to the aquarium? — B: Go ____ and turn left.',
+        options: ['past', 'straight on', 'between', 'opposite'],
+        answer: 'straight on',
+      },
+      {
+        question: 'The market is ____ the restaurant and the park.',
+        options: ['between', 'opposite', 'next to', 'at'],
+        answer: 'between',
+      },
+      {
+        question: 'The library ____ at 8:30 in the morning.',
+        options: ['open', 'opens', 'opening', 'opened'],
+        answer: 'opens',
+      },
+      {
+        question: 'The film ____ at nine o’clock.',
+        options: ['start', 'starts', 'starting', 'started'],
+        answer: 'starts',
+      },
+      {
+        question: 'The train leaves ____ 8:20.',
+        options: ['on', 'in', 'at', 'by'],
+        answer: 'at',
+      },
+      {
+        question: 'The shop is closed ____ Fridays.',
+        options: ['on', 'in', 'at', 'by'],
+        answer: 'on',
+      },
+      {
+        question: 'Which is a means of transport?',
+        options: ['tram', 'market', 'museum', 'garden'],
+        answer: 'tram',
+      },
+      {
+        question: 'Go straight on and then ____ right.',
+        options: ['turn', 'go', 'move', 'run'],
+        answer: 'turn',
+      },
+      {
+        question: 'The aquarium is ____ the corner.',
+        options: ['in', 'at', 'on', 'over'],
+        answer: 'on',
+      },
+      {
+        question: 'They visit their grandparents ____ the afternoon.',
+        options: ['on', 'in', 'at', 'by'],
+        answer: 'in',
+      },
+      {
+        question: 'The platform for the train to Alexandria is number ____.',
+        options: ['seven', 'three', 'five', 'eight'],
+        answer: 'seven',
+      },
+      {
+        question: 'The botanical garden is full of ____.',
+        options: ['books', 'plants', 'cars', 'fish'],
+        answer: 'plants',
+      },
+      {
+        question: 'Which preposition is correct? \'The bank is ____ the library.\'',
+        options: ['opposite', 'between', 'on', 'under'],
+        answer: 'opposite',
+      },
+      {
+        question: 'The library is ____ the cafe and the aquarium.',
+        options: ['between', 'next to', 'opposite', 'on'],
+        answer: 'between',
+      },
+      {
+        question: 'The train to Luxor ____ at platform 5.',
+        options: ['arrives', 'leave', 'leaves', 'arrive'],
+        answer: 'leaves',
+      },
+      {
+        question: 'You should go ____ the park to get to the station.',
+        options: ['past', 'in', 'at', 'between'],
+        answer: 'past',
       },
     ],
   },

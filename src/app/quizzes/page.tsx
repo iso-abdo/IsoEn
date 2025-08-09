@@ -1,11 +1,11 @@
-import { mockQuizzes } from '@/lib/mock-data';
+import { mockLessons } from '@/lib/mock-data';
 import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 
 export default function QuizzesPage() {
-  const quizzes = mockQuizzes;
+  const quizzes = mockLessons.filter(lesson => lesson.quizzes && lesson.quizzes.length > 0);
 
   return (
     <div className="container mx-auto px-4 py-12">
@@ -19,15 +19,15 @@ export default function QuizzesPage() {
       </div>
 
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {quizzes.map((quiz) => (
-          <Card key={quiz.id} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
+        {quizzes.map((quizLesson) => (
+          <Card key={quizLesson.id} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
-              <CardTitle className="text-xl font-headline">{quiz.title_en}</CardTitle>
-              <CardDescription className="font-arabic text-lg">{quiz.title_ar}</CardDescription>
+              <CardTitle className="text-xl font-headline">{quizLesson.unit} Quiz</CardTitle>
+              <CardDescription className="text-lg">{quizLesson.title}</CardDescription>
             </CardHeader>
             <CardFooter className="mt-auto">
               <Button asChild className="w-full">
-                <Link href={`/quizzes/${quiz.id}`}>
+                <Link href={`/quizzes/${quizLesson.id}`}>
                   Start Quiz <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
