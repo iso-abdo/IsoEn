@@ -461,4 +461,158 @@ export const mockLessons: Lesson[] = [
       },
     ],
   },
+  {
+    id: 'unit-4',
+    unit: 'Unit 4',
+    title: 'Have You Ever Travelled by Plane?',
+    grammar: [
+      {
+        rule: 'Present Perfect with Ever / Never',
+        rule_ar: 'المضارع التام مع Ever و Never',
+        examples: [
+          { en: 'Have you ever travelled by plane?', ar: 'هل سافرت من قبل بالطائرة؟' },
+          { en: 'I have never visited Luxor.', ar: 'لم أزر الأقصر من قبل.' },
+          { en: 'Has she ever eaten sushi?', ar: 'هل أكلت السوشي من قبل؟' },
+          { en: 'They have never been to Italy.', ar: 'لم يذهبوا إلى إيطاليا من قبل.' },
+        ],
+      },
+      {
+        rule: 'Present Perfect for life experiences',
+        rule_ar: 'المضارع التام للتحدث عن التجارب الحياتية',
+        examples: [
+          { en: 'I have climbed the pyramids.', ar: 'لقد تسلقت الأهرامات.' },
+          { en: 'He has visited the Egyptian Museum.', ar: 'لقد زار المتحف المصري.' },
+          { en: 'We have travelled to Aswan twice.', ar: 'لقد سافرنا إلى أسوان مرتين.' },
+          { en: 'She has seen that film before.', ar: 'لقد شاهدت ذلك الفيلم من قبل.' },
+        ],
+      },
+      {
+        rule: 'Difference between Past Simple and Present Perfect',
+        rule_ar: 'الفرق بين الماضي البسيط والمضارع التام',
+        examples: [
+          { en: 'I visited Alexandria last year. (Past Simple - specific time)', ar: 'زرت الإسكندرية العام الماضي. (ماضي بسيط - وقت محدد)' },
+          { en: 'I have visited Alexandria. (Present Perfect - no specific time)', ar: 'لقد زرت الإسكندرية. (مضارع تام - بدون وقت محدد)' },
+          { en: 'She saw the film yesterday. (Past Simple)', ar: 'شاهدت الفيلم أمس. (ماضي بسيط)' },
+          { en: 'She has seen the film before. (Present Perfect)', ar: 'لقد شاهدت الفيلم من قبل. (مضارع تام)' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'travel', ar: 'يسافر' },
+      { en: 'trip', ar: 'رحلة' },
+      { en: 'journey', ar: 'رحلة طويلة' },
+      { en: 'flight', ar: 'رحلة طيران' },
+      { en: 'airport', ar: 'مطار' },
+      { en: 'pilot', ar: 'طيار' },
+      { en: 'passport', ar: 'جواز سفر' },
+      { en: 'luggage', ar: 'أمتعة' },
+      { en: 'boarding pass', ar: 'بطاقة صعود الطائرة' },
+      { en: 'destination', ar: 'وجهة' },
+      { en: 'hotel', ar: 'فندق' },
+      { en: 'tour guide', ar: 'مرشد سياحي' },
+      { en: 'adventure', ar: 'مغامرة' },
+      { en: 'experience', ar: 'تجربة' },
+      { en: 'never', ar: 'أبدًا' },
+      { en: 'ever', ar: 'من قبل' },
+    ],
+    quizzes: [
+      {
+        question: 'Have you ____ travelled by plane?',
+        options: ['ever', 'never', 'always', 'yet'],
+        answer: 'ever',
+      },
+      {
+        question: 'I have ____ been to Japan.',
+        options: ['never', 'ever', 'always', 'yet'],
+        answer: 'never',
+      },
+      {
+        question: 'He ____ visited the Pyramids twice.',
+        options: ['has', 'have', 'is', 'was'],
+        answer: 'has',
+      },
+      {
+        question: 'We ____ seen that film before.',
+        options: ['have', 'has', 'was', 'is'],
+        answer: 'have',
+      },
+      {
+        question: 'I ____ Luxor last year.',
+        options: ['visited', 'have visited', 'visits', 'have been'],
+        answer: 'visited',
+      },
+      {
+        question: 'She ____ to Italy three times.',
+        options: ['has been', 'have been', 'was', 'is'],
+        answer: 'has been',
+      },
+      {
+        question: 'I ____ in Cairo since 2010.',
+        options: ['have lived', 'lived', 'was living', 'live'],
+        answer: 'have lived',
+      },
+      {
+        question: 'We ____ to Aswan twice.',
+        options: ['have travelled', 'travelled', 'travels', 'are travelling'],
+        answer: 'have travelled',
+      },
+      {
+        question: 'She ____ that film yesterday.',
+        options: ['saw', 'seen', 'has seen', 'have seen'],
+        answer: 'saw',
+      },
+      {
+        question: 'I ____ my passport at home yesterday.',
+        options: ['forgot', 'have forgotten', 'forget', 'forgets'],
+        answer: 'forgot',
+      },
+      {
+        question: 'An official paper for travelling is a ____.',
+        options: ['passport', 'ticket', 'visa', 'boarding pass'],
+        answer: 'passport',
+      },
+      {
+        question: 'A person who flies a plane is a ____.',
+        options: ['pilot', 'driver', 'sailor', 'captain'],
+        answer: 'pilot',
+      },
+      {
+        question: 'A paper you need to get on the plane is a ____.',
+        options: ['boarding pass', 'ticket', 'visa', 'receipt'],
+        answer: 'boarding pass',
+      },
+      {
+        question: 'The place where planes take off and land is an ____.',
+        options: ['airport', 'station', 'port', 'garage'],
+        answer: 'airport',
+      },
+      {
+        question: 'We stayed in a five-star ____ during our trip.',
+        options: ['hotel', 'museum', 'stadium', 'library'],
+        answer: 'hotel',
+      },
+      {
+        question: 'A trip full of exciting things is an ____.',
+        options: ['adventure', 'experience', 'holiday', 'vacation'],
+        answer: 'adventure',
+      },
+      {
+        question: 'Someone who shows tourists around is a ____.',
+        options: ['tour guide', 'pilot', 'driver', 'captain'],
+        answer: 'tour guide',
+      },
+      {
+        question: 'We put our clothes in our ____ when we travel.',
+        options: ['luggage', 'basket', 'bag', 'case'],
+        answer: 'luggage',
+      },
+      {
+        question: 'Have you ____ been to the Egyptian Museum?',
+        options: ['ever', 'never', 'already', 'yet'],
+        answer: 'ever',
+      },
+    ],
+  },
 ];
+
+    
