@@ -3,6 +3,7 @@ import type { Lesson, Quiz } from '@/types';
 export const mockLessons: Lesson[] = [
   {
     id: '1',
+    unit: 'Unit 1',
     title_en: 'Greetings and Introductions',
     title_ar: 'التحيات والتعارف',
     content_en:
@@ -18,6 +19,7 @@ export const mockLessons: Lesson[] = [
   },
   {
     id: '2',
+    unit: 'Unit 1',
     title_en: 'Talking About Family',
     title_ar: 'التحدث عن العائلة',
     content_en: 'Learn vocabulary related to family members and how to describe your family.',
@@ -29,6 +31,19 @@ export const mockLessons: Lesson[] = [
       { en: 'I have two brothers.', ar: 'لدي أخوين.', type: 'sentence' },
     ],
   },
+  {
+    id: '3',
+    unit: 'Unit 2',
+    title_en: 'Numbers and Counting',
+    title_ar: 'الأرقام والعد',
+    content_en: 'Learn how to count from 1 to 100 and use numbers in sentences.',
+    content_ar: 'تعلم كيفية العد من 1 إلى 100 واستخدام الأرقام في الجمل.',
+    examples: [
+        { en: 'One', ar: 'واحد', type: 'word' },
+        { en: 'Ten', ar: 'عشرة', type: 'word' },
+        { en: 'I have three books.', ar: 'لدي ثلاثة كتب.', type: 'sentence' },
+    ]
+  }
 ];
 
 export const mockQuizzes: Quiz[] = [

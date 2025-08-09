@@ -6,6 +6,7 @@ export interface Example {
 
 export interface Lesson {
   id: string;
+  unit: string;
   title_en: string;
   title_ar:string;
   content_en: string;
