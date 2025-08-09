@@ -773,6 +773,157 @@ export const mockLessons: Lesson[] = [
       },
     ],
   },
+  {
+    id: 'unit-6',
+    unit: 'Unit 6',
+    title: 'What’s Wrong?',
+    grammar: [
+      {
+        rule: 'Must / Mustn\'t',
+        rule_ar: 'يجب / لا يجب',
+        examples: [
+          { en: 'You must wear a seatbelt in the car.', ar: 'يجب أن ترتدي حزام الأمان في السيارة.' },
+          { en: 'You mustn\'t talk during the exam.', ar: 'لا يجب أن تتحدث أثناء الامتحان.' },
+          { en: 'Cyclists must wear helmets.', ar: 'يجب على راكبي الدراجات ارتداء الخوذات.' },
+          { en: 'You mustn\'t eat in the classroom.', ar: 'لا يجب أن تأكل في الفصل.' },
+        ],
+      },
+      {
+        rule: 'Have to / Don’t have to',
+        rule_ar: 'يجب / ليس من الضروري',
+        examples: [
+          { en: 'I have to finish my homework before dinner.', ar: 'يجب أن أنهي واجبي قبل العشاء.' },
+          { en: 'We have to wear uniforms at school.', ar: 'يجب أن نرتدي الزي المدرسي في المدرسة.' },
+          { en: 'You don’t have to bring your own food.', ar: 'ليس من الضروري أن تحضر طعامك.' },
+          { en: 'They don’t have to work on Fridays.', ar: 'ليس عليهم العمل أيام الجمعة.' },
+        ],
+      },
+      {
+        rule: 'Should / Might',
+        rule_ar: 'ينبغي / قد',
+        examples: [
+          { en: 'You should see a doctor if you feel sick.', ar: 'ينبغي أن تذهب للطبيب إذا شعرت بالمرض.' },
+          { en: 'We should drink more water.', ar: 'ينبغي أن نشرب المزيد من الماء.' },
+          { en: 'It might rain this afternoon.', ar: 'قد تمطر بعد ظهر اليوم.' },
+          { en: 'She might visit her grandmother tomorrow.', ar: 'قد تزور جدتها غدًا.' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'injury', ar: 'إصابة' },
+      { en: 'medicine', ar: 'دواء' },
+      { en: 'bandage', ar: 'ضمادة' },
+      { en: 'symptom', ar: 'عرض مرضي' },
+      { en: 'headache', ar: 'صداع' },
+      { en: 'stomach ache', ar: 'ألم معدة' },
+      { en: 'fever', ar: 'حمى' },
+      { en: 'cold', ar: 'نزلة برد' },
+      { en: 'cough', ar: 'سعال' },
+      { en: 'ambulance', ar: 'سيارة إسعاف' },
+      { en: 'clinic', ar: 'عيادة' },
+      { en: 'nurse', ar: 'ممرضة' },
+      { en: 'patient', ar: 'مريض' },
+      { en: 'emergency', ar: 'حالة طارئة' },
+      { en: 'treatment', ar: 'علاج' },
+    ],
+    quizzes: [
+      {
+        question: 'You ____ wear a helmet when riding a bike.',
+        options: ['must', 'mustn\'t', 'should', 'might'],
+        answer: 'must',
+      },
+      {
+        question: 'You ____ eat in the classroom.',
+        options: ['must', 'mustn\'t', 'should', 'might'],
+        answer: 'mustn\'t',
+      },
+      {
+        question: 'We ____ wear uniforms at school.',
+        options: ['have to', 'has to', 'mustn\'t', 'might'],
+        answer: 'have to',
+      },
+      {
+        question: 'You ____ have to pay to see the doctor. It\'s free.',
+        options: ['don\'t', 'mustn\'t', 'not', 'shouldn\'t'],
+        answer: 'don\'t',
+      },
+      {
+        question: 'You ____ see a doctor if you feel sick.',
+        options: ['should', 'might', 'mustn\'t', 'don\'t'],
+        answer: 'should',
+      },
+      {
+        question: 'It ____ rain this afternoon.',
+        options: ['might', 'must', 'have to', 'should'],
+        answer: 'might',
+      },
+      {
+        question: 'She ____ visit her grandmother tomorrow.',
+        options: ['might', 'must', 'should', 'have to'],
+        answer: 'might',
+      },
+      {
+        question: 'He has a fever and a ____.',
+        options: ['cough', 'bandage', 'injury', 'clinic'],
+        answer: 'cough',
+      },
+      {
+        question: 'If you cut your hand, you need a ____.',
+        options: ['bandage', 'medicine', 'nurse', 'clinic'],
+        answer: 'bandage',
+      },
+      {
+        question: 'A person who takes care of sick people is a ____.',
+        options: ['nurse', 'patient', 'doctor', 'ambulance'],
+        answer: 'nurse',
+      },
+      {
+        question: 'A person who is sick and needs treatment is a ____.',
+        options: ['patient', 'nurse', 'doctor', 'clinic'],
+        answer: 'patient',
+      },
+      {
+        question: 'A car that takes sick people to the hospital is an ____.',
+        options: ['ambulance', 'bus', 'taxi', 'van'],
+        answer: 'ambulance',
+      },
+      {
+        question: 'A small medical center is called a ____.',
+        options: ['clinic', 'hospital', 'ambulance', 'nurse'],
+        answer: 'clinic',
+      },
+      {
+        question: 'We went to the hospital for ____ after the accident.',
+        options: ['treatment', 'injury', 'emergency', 'symptom'],
+        answer: 'treatment',
+      },
+      {
+        question: 'He broke his leg in an ____.',
+        options: ['emergency', 'injury', 'accident', 'treatment'],
+        answer: 'accident',
+      },
+      {
+        question: 'I have a bad ____ so I need to rest.',
+        options: ['headache', 'cold', 'fever', 'symptom'],
+        answer: 'headache',
+      },
+      {
+        question: 'He stayed in bed because he had a high ____.',
+        options: ['fever', 'injury', 'bandage', 'symptom'],
+        answer: 'fever',
+      },
+      {
+        question: 'A cough is a common ____ of a cold.',
+        options: ['symptom', 'treatment', 'injury', 'medicine'],
+        answer: 'symptom',
+      },
+      {
+        question: 'You ____ take this medicine three times a day.',
+        options: ['must', 'might', 'should', 'mustn\'t'],
+        answer: 'must',
+      },
+    ],
+  },
 ];
 
     
