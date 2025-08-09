@@ -1,0 +1,52 @@
+import { mockLessons } from '@/lib/mock-data';
+import { notFound } from 'next/navigation';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+
+export default function LessonVocabularyPage({ params }: { params: { id: string } }) {
+  const lesson = mockLessons.find((l) => l.id === params.id);
+
+  if (!lesson) {
+    notFound();
+  }
+
+  return (
+    <div className="container mx-auto px-4 py-12 max-w-4xl">
+        <div className="text-center mb-12">
+        <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
+            {lesson.title}: Vocabulary
+        </h1>
+        <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+        </div>
+
+        <Card>
+          <CardHeader>
+            <CardTitle>Vocabulary</CardTitle>
+            <CardDescription>New words and phrases.</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>English</TableHead>
+                  <TableHead className="text-right font-arabic" lang="ar" dir="rtl">
+                    العربية
+                  </TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {lesson.vocabulary.map((vocab, index) => (
+                  <TableRow key={index}>
+                    <TableCell className="font-medium">{vocab.en}</TableCell>
+                    <TableCell className="text-right font-arabic" lang="ar" dir="rtl">
+                      {vocab.ar}
+                    </TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </CardContent>
+        </Card>
+    </div>
+  );
+}

@@ -1,8 +1,9 @@
 import { mockLessons } from '@/lib/mock-data';
 import { notFound } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
+import { BookText, List, ArrowRight } from 'lucide-react';
 
 export default function LessonDetailPage({ params }: { params: { id: string } }) {
   const lesson = mockLessons.find((l) => l.id === params.id);
@@ -20,66 +21,42 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
         <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        <div className="space-y-8">
-          <Card>
-            <CardHeader>
-              <CardTitle>Grammar Rules</CardTitle>
-              <CardDescription>Key grammar points for this unit.</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <Accordion type="single" collapsible className="w-full">
-                {lesson.grammar.map((rule, index) => (
-                  <AccordionItem value={`item-${index}`} key={index}>
-                    <AccordionTrigger>
-                      <div className="text-left">
-                        <p className="font-medium">{rule.rule}</p>
-                        <p className="font-arabic text-muted-foreground">{rule.rule_ar}</p>
-                      </div>
-                    </AccordionTrigger>
-                    <AccordionContent>
-                      <ul className="space-y-2 pl-4">
-                        {rule.examples.map((example, exIndex) => (
-                          <li key={exIndex} className="text-sm">
-                            <p>{example.en}</p>
-                            <p className="font-arabic text-muted-foreground">{example.ar}</p>
-                          </li>
-                        ))}
-                      </ul>
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
-            </CardContent>
-          </Card>
-        </div>
-
-        <Card>
-          <CardHeader>
-            <CardTitle>Vocabulary</CardTitle>
-            <CardDescription>New words and phrases.</CardDescription>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <Card className="hover:shadow-lg transition-shadow duration-300">
+          <CardHeader className="flex flex-row items-center gap-4">
+            <BookText className="w-10 h-10 text-primary" />
+            <div>
+              <CardTitle className="text-2xl font-headline">Grammar</CardTitle>
+              <CardDescription>
+                Learn the key grammar rules for this lesson.
+              </CardDescription>
+            </div>
           </CardHeader>
           <CardContent>
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead>English</TableHead>
-                  <TableHead className="text-right font-arabic" lang="ar" dir="rtl">
-                    العربية
-                  </TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {lesson.vocabulary.map((vocab, index) => (
-                  <TableRow key={index}>
-                    <TableCell className="font-medium">{vocab.en}</TableCell>
-                    <TableCell className="text-right font-arabic" lang="ar" dir="rtl">
-                      {vocab.ar}
-                    </TableCell>
-                  </TableRow>
-                ))}
-              </TableBody>
-            </Table>
+            <Button asChild className="w-full">
+              <Link href={`/lessons/${lesson.id}/grammar`}>
+                View Grammar <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </CardContent>
+        </Card>
+        
+        <Card className="hover:shadow-lg transition-shadow duration-300">
+          <CardHeader className="flex flex-row items-center gap-4">
+            <List className="w-10 h-10 text-primary" />
+            <div>
+              <CardTitle className="text-2xl font-headline">Vocabulary</CardTitle>
+              <CardDescription>
+                Explore the new words and phrases.
+              </CardDescription>
+            </div>
+          </CardHeader>
+          <CardContent>
+            <Button asChild className="w-full">
+              <Link href={`/lessons/${lesson.id}/vocabulary`}>
+                View Vocabulary <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
           </CardContent>
         </Card>
       </div>
