@@ -158,4 +158,156 @@ export const mockLessons: Lesson[] = [
       },
     ],
   },
+  {
+    id: 'unit-2',
+    unit: 'Unit 2',
+    title: 'Let\'s Go Shopping',
+    grammar: [
+      {
+        rule: 'Comparative adjectives',
+        rule_ar: 'الصفات المقارنة',
+        examples: [
+          { en: 'This shop is bigger than that one.', ar: 'هذا المتجر أكبر من ذاك.' },
+          { en: 'Apples are cheaper than oranges.', ar: 'التفاح أرخص من البرتقال.' },
+          { en: 'The market is busier than the supermarket.', ar: 'السوق أكثر ازدحامًا من السوبر ماركت.' },
+          { en: 'These shoes are more comfortable than my old ones.', ar: 'هذه الأحذية أكثر راحة من أحذيتي القديمة.' },
+        ],
+      },
+      {
+        rule: 'Superlative adjectives',
+        rule_ar: 'صيغة التفضيل',
+        examples: [
+          { en: 'This is the biggest mall in town.', ar: 'هذا أكبر مركز تسوق في المدينة.' },
+          { en: 'She is the smartest student in the class.', ar: 'هي أذكى طالبة في الصف.' },
+          { en: 'January is the coldest month of the year.', ar: 'يناير هو أبرد شهر في السنة.' },
+          { en: 'This is the most expensive dress in the shop.', ar: 'هذا أغلى فستان في المتجر.' },
+        ],
+      },
+      {
+        rule: 'Much, Many, A lot of, Few, Little',
+        rule_ar: 'Much, Many, A lot of, Few, Little',
+        examples: [
+          { en: 'There are many shops in this street.', ar: 'هناك العديد من المتاجر في هذا الشارع.' },
+          { en: 'There is much sugar in the jar.', ar: 'هناك الكثير من السكر في البرطمان.' },
+          { en: 'I have a few coins in my pocket.', ar: 'لدي بعض العملات المعدنية في جيبي.' },
+          { en: 'We have little milk left.', ar: 'بقي لدينا القليل من الحليب.' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'mall', ar: 'مركز تسوق' },
+      { en: 'market', ar: 'سوق' },
+      { en: 'stall', ar: 'كشك' },
+      { en: 'cashier', ar: 'أمين الصندوق' },
+      { en: 'discount', ar: 'خصم' },
+      { en: 'sale', ar: 'تخفيضات' },
+      { en: 'price', ar: 'سعر' },
+      { en: 'cheap', ar: 'رخيص' },
+      { en: 'expensive', ar: 'غالي' },
+      { en: 'basket', ar: 'سلة' },
+      { en: 'trolley', ar: 'عربة تسوق' },
+      { en: 'clothes', ar: 'ملابس' },
+      { en: 'shoes', ar: 'أحذية' },
+      { en: 'bargain', ar: 'صفقة جيدة' },
+      { en: 'customer', ar: 'زبون' },
+      { en: 'shop assistant', ar: 'بائع' },
+    ],
+    quizzes: [
+      {
+        question: 'This shop is ____ than that one.',
+        options: ['big', 'bigger', 'biggest', 'more big'],
+        answer: 'bigger',
+      },
+      {
+        question: 'January is the ____ month of the year.',
+        options: ['cold', 'colder', 'coldest', 'more cold'],
+        answer: 'coldest',
+      },
+      {
+        question: 'These shoes are ____ comfortable than my old ones.',
+        options: ['most', 'more', 'much', 'many'],
+        answer: 'more',
+      },
+      {
+        question: 'Apples are ____ than oranges.',
+        options: ['cheap', 'cheaper', 'cheapest', 'more cheap'],
+        answer: 'cheaper',
+      },
+      {
+        question: 'This is the ____ expensive dress in the shop.',
+        options: ['more', 'most', 'many', 'much'],
+        answer: 'most',
+      },
+      {
+        question: 'There are ____ shops in this street.',
+        options: ['much', 'many', 'a few', 'little'],
+        answer: 'many',
+      },
+      {
+        question: 'There is ____ sugar in the jar.',
+        options: ['many', 'much', 'a few', 'few'],
+        answer: 'much',
+      },
+      {
+        question: 'We have ____ milk left.',
+        options: ['few', 'little', 'many', 'much'],
+        answer: 'little',
+      },
+      {
+        question: 'I have ____ coins in my pocket.',
+        options: ['few', 'a few', 'little', 'much'],
+        answer: 'a few',
+      },
+      {
+        question: 'This mall is the ____ in town.',
+        options: ['big', 'bigger', 'biggest', 'most big'],
+        answer: 'biggest',
+      },
+      {
+        question: 'Which is a place to buy clothes?',
+        options: ['mall', 'tram', 'station', 'library'],
+        answer: 'mall',
+      },
+      {
+        question: 'A person who sells things in a shop is called a ____.',
+        options: ['cashier', 'customer', 'shop assistant', 'manager'],
+        answer: 'shop assistant',
+      },
+      {
+        question: 'If something is not expensive, it is ____.',
+        options: ['cheap', 'costly', 'pricey', 'valuable'],
+        answer: 'cheap',
+      },
+      {
+        question: 'People go to a market to ____.',
+        options: ['buy things', 'read books', 'play football', 'watch films'],
+        answer: 'buy things',
+      },
+      {
+        question: 'A good price for something is called a ____.',
+        options: ['bargain', 'discount', 'sale', 'offer'],
+        answer: 'bargain',
+      },
+      {
+        question: 'If a shop has a \'SALE\', it means prices are ____.',
+        options: ['lower', 'higher', 'same', 'gone'],
+        answer: 'lower',
+      },
+      {
+        question: 'We put things we buy in a shopping ____.',
+        options: ['basket', 'bag', 'case', 'box'],
+        answer: 'basket',
+      },
+      {
+        question: 'A shopping ____ is bigger than a basket.',
+        options: ['trolley', 'stall', 'shelf', 'shop'],
+        answer: 'trolley',
+      },
+      {
+        question: 'If something costs a lot, it is ____.',
+        options: ['expensive', 'cheap', 'low', 'small'],
+        answer: 'expensive',
+      },
+    ],
+  },
 ];
