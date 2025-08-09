@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { BookOpen, CheckCircle } from 'lucide-react';
+import { BookOpen, CheckCircle, BookMarked } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
+      <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
         <Card className="hover:shadow-lg transition-shadow duration-300">
           <CardHeader className="flex flex-row items-center gap-4">
             <BookOpen className="w-10 h-10 text-primary" />
@@ -52,6 +52,26 @@ export default function Home() {
             </p>
             <Button asChild className="w-full md:w-auto">
               <Link href="/quizzes">Take a Quiz</Link>
+            </Button>
+          </CardContent>
+        </Card>
+        
+        <Card className="hover:shadow-lg transition-shadow duration-300 md:col-span-2 lg:col-span-1">
+          <CardHeader className="flex flex-row items-center gap-4">
+            <BookMarked className="w-10 h-10 text-primary" />
+            <div>
+              <CardTitle className="text-2xl font-headline">Dictionary</CardTitle>
+              <CardDescription>
+                Explore our categorized dictionary with examples.
+              </CardDescription>
+            </div>
+          </CardHeader>
+          <CardContent>
+            <p className="mb-4 text-muted-foreground">
+              Look up words, hear how they are pronounced, and see them in context.
+            </p>
+            <Button asChild className="w-full md:w-auto">
+              <Link href="/dictionary">Open Dictionary</Link>
             </Button>
           </CardContent>
         </Card>

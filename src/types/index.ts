@@ -23,3 +23,15 @@ export interface Lesson {
   vocabulary: Vocabulary[];
   quizzes: Question[];
 }
+
+export interface DictionaryEntry {
+  en: string;
+  ar: string;
+  example_en: string;
+  example_ar: string;
+}
+
+export interface DictionaryCategory {
+  name: string;
+  words: DictionaryEntry[];
+}
