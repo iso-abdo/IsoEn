@@ -310,4 +310,155 @@ export const mockLessons: Lesson[] = [
       },
     ],
   },
+  {
+    id: 'unit-3',
+    unit: 'Unit 3',
+    title: 'My Community',
+    grammar: [
+      {
+        rule: 'Present Continuous for future plans',
+        rule_ar: 'المضارع المستمر للتعبير عن خطط مستقبلية',
+        examples: [
+          { en: 'We are visiting the new park next Friday.', ar: 'سنزور الحديقة الجديدة يوم الجمعة القادم.' },
+          { en: 'I am meeting my friends at the cafe tomorrow.', ar: 'سأقابل أصدقائي في المقهى غدًا.' },
+          { en: 'They are building a new hospital in the town.', ar: 'إنهم يبنون مستشفى جديد في المدينة.' },
+          { en: 'My family is moving to a new house next month.', ar: 'عائلتي ستنتقل إلى منزل جديد الشهر القادم.' },
+        ],
+      },
+      {
+        rule: 'Have to / Don’t have to',
+        rule_ar: 'يجب / ليس من الضروري',
+        examples: [
+          { en: 'You have to wear a helmet when cycling.', ar: 'يجب عليك ارتداء خوذة عند ركوب الدراجة.' },
+          { en: 'She has to finish her homework before going out.', ar: 'يجب أن تنهي واجبها قبل الخروج.' },
+          { en: 'You don’t have to pay to enter the park.', ar: 'ليس من الضروري الدفع لدخول الحديقة.' },
+          { en: 'We don’t have to go to school on Fridays.', ar: 'ليس علينا الذهاب إلى المدرسة أيام الجمعة.' },
+        ],
+      },
+      {
+        rule: 'Imperatives (positive and negative)',
+        rule_ar: 'صيغة الأمر (الإيجابية والسلبية)',
+        examples: [
+          { en: 'Turn off the lights before leaving.', ar: 'أطفئ الأضواء قبل المغادرة.' },
+          { en: 'Please recycle your rubbish.', ar: 'من فضلك أعد تدوير القمامة.' },
+          { en: 'Don’t cross the road here.', ar: 'لا تعبر الطريق من هنا.' },
+          { en: 'Don’t touch the wet paint.', ar: 'لا تلمس الطلاء المبلل.' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'community', ar: 'مجتمع' },
+      { en: 'neighbourhood', ar: 'حي' },
+      { en: 'volunteer', ar: 'متطوع' },
+      { en: 'hospital', ar: 'مستشفى' },
+      { en: 'fire station', ar: 'محطة إطفاء' },
+      { en: 'police station', ar: 'مركز شرطة' },
+      { en: 'library', ar: 'مكتبة' },
+      { en: 'recycling', ar: 'إعادة التدوير' },
+      { en: 'environment', ar: 'بيئة' },
+      { en: 'charity', ar: 'جمعية خيرية' },
+      { en: 'event', ar: 'حدث' },
+      { en: 'plan', ar: 'خطة' },
+      { en: 'rule', ar: 'قاعدة' },
+      { en: 'safety', ar: 'سلامة' },
+      { en: 'danger', ar: 'خطر' },
+    ],
+    quizzes: [
+      {
+        question: 'We ____ visiting the new library next week.',
+        options: ['are', 'is', 'am', 'be'],
+        answer: 'are',
+      },
+      {
+        question: 'I ____ meeting my cousin tomorrow.',
+        options: ['am', 'is', 'are', 'be'],
+        answer: 'am',
+      },
+      {
+        question: 'They ____ building a new school in our neighbourhood.',
+        options: ['is', 'are', 'am', 'be'],
+        answer: 'are',
+      },
+      {
+        question: 'You ____ to wear a helmet when cycling.',
+        options: ['have', 'has', 'have to', 'has to'],
+        answer: 'have to',
+      },
+      {
+        question: 'She ____ to finish her project by Monday.',
+        options: ['have', 'has', 'have to', 'has to'],
+        answer: 'has to',
+      },
+      {
+        question: 'You ____ have to pay to use the playground.',
+        options: ['don’t', 'not', 'doesn’t', 'isn’t'],
+        answer: 'don’t',
+      },
+      {
+        question: 'We ____ have to go to school on Fridays.',
+        options: ['doesn’t', 'don’t', 'not', 'isn’t'],
+        answer: 'don’t',
+      },
+      {
+        question: '____ off the TV before going to bed.',
+        options: ['Turn', 'Turns', 'Turning', 'Turned'],
+        answer: 'Turn',
+      },
+      {
+        question: 'Please ____ your rubbish.',
+        options: ['recycle', 'recycling', 'recycled', 'recycles'],
+        answer: 'recycle',
+      },
+      {
+        question: '____ cross the road here.',
+        options: ['Don’t', 'Doesn’t', 'Not', 'Isn’t'],
+        answer: 'Don’t',
+      },
+      {
+        question: 'A person who works without being paid is a ____.',
+        options: ['charity', 'volunteer', 'event', 'rule'],
+        answer: 'volunteer',
+      },
+      {
+        question: 'The place where you borrow books is called a ____.',
+        options: ['library', 'hospital', 'market', 'fire station'],
+        answer: 'library',
+      },
+      {
+        question: 'An organisation that helps people in need is a ____.',
+        options: ['community', 'charity', 'plan', 'event'],
+        answer: 'charity',
+      },
+      {
+        question: 'We should follow safety ____ at the swimming pool.',
+        options: ['plans', 'rules', 'events', 'charities'],
+        answer: 'rules',
+      },
+      {
+        question: 'Firefighters work at a ____.',
+        options: ['fire station', 'hospital', 'library', 'police station'],
+        answer: 'fire station',
+      },
+      {
+        question: 'If something is dangerous, it is a ____.',
+        options: ['plan', 'rule', 'danger', 'safety'],
+        answer: 'danger',
+      },
+      {
+        question: 'My father is ____ the mayor next Monday.',
+        options: ['meet', 'meets', 'meeting', 'met'],
+        answer: 'meeting',
+      },
+      {
+        question: 'The police station is near our ____.',
+        options: ['neighbourhood', 'recycling', 'charity', 'event'],
+        answer: 'neighbourhood',
+      },
+      {
+        question: 'We are helping to organise a charity ____.',
+        options: ['plan', 'rule', 'event', 'danger'],
+        answer: 'event',
+      },
+    ],
+  },
 ];
