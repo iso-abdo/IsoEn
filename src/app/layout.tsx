@@ -6,8 +6,8 @@ import Header from '@/components/header';
 import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
-  title: 'EngExplorer',
-  description: 'Learn English with EngExplorer',
+  title: 'IsoEn',
+  description: 'Learn English with IsoEn',
 };
 
 export default function RootLayout({
