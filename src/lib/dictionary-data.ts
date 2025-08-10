@@ -2126,4 +2126,4 @@ export const dictionaryData: DictionaryCategory[] = [
           }
     ]
   }
-];
+]
