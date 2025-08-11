@@ -1,19 +1,13 @@
 
 export interface GrammarRule {
   rule: string;
-  rule_ar: string;
-  explanation_en: string;
-  explanation_ar: string;
-  signal_words_en: string[];
-  signal_words_ar: string[];
-  structure_en: { [key: string]: string };
-  structure_ar: { [key: string]: string };
-  examples: { en: string; ar: string }[];
+  details: { [key: string]: string | string[] | { [key: string]: string } };
+  note: string;
 }
 
 export interface Vocabulary {
-  en: string;
-  ar: string;
+  english: string;
+  arabic: string;
 }
 
 export interface McqQuestion {

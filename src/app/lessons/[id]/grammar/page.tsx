@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion"
 import BackButton from '@/components/back-button';
+import { Badge } from '@/components/ui/badge';
 
 
 export default function LessonGrammarPage() {
@@ -48,10 +49,25 @@ export default function LessonGrammarPage() {
                 <CardContent className="space-y-6">
                   <div>
                     <h3 className="font-bold text-lg mb-2">Details</h3>
-                    <div className="space-y-2">
+                    <div className="space-y-4">
                       {Object.entries(rule.details).map(([key, value]) => (
-                        <div key={key}>
-                          <span className="font-semibold">{key}:</span> {value}
+                        <div key={key} className="space-y-2">
+                          <h4 className="font-semibold text-primary capitalize">{key}</h4>
+                          {typeof value === 'string' && <p className="ml-4">{value}</p>}
+                          {Array.isArray(value) && (
+                            <ul className="ml-4 space-y-1 list-disc list-inside">
+                              {value.map((item, i) => <li key={i}>{item}</li>)}
+                            </ul>
+                          )}
+                          {typeof value === 'object' && !Array.isArray(value) && (
+                             <div className="ml-4 space-y-2">
+                               {Object.entries(value).map(([subKey, subValue]) => (
+                                 <div key={subKey}>
+                                   <span className="font-semibold">{subKey}:</span> {subValue}
+                                 </div>
+                               ))}
+                             </div>
+                          )}
                         </div>
                       ))}
                     </div>
