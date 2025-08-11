@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { BookText, List, ArrowRight } from 'lucide-react';
+import { BookText, List, Ear, ArrowRight } from 'lucide-react';
 
 export default function LessonDetailPage({ params }: { params: { id: string } }) {
   const lesson = mockLessons.find((l) => l.id === params.id);
@@ -21,7 +21,7 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
         <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
         <Card className="hover:shadow-lg transition-shadow duration-300">
           <CardHeader className="flex flex-row items-center gap-4">
             <BookText className="w-10 h-10 text-primary" />
@@ -55,6 +55,25 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
             <Button asChild className="w-full">
               <Link href={`/lessons/${lesson.id}/vocabulary`}>
                 View Vocabulary <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card className="hover:shadow-lg transition-shadow duration-300">
+          <CardHeader className="flex flex-row items-center gap-4">
+            <Ear className="w-10 h-10 text-primary" />
+            <div>
+              <CardTitle className="text-2xl font-headline">Listening</CardTitle>
+              <CardDescription>
+                Practice your listening skills.
+              </CardDescription>
+            </div>
+          </CardHeader>
+          <CardContent>
+            <Button asChild className="w-full">
+              <Link href={`/lessons/${lesson.id}/listening`}>
+                Start Listening <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
           </CardContent>
