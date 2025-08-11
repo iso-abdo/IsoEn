@@ -35,7 +35,7 @@ export default function BackToTop() {
       size="icon"
       onClick={scrollToTop}
       className={cn(
-        'fixed bottom-8 right-8 z-50 transition-opacity duration-300',
+        'fixed top-24 right-8 z-50 transition-opacity duration-300',
         isVisible ? 'opacity-100' : 'opacity-0'
       )}
       aria-label="Scroll to top"
