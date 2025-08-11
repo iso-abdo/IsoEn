@@ -6,10 +6,6 @@ import { Button } from '@/components/ui/button';
 import { Volume2 } from 'lucide-react';
 import BackButton from '@/components/back-button';
 
-// This is a client component because we will add audio playback functionality
-// For now, we are just displaying the text and a button.
-// 'use client'; 
-
 export default function LessonListeningPage({ params }: { params: { id: string } }) {
   const lessonId = params.id;
   const lesson = mockLessons.find((l) => l.id === lessonId);

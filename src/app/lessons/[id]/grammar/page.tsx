@@ -57,8 +57,8 @@ export default function LessonGrammarPage({ params }: { params: { id: string } }
                 <CardContent className="space-y-6">
                   <div>
                     <h3 className="font-bold text-lg mb-2">Explanation</h3>
-                    <p className="text-muted-foreground">{rule.explanation_en}</p>
-                    <p className="font-arabic text-muted-foreground mt-1" dir="rtl">{rule.explanation_ar}</p>
+                    <div className="text-muted-foreground">{rule.explanation_en}</div>
+                    <div className="font-arabic text-muted-foreground mt-1" dir="rtl">{rule.explanation_ar}</div>
                   </div>
 
                   {isStructureValid(rule.structure_en) && (
