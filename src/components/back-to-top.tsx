@@ -7,8 +7,10 @@ import { cn } from '@/lib/utils';
 
 export default function BackToTop() {
   const [isVisible, setIsVisible] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
+    setIsMounted(true);
     const toggleVisibility = () => {
       if (window.scrollY > 300) {
         setIsVisible(true);
@@ -28,6 +30,10 @@ export default function BackToTop() {
       behavior: 'smooth',
     });
   };
+
+  if (!isMounted) {
+    return null;
+  }
 
   return (
     <Button
