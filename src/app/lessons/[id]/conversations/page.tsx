@@ -1,11 +1,12 @@
 'use client';
 import { mockLessons } from '@/lib/mock-data';
-import { notFound } from 'next/navigation';
+import { notFound, useParams } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import BackButton from '@/components/back-button';
 
-export default function LessonConversationsPage({ params }: { params: { id: string } }) {
-  const lessonId = params.id;
+export default function LessonConversationsPage() {
+  const params = useParams();
+  const lessonId = params.id as string;
   const lesson = mockLessons.find((l) => l.id === lessonId);
 
   if (!lesson || !lesson.listening) {
