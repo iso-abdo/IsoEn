@@ -16,7 +16,7 @@ const unit1Lesson1: Omit<Lesson, 'id'> = {
                 "between": "بين - The supermarket is between the bank and the park.",
                 "opposite": "مقابل - The hospital is opposite the cinema."
             },
-            "note": "بنستخدم حرف الجر قبل اسم المكان علشان نوضح موقعه."
+            note: "بنستخدم حرف الجر قبل اسم المكان علشان نوضح موقعه."
         },
         {
             rule: "Giving Directions",
@@ -27,7 +27,7 @@ const unit1Lesson1: Omit<Lesson, 'id'> = {
                 "Cross the street": "اعبر الشارع",
                 "It’s on your left/right": "هي على شمالك / يمينك"
             },
-            "note": "في الاتجاهات بنستخدم فعل أمر (imperative) لنعطي تعليمات مباشرة."
+            note: "في الاتجاهات بنستخدم فعل أمر (imperative) لنعطي تعليمات مباشرة."
         }
     ],
     vocabulary: [
@@ -81,7 +81,7 @@ const unit1Lesson1: Omit<Lesson, 'id'> = {
                 "explanation": "'On the corner' is the correct preposition phrase."
             }
         ],
-        "true_false": [
+        true_false: [
             {
                 "question": "'Opposite' means next to something.",
                 "answer": false,
@@ -117,8 +117,8 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
     title: "Asking for and Giving Information",
     grammar: [
         {
-            "rule": "Present Simple for Facts",
-            "details": {
+            rule: "Present Simple for Facts",
+            details: {
                 "Usage": "نستخدمه للتعبير عن الحقائق العامة أو العادات.",
                 "Structure": "Subject + base verb (+ s/es مع he/she/it)",
                 "Examples": [
@@ -126,11 +126,11 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
                     "We go to school every day."
                 ],
             },
-            "note": "مع he/she/it نضيف s للفعل. مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
+            note: "مع he/she/it نضيف s للفعل. مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
         },
         {
-            "rule": "Wh- Questions",
-            "details": {
+            rule: "Wh- Questions",
+            details: {
                 "Usage": "للسؤال عن تفاصيل معينة",
                 "Words": {
                     "What": "ماذا",
@@ -145,7 +145,7 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
                     "What time do you open?"
                 ],
             },
-            "note": "نستخدم does مع he/she/it. نستخدم do مع باقي الضمائر. الفعل بعد do/does يكون في صورته الأساسية."
+            note: "نستخدم does مع he/she/it. نستخدم do مع باقي الضمائر. الفعل بعد do/does يكون في صورته الأساسية."
         }
     ],
     vocabulary: [
@@ -201,7 +201,7 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
                 "explanation": "'Leave' is the antonym of 'arrive'."
             }
         ],
-        "true_false": [
+        true_false: [
             {
                 "question": "Present Simple is used for facts and habits.",
                 "answer": true,
