@@ -1,5 +1,4 @@
-
-
+'use client';
 import { mockLessons } from '@/lib/mock-data';
 import { notFound } from 'next/navigation';
 import { Card, CardContent } from '@/components/ui/card';

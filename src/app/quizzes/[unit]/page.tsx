@@ -1,3 +1,4 @@
+'use client';
 import { mockLessons } from '@/lib/mock-data';
 import { notFound } from 'next/navigation';
 import QuizClient from '@/components/quiz-client';
