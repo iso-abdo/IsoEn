@@ -6,17 +6,17 @@ import { ArrowRight } from 'lucide-react';
 import type { Lesson } from '@/types';
 
 export default function LessonsPage() {
-  const lessonsByUnit: Record<string, Lesson[]> = mockLessons.reduce(
-    (acc, lesson) => {
-      const { unit } = lesson;
-      if (!acc[unit]) {
-        acc[unit] = [];
-      }
-      acc[unit].push(lesson);
-      return acc;
-    },
-    {} as Record<string, Lesson[]>
-  );
+    const lessonsByUnit: Record<string, Lesson[]> = mockLessons.reduce(
+        (acc, lesson) => {
+          const unitKey = `Unit ${lesson.unit}`;
+          if (!acc[unitKey]) {
+            acc[unitKey] = [];
+          }
+          acc[unitKey].push(lesson);
+          return acc;
+        },
+        {} as Record<string, Lesson[]>
+      );
 
   return (
     <div className="container mx-auto px-4 py-12">
@@ -40,7 +40,7 @@ export default function LessonsPage() {
                 <Card key={lesson.id} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
                   <CardHeader>
                     <CardTitle className="text-xl font-headline">{lesson.title}</CardTitle>
-                    <CardDescription className="text-lg">{lesson.unit}</CardDescription>
+                    <CardDescription className="text-lg">Unit {lesson.unit}</CardDescription>
                   </CardHeader>
                   <CardFooter className="mt-auto">
                     <Button asChild className="w-full">

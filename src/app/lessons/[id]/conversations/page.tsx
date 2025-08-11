@@ -9,7 +9,7 @@ export default function LessonConversationsPage() {
   const lessonId = params.id as string;
   const lesson = mockLessons.find((l) => l.id === lessonId);
 
-  if (!lesson || !lesson.listening) {
+  if (!lesson || !lesson.conversations) {
     notFound();
   }
 
@@ -23,7 +23,7 @@ export default function LessonConversationsPage() {
             <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
             {lesson.title}: Conversations
             </h1>
-            <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+            <p className="mt-2 text-2xl text-muted-foreground">Unit {lesson.unit}</p>
         </div>
       </div>
 
@@ -34,7 +34,7 @@ export default function LessonConversationsPage() {
         </CardHeader>
         <CardContent>
           <ul className="space-y-4">
-            {lesson.listening.map((item, index) => (
+            {lesson.conversations.map((item, index) => (
               <li key={index} className="flex items-center justify-between p-4 border rounded-lg">
                 <p className="flex-grow text-lg">{item.text}</p>
               </li>

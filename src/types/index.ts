@@ -1,48 +1,51 @@
+
+export interface GrammarDetail {
+  [key: string]: string;
+}
+
 export interface GrammarRule {
   rule: string;
-  rule_ar: string;
-  explanation_en: string;
-  explanation_ar: string;
-  signal_words_en: string[];
-  signal_words_ar: string[];
-  structure_en: {
-    affirmative: string;
-    negative: string;
-    question: string;
-  };
-  structure_ar: {
-    affirmative: string;
-    negative: string;
-    question: string;
-  };
-  examples: { en: string; ar: string }[];
+  details: GrammarDetail;
+  note: string;
 }
 
 export interface Vocabulary {
-  en: string;
-  ar: string;
+  english: string;
+  arabic: string;
 }
 
-export interface Question {
+export interface McqQuestion {
   question: string;
   options: string[];
   answer: string;
+  explanation: string;
 }
 
-export interface ListeningItem {
-  audio: string;
+export interface TrueFalseQuestion {
+  question: string;
+  answer: boolean;
+  explanation: string;
+}
+
+export interface Questions {
+  mcq: McqQuestion[];
+  true_false: TrueFalseQuestion[];
+}
+
+export interface Conversation {
   text: string;
 }
 
 export interface Lesson {
-  id: string;
-  unit: string;
+  id: string; // derived from unit number
+  unit: number;
   title: string;
   grammar: GrammarRule[];
   vocabulary: Vocabulary[];
-  quizzes: Question[];
-  listening: ListeningItem[];
+  conversations: Conversation[];
+  questions: Questions;
 }
+
 
 export interface DictionaryEntry {
   en: string;

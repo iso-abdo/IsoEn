@@ -1,12 +1,13 @@
 'use client';
 import { mockLessons } from '@/lib/mock-data';
-import { notFound } from 'next/navigation';
+import { notFound, useParams } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import BackButton from '@/components/back-button';
 
-export default function LessonVocabularyPage({ params }: { params: { id: string } }) {
-  const lessonId = params.id;
+export default function LessonVocabularyPage() {
+  const params = useParams();
+  const lessonId = params.id as string;
   const lesson = mockLessons.find((l) => l.id === lessonId);
 
   if (!lesson) {
@@ -23,7 +24,7 @@ export default function LessonVocabularyPage({ params }: { params: { id: string 
                 <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
                     {lesson.title}: Vocabulary
                 </h1>
-                <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+                <p className="mt-2 text-2xl text-muted-foreground">Unit {lesson.unit}</p>
             </div>
         </div>
 
@@ -45,9 +46,9 @@ export default function LessonVocabularyPage({ params }: { params: { id: string 
               <TableBody>
                 {lesson.vocabulary.map((vocab, index) => (
                   <TableRow key={index}>
-                    <TableCell className="font-medium">{vocab.en}</TableCell>
+                    <TableCell className="font-medium">{vocab.english}</TableCell>
                     <TableCell className="text-right font-arabic" lang="ar" dir="rtl">
-                      {vocab.ar}
+                      {vocab.arabic}
                     </TableCell>
                   </TableRow>
                 ))}

@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 
 export default function QuizzesPage() {
-  const quizzes = mockLessons.filter(lesson => lesson.quizzes && lesson.quizzes.length > 0);
+  const quizzes = mockLessons.filter(lesson => lesson.questions && (lesson.questions.mcq.length > 0 || lesson.questions.true_false.length > 0));
 
   return (
     <div className="container mx-auto px-4 py-12">
@@ -22,7 +22,7 @@ export default function QuizzesPage() {
         {quizzes.map((quizLesson) => (
           <Card key={quizLesson.id} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
-              <CardTitle className="text-xl font-headline">{quizLesson.unit} Quiz</CardTitle>
+              <CardTitle className="text-xl font-headline">Unit {quizLesson.unit} Quiz</CardTitle>
               <CardDescription className="text-lg">{quizLesson.title}</CardDescription>
             </CardHeader>
             <CardFooter className="mt-auto">

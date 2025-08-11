@@ -1,235 +1,115 @@
 import type { Lesson } from '@/types';
 
-export const mockLessons: Lesson[] = [
-  {
-    id: 'unit-1',
-    unit: 'Unit 1',
-    title: 'Around Town',
+const unit1: Omit<Lesson, 'id'> = {
+    unit: 1,
+    title: "Around the City",
     grammar: [
-      {
-        rule: 'Present Simple for Scheduled Events',
-        rule_ar: 'المضارع البسيط للأحداث المجدولة',
-        explanation_en:
-          "We use the Present Simple tense to talk about events that are scheduled or timetabled, such as transport times, opening hours, and lessons. For plural subjects, use the base form of the verb. For singular third person (he/she/it), add 's' or 'es' to the verb.",
-        explanation_ar:
-          'نستخدم زمن المضارع البسيط للحديث عن الأحداث التي لها مواعيد ثابتة، مثل مواعيد المواصلات، أوقات العمل، والحصص الدراسية. مع الفاعل الجمع نستخدم الفعل في صورته الأساسية، ومع المفرد الغائب (هو/هي/غير العاقل) نضيف (s) أو (es) للفعل.',
-        signal_words_en: [
-          'every day',
-          'every week',
-          'on Mondays',
-          'at 8 am',
-          'always',
-          'usually',
-          'often',
-          'never',
-          'in the morning',
-        ],
-        signal_words_ar: [
-          'كل يوم',
-          'كل أسبوع',
-          'أيام الإثنين',
-          'الساعة 8 صباحًا',
-          'دائمًا',
-          'عادةً',
-          'غالبًا',
-          'أبدًا',
-          'في الصباح',
-        ],
-        structure_en: {
-          affirmative: 'Subject + Verb(s/es) + Object',
-          negative: 'Subject + do/does not + Base Verb + Object',
-          question: 'Do/Does + Subject + Base Verb + Object?',
+        {
+            rule: "Prepositions of place",
+            details: {
+                "in": "في - The cat is in the box.",
+                "on": "على - The book is on the table.",
+                "under": "تحت - The shoes are under the bed.",
+                "next to": "بجانب - The bank is next to the school.",
+                "between": "بين - The supermarket is between the bank and the park.",
+                "opposite": "مقابل - The hospital is opposite the cinema."
+            },
+            note: "بنستخدم حرف الجر قبل اسم المكان علشان نوضح موقعه."
         },
-        structure_ar: {
-          affirmative: 'الفاعل + الفعل (s/es) + المفعول',
-          negative: 'الفاعل + do/does not + الفعل في صورته الأساسية + المفعول',
-          question: 'Do/Does + الفاعل + الفعل في صورته الأساسية + المفعول؟',
-        },
-        examples: [
-          { en: 'The train leaves at 8:20.', ar: 'يغادر القطار في الساعة 8:20.' },
-          { en: 'The museum opens at 9 am.', ar: 'يفتح المتحف في الساعة 9 صباحًا.' },
-          { en: 'The shop closes at 5 pm.', ar: 'يغلق المتجر في الساعة 5 مساءً.' },
-        ],
-      },
-      {
-        rule: 'Prepositions of Time and Place',
-        rule_ar: 'حروف الجر الخاصة بالوقت والمكان',
-        explanation_en:
-          "Prepositions of time show when something happens. 'On' is used for days and dates, 'at' for specific times, and 'in' for months, years, and parts of the day. Prepositions of place describe where something is: 'next to', 'between', 'opposite', 'on the corner'.",
-        explanation_ar:
-          'توضح حروف الجر الخاصة بالوقت متى يحدث الشيء. نستخدم (on) مع الأيام والتواريخ، و(at) مع الأوقات المحددة، و(in) مع الشهور والسنوات وأجزاء اليوم. أما حروف الجر الخاصة بالمكان فتصف موقع الشيء مثل: (next to) بجوار، (between) بين، (opposite) مقابل، (on the corner) على الزاوية.',
-        signal_words_en: [
-          'on Friday',
-          'at 10 am',
-          'in July',
-          'next to',
-          'between',
-          'opposite',
-          'on the corner',
-        ],
-        signal_words_ar: [
-          'يوم الجمعة',
-          'الساعة 10 صباحًا',
-          'في يوليو',
-          'بجوار',
-          'بين',
-          'مقابل',
-          'على الزاوية',
-        ],
-        structure_en: {
-          affirmative: 'Subject + Verb + Preposition of Time + Time expression',
-          negative: 'Subject + Verb + Preposition of Place + Location',
-          question: 'N/A',
-        },
-        structure_ar: {
-          affirmative: 'الفاعل + الفعل + حرف الجر الخاص بالوقت + تعبير الوقت',
-          negative: 'الفاعل + الفعل + حرف الجر الخاص بالمكان + الموقع',
-          question: 'غير متاح',
-        },
-        examples: [
-          {
-            en: 'We have English on Thursday at 10 am.',
-            ar: 'لدينا لغة إنجليزية يوم الخميس الساعة 10 صباحًا.',
-          },
-          { en: 'The bank is opposite the library.', ar: 'البنك مقابل المكتبة.' },
-          { en: 'The park is next to the school.', ar: 'الحديقة بجوار المدرسة.' },
-        ],
-      },
+        {
+            rule: "Giving Directions",
+            details: {
+                "Go straight on": "امشي على طول",
+                "Turn left": "لف شمال",
+                "Turn right": "لف يمين",
+                "Cross the street": "اعبر الشارع",
+                "It’s on your left/right": "هي على شمالك / يمينك"
+            },
+            note: "في الاتجاهات بنستخدم فعل أمر (imperative) لنعطي تعليمات مباشرة."
+        }
     ],
     vocabulary: [
-      { en: 'museum', ar: 'متحف' },
-      { en: 'aquarium', ar: 'حوض أسماك' },
-      { en: 'library', ar: 'مكتبة' },
-      { en: 'botanical gardens', ar: 'حدائق نباتية' },
-      { en: 'station', ar: 'محطة' },
-      { en: 'market', ar: 'سوق' },
-      { en: 'restaurant', ar: 'مطعم' },
-      { en: 'bank', ar: 'بنك' },
-      { en: 'sports centre', ar: 'مركز رياضي' },
-      { en: 'corner', ar: 'زاوية' },
+        {"english": "museum", "arabic": "متحف"},
+        {"english": "hospital", "arabic": "مستشفى"},
+        {"english": "post office", "arabic": "مكتب بريد"},
+        {"english": "park", "arabic": "حديقة"},
+        {"english": "bank", "arabic": "بنك"},
+        {"english": "cinema", "arabic": "سينما"},
+        {"english": "straight", "arabic": "مستقيم"},
+        {"english": "left", "arabic": "يسار"},
+        {"english": "right", "arabic": "يمين"},
+        {"english": "opposite", "arabic": "مقابل"}
     ],
-    quizzes: [
-      {
-        question: 'The museum ____ at 9 am.',
-        options: ['opens', 'open', 'opening', 'opened'],
-        answer: 'opens',
-      },
-      {
-        question: 'I go swimming ____ the afternoon on Saturdays.',
-        options: ['on', 'at', 'in', 'by'],
-        answer: 'in',
-      },
-      {
-        question: 'The train to Port Said ____ this station at 3:15.',
-        options: ['leave', 'leaves', 'leaving', 'left'],
-        answer: 'leaves',
-      },
-      {
-        question: 'The aquarium is ____ the botanical gardens.',
-        options: ['next to', 'on', 'between', 'opposite'],
-        answer: 'opposite',
-      },
-      {
-        question: 'Which sentence is correct?',
-        options: [
-          'I have English on Thursday at 10 am.',
-          'I have English in Thursday at 10 am.',
-          'I have English by Thursday at 10 am.',
-          'I have English to Thursday at 10 am.',
+    conversations: [
+        {"text": "Excuse me, how can I get to the museum?"},
+        {"text": "Go straight on, then turn left. The museum is opposite the park."},
+        {"text": "Where is the nearest post office?"},
+        {"text": "It’s next to the bank, opposite the cinema."}
+    ],
+    questions: {
+        mcq: [
+            {
+                question: "The hospital is ____ the cinema.",
+                options: ["next to", "opposite", "on", "under"],
+                answer: "opposite",
+                explanation: "'Opposite' means facing each other across a street."
+            },
+            {
+                question: "Go ____ on, then turn right.",
+                options: ["straight", "opposite", "between", "under"],
+                answer: "straight",
+                explanation: "'Go straight on' is used to tell someone to keep moving forward."
+            },
+            {
+                question: "The bank is ____ the park and the post office.",
+                options: ["between", "next to", "opposite", "under"],
+                answer: "between",
+                explanation: "'Between' is used when something is in the middle of two places."
+            },
+            {
+                question: "Turn ____ at the traffic lights.",
+                options: ["straight", "left", "opposite", "under"],
+                answer: "left",
+                explanation: "'Turn left' means change direction to the left."
+            },
+            {
+                question: "The supermarket is ____ the corner.",
+                options: ["at", "in", "on", "under"],
+                answer: "at",
+                explanation: "'At the corner' is the correct preposition phrase."
+            }
         ],
-        answer: 'I have English on Thursday at 10 am.',
-      },
-      {
-        question: 'Where is the bank?',
-        options: [
-          'It’s next to the aquarium.',
-          'It’s between the museum and the restaurant.',
-          'It’s opposite the library.',
-          'It’s on the corner of the botanical gardens.',
-        ],
-        answer: 'It’s next to the aquarium.',
-      },
-      {
-        question: 'The shop ____ at 5 pm every day.',
-        options: ['close', 'closes', 'closing', 'closed'],
-        answer: 'closes',
-      },
-      {
-        question: 'We have English ____ Monday mornings.',
-        options: ['on', 'at', 'in', 'by'],
-        answer: 'on',
-      },
-      {
-        question: 'The park is ____ the school and the market.',
-        options: ['between', 'next to', 'opposite', 'on'],
-        answer: 'between',
-      },
-      {
-        question: 'Ismailia is ____ Port Said and Suez.',
-        options: ['between', 'opposite', 'next to', 'on'],
-        answer: 'between',
-      },
-      {
-        question: 'We have breakfast ____ 7 am.',
-        options: ['at', 'on', 'in', 'by'],
-        answer: 'at',
-      },
-      {
-        question: 'The film starts ____ 9 o’clock.',
-        options: ['in', 'at', 'on', 'by'],
-        answer: 'at',
-      },
-      {
-        question: 'She goes jogging ____ the morning.',
-        options: ['at', 'in', 'on', 'by'],
-        answer: 'in',
-      },
-      {
-        question: 'The post office is ____ the bank.',
-        options: ['next to', 'opposite', 'between', 'on'],
-        answer: 'next to',
-      },
-      {
-        question: 'The school is ____ the library.',
-        options: ['opposite', 'next to', 'between', 'at'],
-        answer: 'opposite',
-      },
-      {
-        question: 'They play football ____ Fridays.',
-        options: ['on', 'at', 'in', 'by'],
-        answer: 'on',
-      },
-      {
-        question: 'My birthday is ____ June 15th.',
-        options: ['at', 'on', 'in', 'by'],
-        answer: 'on',
-      },
-      {
-        question: 'The lesson finishes ____ noon.',
-        options: ['in', 'at', 'on', 'by'],
-        answer: 'at',
-      },
-      {
-        question: 'The library ____ at 8:30 am.',
-        options: ['opens', 'open', 'opening', 'opened'],
-        answer: 'opens',
-      },
-      {
-        question: 'We have lunch ____ the afternoon.',
-        options: ['on', 'at', 'in', 'by'],
-        answer: 'in',
-      },
-    ],
-    listening: [
-      { audio: 'unit1_dialogue1.mp3', text: 'Excuse me, how can I get to the museum?' },
-      {
-        audio: 'unit1_dialogue2.mp3',
-        text: 'Go straight on, then turn left. The museum is opposite the park.',
-      },
-      { audio: 'unit1_dialogue3.mp3', text: 'Is there a bank near here?' },
-      { audio: 'unit1_dialogue4.mp3', text: 'Yes, it’s next to the post office.' },
-      { audio: 'unit1_dialogue5.mp3', text: 'What time does the train leave?' },
-      { audio: 'unit1_dialogue6.mp3', text: 'It leaves at 8:20 from platform 3.' },
-    ],
-  },
+        "true_false": [
+            {
+                question: "'Opposite' means next to something.",
+                answer: false,
+                explanation: "'Opposite' means facing across from something, not beside it."
+            },
+            {
+                question: "'Between' is used for one place between two other places.",
+                answer: true,
+                explanation: "It shows a position in the middle of two points."
+            },
+            {
+                question: "'Go straight on' means walk in a circle.",
+                answer: false,
+                explanation: "It means to continue in the same direction."
+            },
+            {
+                question: "The word 'museum' means متحف in Arabic.",
+                answer: true,
+                explanation: "'Museum' is a place where historical and cultural objects are kept."
+            },
+            {
+                question: "'Turn right' means move to the left.",
+                answer: false,
+                explanation: "It means to change direction to the right side."
+            }
+        ]
+    }
+};
+
+export const mockLessons: Lesson[] = [
+  { ...unit1, id: `unit-${unit1.unit}` },
+  // Add other units here when they are ready
 ];
