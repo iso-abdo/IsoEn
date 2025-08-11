@@ -11,7 +11,8 @@ import BackButton from '@/components/back-button';
 // 'use client'; 
 
 export default function LessonListeningPage({ params }: { params: { id: string } }) {
-  const lesson = mockLessons.find((l) => l.id === params.id);
+  const lessonId = params.id;
+  const lesson = mockLessons.find((l) => l.id === lessonId);
 
   if (!lesson || !lesson.listening) {
     notFound();

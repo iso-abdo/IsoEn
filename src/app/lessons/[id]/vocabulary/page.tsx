@@ -6,7 +6,8 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import BackButton from '@/components/back-button';
 
 export default function LessonVocabularyPage({ params }: { params: { id: string } }) {
-  const lesson = mockLessons.find((l) => l.id === params.id);
+  const lessonId = params.id;
+  const lesson = mockLessons.find((l) => l.id === lessonId);
 
   if (!lesson) {
     notFound();

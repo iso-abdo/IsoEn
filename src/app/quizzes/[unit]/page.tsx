@@ -6,7 +6,8 @@ import { Card, CardDescription, CardHeader, CardTitle } from '@/components/ui/ca
 import BackButton from '@/components/back-button';
 
 export default function QuizPage({ params }: { params: { unit: string } }) {
-  const lesson = mockLessons.find((l) => l.id === params.unit);
+  const lessonId = params.unit;
+  const lesson = mockLessons.find((l) => l.id === lessonId);
 
   if (!lesson || !lesson.quizzes) {
     notFound();
