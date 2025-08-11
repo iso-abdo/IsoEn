@@ -1,7 +1,8 @@
 
+
 import { mockLessons } from '@/lib/mock-data';
 import { notFound } from 'next/navigation';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import {
@@ -10,6 +11,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
+import BackButton from '@/components/back-button';
 
 
 export default function LessonGrammarPage({ params }: { params: { id: string } }) {
@@ -29,11 +31,16 @@ export default function LessonGrammarPage({ params }: { params: { id: string } }
 
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
-      <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
-          {lesson.title}: Grammar
-        </h1>
-        <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+       <div className="relative mb-12 text-center">
+        <div className="absolute top-1/2 -translate-y-1/2 left-0">
+            <BackButton />
+        </div>
+        <div>
+            <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
+            {lesson.title}: Grammar
+            </h1>
+            <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+        </div>
       </div>
 
       <Accordion type="single" collapsible className="w-full space-y-4">

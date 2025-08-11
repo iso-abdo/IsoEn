@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Volume2 } from 'lucide-react';
+import BackButton from '@/components/back-button';
 
 // This is a client component because we will add audio playback functionality
 // For now, we are just displaying the text and a button.
@@ -25,11 +26,16 @@ export default function LessonListeningPage({ params }: { params: { id: string }
 
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
-      <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
-          {lesson.title}: Listening
-        </h1>
-        <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+      <div className="relative mb-12 text-center">
+         <div className="absolute top-1/2 -translate-y-1/2 left-0">
+            <BackButton />
+        </div>
+        <div>
+            <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
+            {lesson.title}: Listening
+            </h1>
+            <p className="mt-2 text-2xl text-muted-foreground">{lesson.unit}</p>
+        </div>
       </div>
 
       <Card>

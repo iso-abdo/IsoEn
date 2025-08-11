@@ -4,7 +4,6 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/header';
 import { ThemeProvider } from '@/components/theme-provider';
-import BackToTop from '@/components/back-to-top';
 
 export const metadata: Metadata = {
   title: 'IsoEn',
@@ -42,7 +41,6 @@ export default function RootLayout({
             <main className="flex-1">{children}</main>
           </div>
           <Toaster />
-          <BackToTop />
         </ThemeProvider>
       </body>
     </html>
