@@ -1,17 +1,19 @@
 
-export interface GrammarDetail {
-  [key: string]: string;
-}
-
 export interface GrammarRule {
   rule: string;
-  details: GrammarDetail;
-  note: string;
+  rule_ar: string;
+  explanation_en: string;
+  explanation_ar: string;
+  signal_words_en: string[];
+  signal_words_ar: string[];
+  structure_en: { [key: string]: string };
+  structure_ar: { [key: string]: string };
+  examples: { en: string; ar: string }[];
 }
 
 export interface Vocabulary {
-  english: string;
-  arabic: string;
+  en: string;
+  ar: string;
 }
 
 export interface McqQuestion {
@@ -37,8 +39,9 @@ export interface Conversation {
 }
 
 export interface Lesson {
-  id: string; // derived from unit number
+  id: string; 
   unit: number;
+  lesson: number;
   title: string;
   grammar: GrammarRule[];
   vocabulary: Vocabulary[];

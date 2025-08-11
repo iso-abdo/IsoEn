@@ -22,7 +22,7 @@ export default function QuizzesPage() {
         {quizzes.map((quizLesson) => (
           <Card key={quizLesson.id} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
-              <CardTitle className="text-xl font-headline">Unit {quizLesson.unit} Quiz</CardTitle>
+              <CardTitle className="text-xl font-headline">Unit {quizLesson.unit} Lesson {quizLesson.lesson} Quiz</CardTitle>
               <CardDescription className="text-lg">{quizLesson.title}</CardDescription>
             </CardHeader>
             <CardFooter className="mt-auto">

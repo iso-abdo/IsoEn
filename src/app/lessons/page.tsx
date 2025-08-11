@@ -39,7 +39,7 @@ export default function LessonsPage() {
               {lessons.map((lesson) => (
                 <Card key={lesson.id} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
                   <CardHeader>
-                    <CardTitle className="text-xl font-headline">{lesson.title}</CardTitle>
+                    <CardTitle className="text-xl font-headline">Lesson {lesson.lesson}: {lesson.title}</CardTitle>
                     <CardDescription className="text-lg">Unit {lesson.unit}</CardDescription>
                   </CardHeader>
                   <CardFooter className="mt-auto">
