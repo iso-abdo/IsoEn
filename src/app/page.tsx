@@ -75,7 +75,7 @@ export default function Home() {
               Look up words, hear how they are pronounced, and see them in context.
             </p>
             <Link href="/dictionary">
-                <Fancy3DButton variant='ghost' size='md' icon={<ArrowRight/>}>
+                <Fancy3DButton variant='sky' size='md' icon={<ArrowRight/>}>
                     Open Dictionary
                 </Fancy3DButton>
             </Link>
@@ -97,7 +97,7 @@ export default function Home() {
               Test your overall knowledge with multiple choice, true/false, and fill-in-the-blank questions.
             </p>
              <Link href="/question-bank">
-                <Fancy3DButton variant='primary' size='md' icon={<ArrowRight/>}>
+                <Fancy3DButton variant='orange' size='md' icon={<ArrowRight/>}>
                     Go to Question Bank
                 </Fancy3DButton>
             </Link>
@@ -119,7 +119,7 @@ export default function Home() {
               Prepare for your finals with a series of exams covering all the material from the first term. Each exam contains 40 random questions.
             </p>
              <Link href="/final-exams">
-                <Fancy3DButton variant='accent' size='md' icon={<ArrowRight/>}>
+                <Fancy3DButton variant='ghost' size='md' icon={<ArrowRight/>}>
                     Go to Final Exams
                 </Fancy3DButton>
             </Link>

@@ -5,7 +5,7 @@ import { motion, useMotionValue, useTransform } from 'framer-motion';
 
 type Fancy3DButtonProps = {
   children: React.ReactNode;
-  variant?: 'primary' | 'ghost' | 'accent';
+  variant?: 'primary' | 'ghost' | 'accent' | 'orange' | 'sky';
   size?: 'sm' | 'md' | 'lg';
   icon?: React.ReactNode;
   onClick?: (event: React.MouseEvent<HTMLButtonElement> | React.KeyboardEvent<HTMLButtonElement>) => void;
@@ -38,8 +38,8 @@ export default function Fancy3DButton({
     const mq = window.matchMedia('(pointer: coarse)');
     setSupportsPointer(!mq.matches);
     const handler = (e: MediaQueryListEvent) => setSupportsPointer(!e.matches);
-    try { mq.addEventListener('change', handler); } catch(e) { (mq as any).addListener(handler); }
-    return () => { try { mq.removeEventListener('change', handler);} catch(e){ (mq as any).removeListener(handler); } };
+    try { mq.addEventListener('change', handler); } catch(e) { (e as any).addListener(handler); }
+    return () => { try { mq.removeEventListener('change', handler);} catch(e){ (e as any).removeListener(handler); } };
   }, []);
 
   const handleMove = useCallback((e: React.MouseEvent<HTMLButtonElement>) => {
@@ -80,6 +80,18 @@ export default function Fancy3DButton({
       ring: 'ring-white/20',
       glow: 'shadow-[0_10px_30px_rgba(0,0,0,0.18)]',
       inner: 'bg-gradient-to-b from-white/6 to-white/3'
+    },
+    orange: {
+        bg: 'bg-gradient-to-tr from-orange-400 via-amber-500 to-yellow-500',
+        ring: 'ring-orange-300/50',
+        glow: 'shadow-[0_15px_40px_rgba(251,146,60,0.2)]',
+        inner: 'bg-gradient-to-b from-white/20 to-white/5'
+    },
+    sky: {
+        bg: 'bg-gradient-to-tr from-sky-400 via-cyan-400 to-blue-500',
+        ring: 'ring-sky-300/50',
+        glow: 'shadow-[0_15px_40px_rgba(56,189,248,0.18)]',
+        inner: 'bg-gradient-to-b from-white/20 to-white/5'
     }
   };
 
