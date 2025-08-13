@@ -1058,6 +1058,381 @@ const unit3Lesson3: Omit<Lesson, 'id'> = {
   }
 };
 
+const unit4Lesson1: Omit<Lesson, 'id'> = {
+    unit: 4,
+    lesson: 1,
+    title: "Future Plans & Predictions (be going to / will)",
+    grammar: [
+        {
+          rule: "Be going to (intentions & plans)",
+          details: {
+            "usage": "للنوايا والخطط المسبقة، وللتنبؤ المبني على دليل واضح.",
+            "structure": "Subject + am/is/are + going to + base verb",
+            "examples": [
+              "I am going to visit my uncle this weekend.",
+              "Look at the clouds! It is going to rain."
+            ],
+            "notes": [
+              "am مع I، is مع he/she/it، are مع we/you/they.",
+              "بعد going to يأتي الفعل في صورته الأساسية."
+            ]
+          },
+          note: "للنوايا والخطط المسبقة."
+        },
+        {
+          rule: "Will (instant decisions / promises / predictions)",
+          details: {
+            "usage": "قرارات لحظية، وعود، عَروض مساعدة، وتنبؤات عامة.",
+            "structure": "Subject + will + base verb",
+            "examples": [
+              "I will help you with your homework.",
+              "I think Egypt will win the match."
+            ],
+            "notes": [
+              "لنفي: will not (won't) + base verb.",
+              "في السؤال: Will + subject + base verb?"
+            ]
+          },
+          note: "للقرارات اللحظية والتنبؤات العامة."
+        },
+        {
+          rule: "Future time expressions",
+          details: {
+            "list": ["tomorrow", "next week/month/year", "soon", "in the future", "this evening"]
+          },
+          note: "تعبيرات زمنية تستخدم مع المستقبل."
+        }
+      ],
+      vocabulary: [
+        {"english": "plan", "arabic": "خطة"},
+        {"english": "intention", "arabic": "نية"},
+        {"english": "prediction", "arabic": "تنبؤ"},
+        {"english": "promise", "arabic": "وعد"},
+        {"english": "decision", "arabic": "قرار"},
+        {"english": "schedule", "arabic": "جدول"},
+        {"english": "soon", "arabic": "قريبًا"},
+        {"english": "later", "arabic": "لاحقًا"},
+        {"english": "this evening", "arabic": "هذا المساء"},
+        {"english": "in the future", "arabic": "في المستقبل"}
+      ],
+      conversations: [
+        {"text": "A: What are you going to do this evening?"},
+        {"text": "B: I’m going to study science. And you?"},
+        {"text": "A: I think I will watch a documentary."},
+        {"text": "B: Great! I will send you the link."}
+      ],
+      questions: {
+        mcq: [
+          {
+            "question": "Look at those dark clouds! It ____ soon.",
+            "options": ["will rain", "is going to rain", "rains", "is raining"],
+            "answer": "is going to rain",
+            "explanation": "تنبؤ مبني على دليل واضح (غيوم)."
+          },
+          {
+            "question": "I forgot my pen. — Don’t worry, I ____ lend you one.",
+            "options": ["am going to", "will", "am", "going to"],
+            "answer": "will",
+            "explanation": "قرار لحظي/عرض مساعدة → will."
+          },
+          {
+            "question": "She ____ visit her grandmother next Friday (plan).",
+            "options": ["is going to", "will", "goes to", "is"],
+            "answer": "is going to",
+            "explanation": "خطة محددة مسبقًا → going to."
+          },
+          {
+            "question": "They think our team ____ the match.",
+            "options": ["is going to wins", "will win", "wins", "is winning"],
+            "answer": "will win",
+            "explanation": "تنبؤ عام بدون دليل مباشر → will + base verb."
+          },
+          {
+            "question": "____ you help me with this exercise? — Sure.",
+            "options": ["Are", "Do", "Will", "Did"],
+            "answer": "Will",
+            "explanation": "طلب مساعدة في المستقبل → Will you ...?"
+          }
+        ],
+        "true_false": [
+          {
+            "question": "We use 'going to' for plans decided before speaking.",
+            "answer": true,
+            "explanation": "صح، للنوايا والخطط المسبقة."
+          },
+          {
+            "question": "Negative of 'will' is 'won't'.",
+            "answer": true,
+            "explanation": "will not = won't."
+          },
+          {
+            "question": "After 'going to' we add '-ing'.",
+            "answer": false,
+            "explanation": "بيجي بعدها الفعل في صورته الأساسية."
+          },
+          {
+            "question": "'Tomorrow' is a future time expression.",
+            "answer": true,
+            "explanation": "تعبير زمني للمستقبل."
+          },
+          {
+            "question": "We must always use 'will' for the future.",
+            "answer": false,
+            "explanation": "في بدائل: going to / Present Continuous للمواعيد."
+          }
+        ]
+      }
+};
+
+const unit4Lesson2: Omit<Lesson, 'id'> = {
+    unit: 4,
+    lesson: 2,
+    title: "Advice & Obligation (should / must / have to) + Health",
+    grammar: [
+        {
+          rule: "Should / Shouldn't (advice)",
+          details: {
+            "usage": "للنصيحة والاقتراح.",
+            "structure": "Subject + should/shouldn't + base verb",
+            "examples": [
+              "You should drink more water.",
+              "You shouldn't eat too much sugar."
+            ],
+            "notes": ["بعد should يأتي الفعل الأساسي بدون to."]
+          },
+          note: "للنصيحة والاقتراح."
+        },
+        {
+          rule: "Must / Mustn't (strong obligation/prohibition)",
+          details: {
+            "usage": "ضرورة قوية أو منع صارم.",
+            "examples": [
+              "You must wear a seat belt.",
+              "You mustn't use your phone while driving."
+            ],
+            "notes": ["mustn't = ممنوع بشدة."]
+          },
+          note: "للضرورة القوية والمنع الصارم."
+        },
+        {
+          rule: "Have to / Don't have to (external rule / lack of necessity)",
+          details: {
+            "usage": "قواعد خارجية/ضرورة عامة، وغياب الضرورة في النفي.",
+            "examples": [
+              "We have to wear uniforms at school.",
+              "You don't have to come early on Friday."
+            ],
+            "notes": ["صيغة الماضي: had to / didn't have to."]
+          },
+          note: "للقواعد الخارجية وغياب الضرورة."
+        }
+      ],
+      vocabulary: [
+        {"english": "healthy", "arabic": "صحي"},
+        {"english": "exercise", "arabic": "تمرين/يمارس الرياضة"},
+        {"english": "balanced diet", "arabic": "نظام غذائي متوازن"},
+        {"english": "vegetables", "arabic": "خضروات"},
+        {"english": "fruit", "arabic": "فاكهة"},
+        {"english": "sugar", "arabic": "سكر"},
+        {"english": "fat", "arabic": "دهون"},
+        {"english": "sleep", "arabic": "نوم/ينام"},
+        {"english": "rest", "arabic": "راحة"},
+        {"english": "doctor's advice", "arabic": "نصيحة الطبيب"}
+      ],
+      conversations: [
+        {"text": "A: I feel tired these days."},
+        {"text": "B: You should sleep earlier and do some exercise."},
+        {"text": "A: Do I have to stop eating sweets?"},
+        {"text": "B: You don't have to stop completely, but you mustn't eat too much."}
+      ],
+      questions: {
+        mcq: [
+          {
+            "question": "You ____ drink enough water every day (advice).",
+            "options": ["must", "should", "have to", "will"],
+            "answer": "should",
+            "explanation": "نصيحة عامة → should."
+          },
+          {
+            "question": "Students ____ wear the school uniform (rule).",
+            "options": ["should", "must", "don't have to", "won't"],
+            "answer": "must",
+            "explanation": "التزام قوي/قاعدة."
+          },
+          {
+            "question": "You ____ eat here. It's forbidden.",
+            "options": ["must", "should", "mustn't", "don't have to"],
+            "answer": "mustn't",
+            "explanation": "منع صريح."
+          },
+          {
+            "question": "We ____ bring our books tomorrow; it's a holiday.",
+            "options": ["must", "don't have to", "should", "mustn't"],
+            "answer": "don't have to",
+            "explanation": "لا توجد ضرورة."
+          },
+          {
+            "question": "Which word means 'نظام غذائي متوازن'?",
+            "options": ["balanced diet", "exercise", "rest", "fat"],
+            "answer": "balanced diet",
+            "explanation": "المعنى الصحيح."
+          }
+        ],
+        "true_false": [
+          {
+            "question": "Mustn't means it's strongly prohibited.",
+            "answer": true,
+            "explanation": "صحيح."
+          },
+          {
+            "question": "Should is stronger than must.",
+            "answer": false,
+            "explanation": "must أقوى من should."
+          },
+          {
+            "question": "'Don't have to' means it's not necessary.",
+            "answer": true,
+            "explanation": "غياب الضرورة."
+          },
+          {
+            "question": "We use 'to' after should.",
+            "answer": false,
+            "explanation": "should + base verb بدون to."
+          },
+          {
+            "question": "A balanced diet includes vegetables and fruit.",
+            "answer": true,
+            "explanation": "صحيح."
+          }
+        ]
+      }
+};
+
+const unit4Lesson3: Omit<Lesson, 'id'> = {
+    unit: 4,
+    lesson: 3,
+    title: "Comparatives & Superlatives + Too/Enough",
+    grammar: [
+        {
+          rule: "Comparatives & Superlatives (short adjectives)",
+          details: {
+            "comparative": "adj + -er + than (taller than, faster than)",
+            "superlative": "the + adj + -est (the tallest, the fastest)",
+            "notes": [
+              "عند انتهاء الصفة بحرف ساكن بعد vowel واحد غالبًا نُضَعِّف الحرف: big → bigger → the biggest.",
+              "صفة منتهية بـ y: happy → happier → the happiest."
+            ],
+            "examples": [
+              "My bike is faster than yours.",
+              "Ali is the tallest in the class."
+            ]
+          },
+          note: "للمقارنة والتفضيل للصفات القصيرة."
+        },
+        {
+          rule: "Comparatives & Superlatives (long adjectives)",
+          details: {
+            "comparative": "more + adjective + than (more interesting than)",
+            "superlative": "the most + adjective (the most interesting)",
+            "examples": [
+              "This book is more useful than that one.",
+              "Math is the most difficult subject for me."
+            ]
+          },
+          note: "للمقارنة والتفضيل للصفات الطويلة."
+        },
+        {
+          rule: "Too / Enough",
+          details: {
+            "usage": [
+              "too + adj/adv + (to + verb): أكثر من اللازم/سالب: It's too cold to swim.",
+              "adj/adv + enough + (to + verb): كفاية/موجب: It's warm enough to play."
+            ]
+          },
+          note: "للتعبير عن الزيادة أو الكفاية."
+        }
+      ],
+      vocabulary: [
+        {"english": "healthy", "arabic": "صحي"},
+        {"english": "fit", "arabic": "رياضي/سليم"},
+        {"english": "strong", "arabic": "قوي"},
+        {"english": "weak", "arabic": "ضعيف"},
+        {"english": "fast", "arabic": "سريع"},
+        {"english": "slow", "arabic": "بطيء"},
+        {"english": "difficult", "arabic": "صعب"},
+        {"english": "easy", "arabic": "سهل"},
+        {"english": "useful", "arabic": "مفيد"},
+        {"english": "comfortable", "arabic": "مريح"}
+      ],
+      conversations: [
+        {"text": "A: Which sport is more popular, football or basketball?"},
+        {"text": "B: Football is more popular. It's the most watched sport here."},
+        {"text": "A: This bag is too heavy to carry."},
+        {"text": "B: Take the smaller one. It's light enough for you."}
+      ],
+      questions: {
+        mcq: [
+          {
+            "question": "Ahmed is ____ than Omar.",
+            "options": ["tall", "taller", "the tallest", "more tall"],
+            "answer": "taller",
+            "explanation": "صفة قصيرة + er + than."
+          },
+          {
+            "question": "This is ____ comfortable chair in the room.",
+            "options": ["more", "the most", "most", "the more"],
+            "answer": "the most",
+            "explanation": "superlative مع صفة طويلة."
+          },
+          {
+            "question": "The water is ____ cold to swim.",
+            "options": ["enough", "too", "more", "very"],
+            "answer": "too",
+            "explanation": "too + adj + to do."
+          },
+          {
+            "question": "Is this bag light ____ to carry?",
+            "options": ["too", "so", "enough", "very"],
+            "answer": "enough",
+            "explanation": "adj + enough."
+          },
+          {
+            "question": "Math is ____ than English for me.",
+            "options": ["difficult", "more difficult", "the most difficult", "too difficult"],
+            "answer": "more difficult",
+            "explanation": "صفة طويلة → more + adj + than."
+          }
+        ],
+        "true_false": [
+          {
+            "question": "We use 'more' with long adjectives for comparatives.",
+            "answer": true,
+            "explanation": "زي: more comfortable."
+          },
+          {
+            "question": "We say 'more tall than'.",
+            "answer": false,
+            "explanation": "الصح: taller than."
+          },
+          {
+            "question": "'The biggest' is a superlative.",
+            "answer": true,
+            "explanation": "the + adj + est."
+          },
+          {
+            "question": "'Too' often has a negative meaning (excess).",
+            "answer": true,
+            "explanation": "يعني أكثر من اللازم."
+          },
+          {
+            "question": "We must always use 'than' with superlatives.",
+            "answer": false,
+            "explanation": "superlative غالبًا مع the + in/of."
+          }
+        ]
+      }
+};
+
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
   { ...unit1Lesson2, id: `unit-${unit1Lesson2.unit}-lesson-${unit1Lesson2.lesson}` },
@@ -1068,9 +1443,13 @@ export const mockLessons: Lesson[] = [
   { ...unit3Lesson1, id: `unit-${unit3Lesson1.unit}-lesson-${unit3Lesson1.lesson}` },
   { ...unit3Lesson2, id: `unit-${unit3Lesson2.unit}-lesson-${unit3Lesson2.lesson}` },
   { ...unit3Lesson3, id: `unit-${unit3Lesson3.unit}-lesson-${unit3Lesson3.lesson}` },
+  { ...unit4Lesson1, id: `unit-${unit4Lesson1.unit}-lesson-${unit4Lesson1.lesson}` },
+  { ...unit4Lesson2, id: `unit-${unit4Lesson2.unit}-lesson-${unit4Lesson2.lesson}` },
+  { ...unit4Lesson3, id: `unit-${unit4Lesson3.unit}-lesson-${unit4Lesson3.lesson}` },
   // Placeholder lessons for other units to ensure the UI works as expected.
   // In a real application, these would come from a database.
-  { unit: 4, lesson: 1, id: 'unit-4-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 5, lesson: 1, id: 'unit-5-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 6, lesson: 1, id: 'unit-6-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
 ];
+
+    
