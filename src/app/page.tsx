@@ -1,6 +1,6 @@
-import { Button } from '@/components/ui/button';
+import Fancy3DButton from '@/components/fancy-3d-button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { BookOpen, CheckCircle, BookMarked, HelpCircle, ClipboardCheck } from 'lucide-react';
+import { BookOpen, CheckCircle, BookMarked, HelpCircle, ClipboardCheck, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
@@ -30,9 +30,11 @@ export default function Home() {
             <p className="mb-4 text-muted-foreground">
               Each lesson provides clear explanations in English and Arabic, along with practical examples to help you understand.
             </p>
-            <Button asChild className="w-full md:w-auto">
-              <Link href="/lessons">Browse Lessons</Link>
-            </Button>
+            <Link href="/lessons">
+              <Fancy3DButton variant="primary" size="md" icon={<ArrowRight />}>
+                Browse Lessons
+              </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
 
@@ -50,9 +52,11 @@ export default function Home() {
             <p className="mb-4 text-muted-foreground">
               Reinforce your learning and track your progress by taking quizzes. Get immediate feedback on your answers.
             </p>
-            <Button asChild className="w-full md:w-auto">
-              <Link href="/quizzes">Take a Quiz</Link>
-            </Button>
+            <Link href="/quizzes">
+                <Fancy3DButton variant='accent' size='md' icon={<ArrowRight/>}>
+                    Take a Quiz
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
         
@@ -70,9 +74,11 @@ export default function Home() {
             <p className="mb-4 text-muted-foreground">
               Look up words, hear how they are pronounced, and see them in context.
             </p>
-            <Button asChild className="w-full md:w-auto">
-              <Link href="/dictionary">Open Dictionary</Link>
-            </Button>
+            <Link href="/dictionary">
+                <Fancy3DButton variant='ghost' size='md' icon={<ArrowRight/>}>
+                    Open Dictionary
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
 
@@ -90,9 +96,11 @@ export default function Home() {
             <p className="mb-4 text-muted-foreground">
               Test your overall knowledge with multiple choice, true/false, and fill-in-the-blank questions.
             </p>
-            <Button asChild className="w-full md:w-auto">
-              <Link href="/question-bank">Go to Question Bank</Link>
-            </Button>
+             <Link href="/question-bank">
+                <Fancy3DButton variant='primary' size='md' icon={<ArrowRight/>}>
+                    Go to Question Bank
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
 
@@ -110,9 +118,11 @@ export default function Home() {
             <p className="mb-4 text-muted-foreground">
               Prepare for your finals with a series of exams covering all the material from the first term. Each exam contains 40 random questions.
             </p>
-            <Button asChild className="w-full md:w-auto">
-              <Link href="/final-exams">Go to Final Exams</Link>
-            </Button>
+             <Link href="/final-exams">
+                <Fancy3DButton variant='accent' size='md' icon={<ArrowRight/>}>
+                    Go to Final Exams
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
       </section>
