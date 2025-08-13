@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { BookOpen, CheckCircle, BookMarked } from 'lucide-react';
+import { BookOpen, CheckCircle, BookMarked, HelpCircle } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2">
         <Card className="hover:shadow-lg transition-shadow duration-300">
           <CardHeader className="flex flex-row items-center gap-4">
             <BookOpen className="w-10 h-10 text-primary" />
@@ -40,9 +40,9 @@ export default function Home() {
           <CardHeader className="flex flex-row items-center gap-4">
             <CheckCircle className="w-10 h-10 text-primary" />
             <div>
-              <CardTitle className="text-2xl font-headline">Test Your Knowledge</CardTitle>
+              <CardTitle className="text-2xl font-headline">Lesson Quizzes</CardTitle>
               <CardDescription>
-                Challenge yourself with multiple-choice quizzes on various topics.
+                Challenge yourself with quizzes based on the lessons.
               </CardDescription>
             </div>
           </CardHeader>
@@ -56,7 +56,7 @@ export default function Home() {
           </CardContent>
         </Card>
         
-        <Card className="hover:shadow-lg transition-shadow duration-300 md:col-span-2 lg:col-span-1">
+        <Card className="hover:shadow-lg transition-shadow duration-300">
           <CardHeader className="flex flex-row items-center gap-4">
             <BookMarked className="w-10 h-10 text-primary" />
             <div>
@@ -72,6 +72,26 @@ export default function Home() {
             </p>
             <Button asChild className="w-full md:w-auto">
               <Link href="/dictionary">Open Dictionary</Link>
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card className="hover:shadow-lg transition-shadow duration-300">
+          <CardHeader className="flex flex-row items-center gap-4">
+            <HelpCircle className="w-10 h-10 text-primary" />
+            <div>
+              <CardTitle className="text-2xl font-headline">Question Bank</CardTitle>
+              <CardDescription>
+                Practice with a large set of various questions.
+              </CardDescription>
+            </div>
+          </CardHeader>
+          <CardContent>
+            <p className="mb-4 text-muted-foreground">
+              Test your overall knowledge with multiple choice, true/false, and fill-in-the-blank questions.
+            </p>
+            <Button asChild className="w-full md:w-auto">
+              <Link href="/question-bank">Go to Question Bank</Link>
             </Button>
           </CardContent>
         </Card>

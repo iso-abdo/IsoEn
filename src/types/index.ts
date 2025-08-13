@@ -55,3 +55,26 @@ export interface DictionaryCategory {
   name: string;
   words: DictionaryEntry[];
 }
+
+// Question Bank types
+export interface QBMCQQuestion {
+  question: string;
+  options: string[];
+  answer: string;
+}
+
+export interface QBTrueFalseQuestion {
+  question: string;
+  answer: boolean;
+}
+
+export interface QBFillBlankQuestion {
+  question: string;
+  answer: string;
+}
+
+export interface QuestionBank {
+  mcq: QBMCQQuestion[];
+  true_false: QBTrueFalseQuestion[];
+  fill_blank: QBFillBlankQuestion[];
+}
