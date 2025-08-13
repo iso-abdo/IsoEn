@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, BookCopy } from 'lucide-react';
+import Fancy3DButton from '@/components/fancy-3d-button';
 
 const units = Array.from({ length: 6 }, (_, i) => i + 1);
 
@@ -29,12 +30,12 @@ export default function LessonsPage() {
                 </CardDescription>
               </div>
             </CardHeader>
-            <CardFooter className="mt-auto">
-              <Button asChild className="w-full">
+            <CardFooter className="mt-auto flex justify-center">
                 <Link href={`/lessons/unit/${unit}`}>
-                  View Lessons <ArrowRight className="ml-2 h-4 w-4" />
+                    <Fancy3DButton variant="primary" size="md" icon={<ArrowRight />}>
+                        View Lessons
+                    </Fancy3DButton>
                 </Link>
-              </Button>
             </CardFooter>
           </Card>
         ))}

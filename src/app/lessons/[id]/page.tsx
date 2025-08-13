@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { BookText, List, MessagesSquare, ArrowRight, CheckCircle } from 'lucide-react';
 import BackButton from '@/components/back-button';
+import Fancy3DButton from '@/components/fancy-3d-button';
 
 export default function LessonDetailPage({ params }: { params: { id: string } }) {
   const lesson = mockLessons.find((l) => l.id === params.id);
@@ -42,12 +43,12 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
               </CardDescription>
             </div>
           </CardHeader>
-          <CardContent>
-            <Button asChild className="w-full">
-              <Link href={`/lessons/${lesson.id}/grammar`}>
-                View Grammar <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+          <CardContent className="flex justify-center">
+            <Link href={`/lessons/${lesson.id}/grammar`}>
+                <Fancy3DButton variant="primary" size="sm" icon={<ArrowRight />}>
+                    View Grammar
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
         
@@ -61,12 +62,12 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
               </CardDescription>
             </div>
           </CardHeader>
-          <CardContent>
-            <Button asChild className="w-full">
-              <Link href={`/lessons/${lesson.id}/vocabulary`}>
-                View Vocabulary <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+          <CardContent className="flex justify-center">
+            <Link href={`/lessons/${lesson.id}/vocabulary`}>
+                <Fancy3DButton variant="primary" size="sm" icon={<ArrowRight />}>
+                    View Vocabulary
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
 
@@ -80,12 +81,12 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
               </CardDescription>
             </div>
           </CardHeader>
-          <CardContent>
-            <Button asChild className="w-full">
-              <Link href={`/lessons/${lesson.id}/conversations`}>
-                Start Practice <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+          <CardContent className="flex justify-center">
+            <Link href={`/lessons/${lesson.id}/conversations`}>
+                <Fancy3DButton variant="accent" size="sm" icon={<ArrowRight />}>
+                    Start Practice
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
 
@@ -99,12 +100,12 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
               </CardDescription>
             </div>
           </CardHeader>
-          <CardContent>
-            <Button asChild className="w-full">
-              <Link href={`/quizzes/${lesson.id}`}>
-                Take Quiz <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+          <CardContent className="flex justify-center">
+            <Link href={`/quizzes/${lesson.id}`}>
+                <Fancy3DButton variant="accent" size="sm" icon={<ArrowRight />}>
+                    Take Quiz
+                </Fancy3DButton>
+            </Link>
           </CardContent>
         </Card>
       </div>

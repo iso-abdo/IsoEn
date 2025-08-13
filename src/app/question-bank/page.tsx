@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
 import { ArrowRight, ListChecks, Binary, PencilLine } from 'lucide-react';
 import { questionBankData } from '@/lib/question-bank-data';
+import Fancy3DButton from '@/components/fancy-3d-button';
 
 const questionTypes = [
   {
@@ -52,12 +52,12 @@ export default function QuestionBankPage() {
                 </CardDescription>
               </div>
             </CardHeader>
-            <CardFooter className="mt-auto">
-              <Button asChild className="w-full">
-                <Link href={href}>
-                  Start Practice <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
+            <CardFooter className="mt-auto flex justify-center">
+              <Link href={href}>
+                <Fancy3DButton variant="primary" size="md" icon={<ArrowRight />}>
+                    Start Practice
+                </Fancy3DButton>
+              </Link>
             </CardFooter>
           </Card>
         ))}

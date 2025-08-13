@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, ClipboardCheck } from 'lucide-react';
+import Fancy3DButton from '@/components/fancy-3d-button';
 
 const exams = Array.from({ length: 10 }, (_, i) => i + 1);
 
@@ -29,12 +30,12 @@ export default function FinalExamsPage() {
                 </CardDescription>
               </div>
             </CardHeader>
-            <CardFooter className="mt-auto">
-              <Button asChild className="w-full">
-                <Link href={`/final-exams/${examId}`}>
-                  Start Exam <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
+            <CardFooter className="mt-auto flex justify-center">
+              <Link href={`/final-exams/${examId}`}>
+                <Fancy3DButton variant="accent" size="md" icon={<ArrowRight />}>
+                  Start Exam
+                </Fancy3DButton>
+              </Link>
             </CardFooter>
           </Card>
         ))}

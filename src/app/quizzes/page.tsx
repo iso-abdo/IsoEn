@@ -3,6 +3,7 @@ import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/comp
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import Fancy3DButton from '@/components/fancy-3d-button';
 
 export default function QuizzesPage() {
   const quizzes = mockLessons.filter(lesson => lesson.questions && (lesson.questions.mcq.length > 0 || lesson.questions.true_false.length > 0));
@@ -25,12 +26,12 @@ export default function QuizzesPage() {
               <CardTitle className="text-xl font-headline">Unit {quizLesson.unit} Lesson {quizLesson.lesson} Quiz</CardTitle>
               <CardDescription className="text-lg">{quizLesson.title}</CardDescription>
             </CardHeader>
-            <CardFooter className="mt-auto">
-              <Button asChild className="w-full">
+            <CardFooter className="mt-auto flex justify-center">
                 <Link href={`/quizzes/${quizLesson.id}`}>
-                  Start Quiz <ArrowRight className="ml-2 h-4 w-4" />
+                    <Fancy3DButton variant="accent" size="md" icon={<ArrowRight />}>
+                        Start Quiz
+                    </Fancy3DButton>
                 </Link>
-              </Button>
             </CardFooter>
           </Card>
         ))}
