@@ -1380,7 +1380,7 @@ const unit5Lesson1: Omit<Lesson, 'id'> = {
                 "Explanation": "Countable nouns are things we can count (apples, bananas). Uncountable nouns are things we cannot count (rice, milk).",
                 "Structure (Countable)": "many / a few + plural noun",
                 "Structure (Uncountable)": "much / a little + uncountable noun",
-                "Examples": [
+                "examples": [
                     "I bought many apples.",
                     "We need a little sugar."
                 ]
@@ -1422,7 +1422,7 @@ const unit5Lesson2: Omit<Lesson, 'id'> = {
                 "Explanation": "'How much' is used with uncountable nouns, and 'How many' is used with countable nouns.",
                 "Structure (Uncountable)": "How much + uncountable noun + verb?",
                 "Structure (Countable)": "How many + plural noun + verb?",
-                "Examples": [
+                "examples": [
                     "How much rice do we need?",
                     "How many eggs are there?"
                 ]
@@ -1464,7 +1464,7 @@ const unit5Lesson3: Omit<Lesson, 'id'> = {
                 "Explanation": "'There is' is used with singular countable and uncountable nouns. 'There are' is used with plural countable nouns.",
                 "Structure (Singular/Uncountable)": "There is + noun",
                 "Structure (Plural)": "There are + plural noun",
-                "Examples": [
+                "examples": [
                     "There is a shop near my house.",
                     "There are many people in the market."
                 ]
@@ -1495,6 +1495,129 @@ const unit5Lesson3: Omit<Lesson, 'id'> = {
     }
 };
 
+const unit6Lesson1: Omit<Lesson, 'id'> = {
+    unit: 6,
+    lesson: 1,
+    title: "Types of Transport",
+    grammar: [
+        {
+            rule: "Present Simple for Routines",
+            details: {
+                "usage": "We use the present simple to talk about routines and habits.",
+                "structure": "Subject + base verb (+ s/es for he/she/it)",
+                 "examples": [
+                    "I usually take the bus to work.",
+                    "She doesn’t drive to school."
+                ]
+            },
+            note: "نستخدم المضارع البسيط للحديث عن العادات والروتين اليومي."
+        }
+    ],
+    vocabulary: [
+        { "english": "bus", "arabic": "حافلة" },
+        { "english": "train", "arabic": "قطار" },
+        { "english": "car", "arabic": "سيارة" },
+        { "english": "bicycle", "arabic": "دراجة" },
+        { "english": "motorbike", "arabic": "دراجة نارية" },
+        { "english": "airplane", "arabic": "طائرة" },
+        { "english": "taxi", "arabic": "تاكسي" },
+        { "english": "boat", "arabic": "قارب" }
+    ],
+    conversations: [
+        { "text": "I usually take the bus to work." },
+        { "text": "She drives her car to school." }
+    ],
+    questions: {
+        mcq: [
+            { "question": "He ____ to work by train every day.", "options": ["go", "goes", "going", "went"], "answer": "goes", "explanation": "Present simple with 'he' requires '-es'." },
+            { "question": "I ____ ride my bike to school.", "options": ["usually", "goes", "went", "am"], "answer": "usually", "explanation": "'Usually' is an adverb of frequency used with present simple." }
+        ],
+        true_false: []
+    }
+};
+
+const unit6Lesson2: Omit<Lesson, 'id'> = {
+    unit: 6,
+    lesson: 2,
+    title: "Asking for Directions",
+    grammar: [
+        {
+            rule: "Imperatives for Directions",
+            details: {
+                "usage": "We use the imperative form to give directions or instructions.",
+                "structure": "Base verb + object",
+                "examples": [
+                    "Turn right at the traffic lights.",
+                    "Don’t cross the road here."
+                ]
+            },
+            note: "نستخدم صيغة الأمر لإعطاء التوجيهات أو التعليمات."
+        }
+    ],
+    vocabulary: [
+        { "english": "straight", "arabic": "مستقيم" },
+        { "english": "left", "arabic": "يسار" },
+        { "english": "right", "arabic": "يمين" },
+        { "english": "intersection", "arabic": "تقاطع" },
+        { "english": "traffic lights", "arabic": "إشارة مرور" },
+        { "english": "road", "arabic": "طريق" },
+        { "english": "bridge", "arabic": "جسر" },
+        { "english": "corner", "arabic": "زاوية" }
+    ],
+    conversations: [
+        { "text": "Go straight and then turn right." },
+        { "text": "Don’t cross the street here." }
+    ],
+    questions: {
+        mcq: [
+            { "question": "____ left at the next corner.", "options": ["Turn", "Go", "Cross", "Stop"], "answer": "Turn", "explanation": "'Turn' is the correct imperative verb here." },
+            { "question": "Don’t ____ the road here.", "options": ["go", "cross", "stop", "turn"], "answer": "cross", "explanation": "'Cross the road' is a common collocation." }
+        ],
+        true_false: []
+    }
+};
+
+const unit6Lesson3: Omit<Lesson, 'id'> = {
+    unit: 6,
+    lesson: 3,
+    title: "At the Airport",
+    grammar: [
+        {
+            rule: "Present Continuous for Current Actions",
+            details: {
+                "usage": "We use the present continuous to talk about actions happening now.",
+                "structure": "Subject + am/is/are + verb-ing",
+                "examples": [
+                    "I am waiting for my flight.",
+                    "They are checking in at the counter."
+                ]
+            },
+            note: "نستخدم المضارع المستمر للحديث عن الأفعال التي تحدث الآن."
+        }
+    ],
+    vocabulary: [
+        { "english": "flight", "arabic": "رحلة جوية" },
+        { "english": "check-in", "arabic": "تسجيل الوصول" },
+        { "english": "boarding pass", "arabic": "بطاقة الصعود" },
+        { "english": "luggage", "arabic": "أمتعة" },
+        { "english": "passport", "arabic": "جواز سفر" },
+        { "english": "security check", "arabic": "فحص أمني" },
+        { "english": "gate", "arabic": "بوابة" },
+        { "english": "departure", "arabic": "مغادرة" }
+    ],
+    conversations: [
+        { "text": "I am waiting for my flight." },
+        { "text": "They are boarding the plane now." }
+    ],
+    questions: {
+        mcq: [
+            { "question": "I ____ waiting for my flight now.", "options": ["am", "is", "are", "be"], "answer": "am", "explanation": "With 'I', we use 'am' in the present continuous." },
+            { "question": "They ____ boarding the plane.", "options": ["am", "is", "are", "be"], "answer": "are", "explanation": "With 'they', we use 'are' in the present continuous." }
+        ],
+        true_false: []
+    }
+};
+
 
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
@@ -1512,9 +1635,12 @@ export const mockLessons: Lesson[] = [
   { ...unit5Lesson1, id: `unit-${unit5Lesson1.unit}-lesson-${unit5Lesson1.lesson}` },
   { ...unit5Lesson2, id: `unit-${unit5Lesson2.unit}-lesson-${unit5Lesson2.lesson}` },
   { ...unit5Lesson3, id: `unit-${unit5Lesson3.unit}-lesson-${unit5Lesson3.lesson}` },
-  // Placeholder lessons for other units to ensure the UI works as expected.
-  // In a real application, these would come from a database.
-  { unit: 6, lesson: 1, id: 'unit-6-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
+  { ...unit6Lesson1, id: `unit-${unit6Lesson1.unit}-lesson-${unit6Lesson1.lesson}` },
+  { ...unit6Lesson2, id: `unit-${unit6Lesson2.unit}-lesson-${unit6Lesson2.lesson}` },
+  { ...unit6Lesson3, id: `unit-${unit6Lesson3.unit}-lesson-${unit6Lesson3.lesson}` },
 ];
+
+    
+
 
     
