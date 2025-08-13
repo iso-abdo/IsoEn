@@ -118,31 +118,40 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
         {
             rule: "Present Simple for Facts",
             details: {
-                "Usage": "نستخدمه للتعبير عن الحقائق العامة أو العادات.",
-                "Structure": "Subject + base verb (+ s/es مع he/she/it)",
-                "Examples": [
+                usage: "نستخدمه للتعبير عن الحقائق العامة أو العادات.",
+                structure: "Subject + base verb (+ s/es مع he/she/it)",
+                examples: [
                     "The museum opens at 9 am.",
                     "We go to school every day."
                 ],
+                notes: [
+                    "مع he/she/it نضيف s للفعل.",
+                    "مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
+                ]
             },
-            note: "مع he/she/it نضيف s للفعل. مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
+             note: "مع he/she/it نضيف s للفعل. مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
         },
         {
             rule: "Wh- Questions",
             details: {
-                "Usage": "للسؤال عن تفاصيل معينة",
-                "Words": {
+                usage: "للسؤال عن تفاصيل معينة",
+                words: {
                     "What": "ماذا",
                     "Where": "أين",
                     "When": "متى",
                     "Who": "من",
                     "How": "كيف"
                 },
-                "Structure": "Wh-word + do/does + subject + base verb?",
-                "Examples": [
+                structure: "Wh-word + do/does + subject + base verb?",
+                examples: [
                     "Where does the bus stop?",
                     "What time do you open?"
                 ],
+                notes: [
+                    "نستخدم does مع he/she/it.",
+                    "نستخدم do مع باقي الضمائر.",
+                    "الفعل بعد do/does يكون في صورته الأساسية."
+                ]
             },
             note: "نستخدم does مع he/she/it. نستخدم do مع باقي الضمائر. الفعل بعد do/does يكون في صورته الأساسية."
         }
@@ -238,29 +247,37 @@ const unit1Lesson3: Omit<Lesson, 'id'> = {
         {
             rule: "There is / There are",
             details: {
-                "usage": "نستخدمها لوصف وجود أشياء أو أماكن.",
-                "structure": {
-                    "singular": "There is + singular noun",
-                    "plural": "There are + plural noun"
+                usage: "نستخدمها لوصف وجود أشياء أو أماكن.",
+                structure: {
+                    singular: "There is + singular noun",
+                    plural: "There are + plural noun"
                 },
-                "examples": [
+                examples: [
                     "There is a museum in the city.",
                     "There are many parks near my house."
                 ],
+                notes: [
+                    "نستخدم There is مع المفرد.",
+                    "نستخدم There are مع الجمع."
+                ]
             },
             note: "نستخدم There is مع المفرد. نستخدم There are مع الجمع."
         },
         {
             rule: "How far / How long",
             details: {
-                "usage": {
+                usage: {
                     "How far": "للسؤال عن المسافة.",
                     "How long": "للسؤال عن المدة."
                 },
-                "examples": [
+                examples: [
                     "How far is the station from here?",
                     "How long does it take to get there?"
                 ],
+                notes: [
+                    "نستخدم 'far' مع الأماكن والمسافة.",
+                    "نستخدم 'long' مع الوقت أو المدة."
+                ]
             },
             note: "نستخدم 'far' مع الأماكن والمسافة. نستخدم 'long' مع الوقت أو المدة."
         }
@@ -348,14 +365,374 @@ const unit1Lesson3: Omit<Lesson, 'id'> = {
     }
 };
 
+const unit2Lesson1: Omit<Lesson, 'id'> = {
+    unit: 2,
+    lesson: 1,
+    title: "Daily Routines & Adverbs of Frequency",
+    grammar: [
+      {
+        rule: "Adverbs of Frequency (always, usually, often, sometimes, rarely, never)",
+        details: {
+          usage: "بتوضح قد إيه الحاجة بتحصل في العادة.",
+          position: "قبل الفعل الرئيسي / بعد فعل to be",
+          examples: [
+            "I usually have breakfast at 7.",
+            "She is often late.",
+            "They never watch TV in the morning."
+          ],
+          notes: [
+            "النسبة التقريبية: always 100% — never 0%.",
+            "بعد فعل to be (am/is/are) بنحط الظرف بعده: She is usually early."
+          ]
+        },
+        note: "تأتي هذه الظروف عادة قبل الفعل الرئيسي (مثل 'eat', 'go') ولكن بعد فعل 'to be' (am, is, are)."
+      },
+      {
+        rule: "Present Simple (المضارع البسيط)",
+        details: {
+          usage: "للعادات والروتين والحقائق.",
+          structure: "Subject + base verb (s/es مع he/she/it)",
+          examples: [
+            "He goes to school by bus.",
+            "We play football on Fridays."
+          ],
+          notes: [
+            "في السؤال: Do/Does + subject + base verb?",
+            "في النفي: don't/doesn't + base verb."
+          ]
+        },
+        note: "نضيف 's' للفعل مع 'he', 'she', 'it'."
+      }
+    ],
+    vocabulary: [
+      {"english": "breakfast", "arabic": "فطور"},
+      {"english": "usually", "arabic": "عادةً"},
+      {"english": "often", "arabic": "غالبًا"},
+      {"english": "sometimes", "arabic": "أحيانًا"},
+      {"english": "rarely", "arabic": "نادرًا"},
+      {"english": "never", "arabic": "أبدًا"},
+      {"english": "bus", "arabic": "أوتوبيس"},
+      {"english": "late", "arabic": "متأخر"},
+      {"english": "early", "arabic": "مبكر"},
+      {"english": "routine", "arabic": "روتين"}
+    ],
+    conversations: [
+      {"text": "A: What time do you usually get up?"},
+      {"text": "B: I usually get up at six o’clock."},
+      {"text": "A: How do you go to school?"},
+      {"text": "B: I often go by bus, but I sometimes walk."}
+    ],
+    questions: {
+      mcq: [
+        {
+          "question": "She ____ gets to school because she lives near.",
+          "options": ["always", "never", "rarely", "hardly"],
+          "answer": "always",
+          "explanation": "'Always' معناها دائمًا، مناسبة مع السبب المذكور."
+        },
+        {
+          "question": "I ____ drink tea in the morning, but not every day.",
+          "options": ["always", "never", "often", "rarely"],
+          "answer": "often",
+          "explanation": "'Often' = غالبًا، أفضل من always/not every day."
+        },
+        {
+          "question": "He ____ his homework after school.",
+          "options": ["do", "does", "doing", "done"],
+          "answer": "does",
+          "explanation": "مع he/she/it نستخدم does في المضارع البسيط."
+        },
+        {
+          "question": "Do you ____ football on Fridays?",
+          "options": ["plays", "playing", "play", "played"],
+          "answer": "play",
+          "explanation": "بعد Do بنستخدم الفعل في صورته الأساسية."
+        },
+        {
+          "question": "They ____ go to the club on weekdays (0%).",
+          "options": ["always", "often", "sometimes", "never"],
+          "answer": "never",
+          "explanation": "'Never' = صفر في المية/أبدًا."
+        }
+      ],
+      true_false: [
+        {
+          "question": "In Present Simple, we add -s with he/she/it.",
+          "answer": true,
+          "explanation": "مثال: He plays / She goes."
+        },
+        {
+          "question": "Adverbs of frequency come after the main verb.",
+          "answer": false,
+          "explanation": "عادةً قبل الفعل الرئيسي: I usually eat. وبعد فعل to be: She is often late."
+        },
+        {
+          "question": "We use 'do' with he/she/it in questions.",
+          "answer": false,
+          "explanation": "نستخدم 'does' مع he/she/it."
+        },
+        {
+          "question": "'Rarely' means غالبًا.",
+          "answer": false,
+          "explanation": "'Rarely' = نادرًا."
+        },
+        {
+          "question": "Present Simple is used for habits.",
+          "answer": true,
+          "explanation": "زي الروتين اليومي."
+        }
+      ]
+    }
+};
+
+const unit2Lesson2: Omit<Lesson, 'id'> = {
+    unit: 2,
+    lesson: 2,
+    title: "Present Simple vs Present Continuous",
+    grammar: [
+      {
+        rule: "Present Continuous (المضارع المستمر)",
+        details: {
+          usage: "أحداث بتحصل دلوقتي/حوالي وقت الكلام أو خطط قريبة.",
+          structure: "Subject + am/is/are + verb-ing",
+          examples: [
+            "She is doing her homework now.",
+            "They are playing in the park."
+          ],
+          notes: [
+            "مع now / at the moment / currently.",
+            "أفعال لا تأتي غالبًا في المستمر: know, like, want, need (أفعال الحالة)."
+          ]
+        },
+        note: "يُستخدم للتعبير عن حدث يقع الآن أو خطط مستقبلية قريبة."
+      },
+      {
+        rule: "Present Simple vs Continuous",
+        details: {
+            "contrast": [
+                "Present Simple: عادات/حقائق. e.g., I go to school every day.",
+                "Present Continuous: يحدث الآن/حول الآن. e.g., I am going to school now."
+              ],
+              "signal_words": {
+                "simple": ["always", "often", "usually", "every day/week"],
+                "continuous": ["now", "right now", "at the moment", "today"]
+              }
+        },
+        note: "المضارع البسيط للروتين والحقائق، والمستمر للأحداث الحالية أو المؤقتة."
+      }
+    ],
+    vocabulary: [
+      {"english": "homework", "arabic": "واجب"},
+      {"english": "park", "arabic": "حديقة"},
+      {"english": "currently", "arabic": "حاليًا"},
+      {"english": "right now", "arabic": "الآن حالًا"},
+      {"english": "today", "arabic": "اليوم"},
+      {"english": "plan", "arabic": "خطة"},
+      {"english": "meeting", "arabic": "اجتماع"},
+      {"english": "visit", "arabic": "يزور"},
+      {"english": "family", "arabic": "عائلة"},
+      {"english": "trip", "arabic": "رحلة"}
+    ],
+    conversations: [
+      {"text": "A: What are you doing now?"},
+      {"text": "B: I am studying English."},
+      {"text": "A: Do you usually study in the morning?"},
+      {"text": "B: Yes, I usually study before school."}
+    ],
+    questions: {
+      mcq: [
+        {
+          "question": "Listen! The teacher ____ to us now.",
+          "options": ["talks", "is talking", "talked", "talking"],
+          "answer": "is talking",
+          "explanation": "وجود now/Listen! → مضارع مستمر."
+        },
+        {
+          "question": "I ____ breakfast at 7 every day.",
+          "options": ["am having", "have", "has", "had"],
+          "answer": "have",
+          "explanation": "روتين يومي → مضارع بسيط."
+        },
+        {
+          "question": "She ____ her aunt today.",
+          "options": ["visits", "is visiting", "visited", "visit"],
+          "answer": "is visiting",
+          "explanation": "حدث مُخطط/مؤقت اليوم → مستمر."
+        },
+        {
+          "question": "They usually ____ TV after dinner.",
+          "options": ["watch", "are watching", "watched", "watches"],
+          "answer": "watch",
+          "explanation": "Usually → مضارع بسيط + قاعدة الجمع بدون s."
+        },
+        {
+          "question": "We ____ to the club right now.",
+          "options": ["go", "goes", "are going", "went"],
+          "answer": "are going",
+          "explanation": "Right now → مضارع مستمر."
+        }
+      ],
+      true_false: [
+        {
+          "question": "Present Continuous is used with actions happening now.",
+          "answer": true,
+          "explanation": "زي: She is writing now."
+        },
+        {
+          "question": "Signal word 'every day' points to Present Continuous.",
+          "answer": false,
+          "explanation": "'Every day' → مضارع بسيط."
+        },
+        {
+          "question": "We form Present Continuous with am/is/are + verb-ing.",
+          "answer": true,
+          "explanation": "هي البنية الصحيحة."
+        },
+        {
+          "question": "We use 'is' with I in Present Continuous.",
+          "answer": false,
+          "explanation": "مع I نستخدم am."
+        },
+        {
+          "question": "Some stative verbs like 'know' don't usually take -ing.",
+          "answer": true,
+          "explanation": "أفعال حالة لا تأتي غالبًا في المستمر."
+        }
+      ]
+    }
+};
+
+const unit2Lesson3: Omit<Lesson, 'id'> = {
+    unit: 2,
+    lesson: 3,
+    title: "Countable vs Uncountable & Quantifiers",
+    grammar: [
+      {
+        rule: "Countable & Uncountable Nouns",
+        details: {
+          usage: "الاسم المعدود له مفرد وجمع، والغير معدود لا يُجمع.",
+          examples: [
+            "Countable: apple/apples, book/books",
+            "Uncountable: water, milk, rice, sugar"
+          ],
+          notes: [
+            "الأسماء غير المعدودة تأتي بدون 'a/an'.",
+            "بنستخدم much/little مع غير المعدود، و many/few مع المعدود."
+          ]
+        },
+        note: "الأسماء المعدودة يمكن عدها (one book, two books)، أما غير المعدودة فلا يمكن (water, not two waters)."
+      },
+      {
+        rule: "Quantifiers (much/many/some/any/a lot of)",
+        details: {
+          usage: {
+            "much": "مع غير المعدود في النفي والسؤال",
+            "many": "مع المعدود في النفي والسؤال",
+            "some": "في الإثبات/العروض والطلبات",
+            "any": "في النفي والسؤال",
+            "a lot of": "مع المعدود وغير المعدود في الإثبات"
+          },
+          examples: [
+            "How much water do you drink?",
+            "How many books do you have?",
+            "I have some apples.",
+            "I don't have any milk.",
+            "We have a lot of homework."
+          ]
+        },
+        note: "'Some' تأتي في الجمل المثبتة، بينما 'any' تأتي في النفي والاستفهام."
+      }
+    ],
+    vocabulary: [
+      {"english": "rice", "arabic": "أرز"},
+      {"english": "sugar", "arabic": "سكر"},
+      {"english": "bottle", "arabic": "زجاجة"},
+      {"english": "glass", "arabic": "كوب/كأس"},
+      {"english": "loaf", "arabic": "رغيف"},
+      {"english": "piece", "arabic": "قطعة"},
+      {"english": "few", "arabic": "قليل (للمعدود)"},
+      {"english": "little", "arabic": "قليل (لغير المعدود)"},
+      {"english": "many", "arabic": "عديد (للمعدود)"},
+      {"english": "much", "arabic": "كثير (لغير المعدود)"}
+    ],
+    conversations: [
+      {"text": "A: Do we have any rice?"},
+      {"text": "B: Yes, we have a lot of rice but only a few tomatoes."},
+      {"text": "A: How much sugar do we need?"},
+      {"text": "B: Just a little."}
+    ],
+    questions: {
+      mcq: [
+        {
+          "question": "How ____ water do you drink every day?",
+          "options": ["many", "much", "some", "any"],
+          "answer": "much",
+          "explanation": "Water غير معدود → much."
+        },
+        {
+          "question": "We don’t have ____ eggs.",
+          "options": ["some", "any", "much", "little"],
+          "answer": "any",
+          "explanation": "في النفي بنستخدم any."
+        },
+        {
+          "question": "She has ____ friends at school.",
+          "options": ["little", "few", "much", "any"],
+          "answer": "few",
+          "explanation": "friends معدود → few."
+        },
+        {
+          "question": "There is ____ milk in the fridge.",
+          "options": ["a few", "a little", "many", "few"],
+          "answer": "a little",
+          "explanation": "milk غير معدود → a little."
+        },
+        {
+          "question": "We have ____ homework today.",
+          "options": ["a lot of", "many of", "much of", "few of"],
+          "answer": "a lot of",
+          "explanation": "تعمل مع المعدود/غير المعدود في الإثبات."
+        }
+      ],
+      "true_false": [
+        {
+          "question": "Rice is an uncountable noun.",
+          "answer": true,
+          "explanation": "لا يُجمع عادةً."
+        },
+        {
+          "question": "We use 'many' with uncountable nouns.",
+          "answer": false,
+          "explanation": "'Many' مع المعدود، و 'much' مع غير المعدود."
+        },
+        {
+          "question": "We use 'some' in offers/requests.",
+          "answer": true,
+          "explanation": "مثال: Would you like some tea?"
+        },
+        {
+          "question": "Eggs are uncountable.",
+          "answer": false,
+          "explanation": "Eggs معدود."
+        },
+        {
+          "question": "'A little' is used with uncountable nouns.",
+          "answer": true,
+          "explanation": "زي milk/sugar."
+        }
+      ]
+    }
+};
 
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
   { ...unit1Lesson2, id: `unit-${unit1Lesson2.unit}-lesson-${unit1Lesson2.lesson}` },
   { ...unit1Lesson3, id: `unit-${unit1Lesson3.unit}-lesson-${unit1Lesson3.lesson}` },
+  { ...unit2Lesson1, id: `unit-${unit2Lesson1.unit}-lesson-${unit2Lesson1.lesson}` },
+  { ...unit2Lesson2, id: `unit-${unit2Lesson2.unit}-lesson-${unit2Lesson2.lesson}` },
+  { ...unit2Lesson3, id: `unit-${unit2Lesson3.unit}-lesson-${unit2Lesson3.lesson}` },
   // Placeholder lessons for other units to ensure the UI works as expected.
   // In a real application, these would come from a database.
-  { unit: 2, lesson: 1, id: 'unit-2-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 3, lesson: 1, id: 'unit-3-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 4, lesson: 1, id: 'unit-4-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 5, lesson: 1, id: 'unit-5-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
