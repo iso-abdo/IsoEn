@@ -13,27 +13,30 @@ export default function FinalExamPage() {
   const params = useParams();
   const id = params.id as string;
   const [examQuestions, setExamQuestions] = useState<CombinedQuestion[]>([]);
+  const [quiz, setQuiz] = useState<any>(null);
 
   useEffect(() => {
     // We shuffle and slice on the client to ensure randomness on each visit
+    // and avoid hydration errors.
     const shuffled = shuffleArray(allQuestions);
-    setExamQuestions(shuffled.slice(0, 40));
-  }, []);
+    const selectedQuestions = shuffled.slice(0, 40);
+    setExamQuestions(selectedQuestions);
+
+    setQuiz({
+        id: `final-exam-${id}`,
+        title: `Final Exam ${id}`,
+        questions: selectedQuestions,
+    });
+  }, [id]);
 
 
-  if (examQuestions.length === 0) {
+  if (!quiz) {
     return (
         <div className="container mx-auto max-w-3xl px-4 py-12 text-center">
             <p>Loading exam questions...</p>
         </div>
     )
   }
-
-  const quiz = {
-    id: `final-exam-${id}`,
-    title: `Final Exam ${id}`,
-    questions: examQuestions,
-  };
 
   return (
     <div className="container mx-auto max-w-3xl px-4 py-12">
