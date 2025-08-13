@@ -24,14 +24,6 @@ export default function Fancy3DButton({
 }: Fancy3DButtonProps) {
   // pointer-aware parallax
   const ref = useRef<HTMLButtonElement>(null);
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-
-  useEffect(() => {
-    // Preload the audio on component mount for faster playback
-    if (typeof window !== 'undefined') {
-        audioRef.current = new Audio('https://uploads.codesandbox.io/uploads/user/e018dd69-033d-4c33-a864-884d5964a2f2/m-Et-click.mp3');
-    }
-  }, []);
 
   const pointerX = useMotionValue(0);
   const pointerY = useMotionValue(0);
@@ -65,7 +57,6 @@ export default function Fancy3DButton({
   const handleLeave = useCallback(() => { pointerX.set(0); pointerY.set(0); }, [pointerX, pointerY]);
 
   const handleClick = (e: React.MouseEvent<HTMLButtonElement> | React.KeyboardEvent<HTMLButtonElement>) => {
-    audioRef.current?.play().catch(error => console.error("Audio play failed", error));
     onClick(e);
   };
 
