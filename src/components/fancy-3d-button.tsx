@@ -24,6 +24,15 @@ export default function Fancy3DButton({
 }: Fancy3DButtonProps) {
   // pointer-aware parallax
   const ref = useRef<HTMLButtonElement>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    // Preload the audio on component mount for faster playback
+    if (typeof window !== 'undefined') {
+        audioRef.current = new Audio('https://uploads.codesandbox.io/uploads/user/e018dd69-033d-4c33-a864-884d5964a2f2/m-Et-click.mp3');
+    }
+  }, []);
+
   const pointerX = useMotionValue(0);
   const pointerY = useMotionValue(0);
   const rotateX = useTransform(pointerY, [ -50, 50 ], [ 8, -8 ]);
@@ -41,7 +50,7 @@ export default function Fancy3DButton({
     try { mq.addEventListener('change', handler); } catch(e) { (e as any).addListener(handler); }
     return () => { try { mq.removeEventListener('change', handler);} catch(e){ (e as any).removeListener(handler); } };
   }, []);
-
+  
   const handleMove = useCallback((e: React.MouseEvent<HTMLButtonElement>) => {
     if (!ref.current || !supportsPointer) return;
     const rect = ref.current.getBoundingClientRect();
@@ -54,6 +63,12 @@ export default function Fancy3DButton({
   }, [pointerX, pointerY, supportsPointer]);
 
   const handleLeave = useCallback(() => { pointerX.set(0); pointerY.set(0); }, [pointerX, pointerY]);
+
+  const handleClick = (e: React.MouseEvent<HTMLButtonElement> | React.KeyboardEvent<HTMLButtonElement>) => {
+    audioRef.current?.play().catch(error => console.error("Audio play failed", error));
+    onClick(e);
+  };
+
 
   const sizes: Record<string, string> = {
     sm: 'px-3 py-2 text-sm gap-2',
@@ -103,8 +118,8 @@ export default function Fancy3DButton({
       onMouseMove={handleMove}
       onMouseLeave={handleLeave}
       onMouseOut={handleLeave}
-      onClick={onClick}
-      onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onClick(e); } }}
+      onClick={handleClick}
+      onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleClick(e); } }}
       aria-label={ariaLabel || (typeof children === 'string' ? children : 'button')}
       className={`relative inline-flex items-center justify-center select-none rounded-2xl transform-gpu ${sizes[size]} ${className}`}
       style={{
