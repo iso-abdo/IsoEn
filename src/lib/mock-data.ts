@@ -1,4 +1,3 @@
-
 import type { Lesson } from '@/types';
 
 const unit1Lesson1: Omit<Lesson, 'id'> = {
@@ -234,4 +233,11 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
   { ...unit1Lesson2, id: `unit-${unit1Lesson2.unit}-lesson-${unit1Lesson2.lesson}` },
+  // Placeholder lessons for other units to ensure the UI works as expected.
+  // In a real application, these would come from a database.
+  { unit: 2, lesson: 1, id: 'unit-2-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
+  { unit: 3, lesson: 1, id: 'unit-3-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
+  { unit: 4, lesson: 1, id: 'unit-4-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
+  { unit: 5, lesson: 1, id: 'unit-5-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
+  { unit: 6, lesson: 1, id: 'unit-6-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
 ];

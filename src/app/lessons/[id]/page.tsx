@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { BookText, List, MessagesSquare, ArrowRight, CheckCircle } from 'lucide-react';
+import BackButton from '@/components/back-button';
 
 export default function LessonDetailPage({ params }: { params: { id: string } }) {
   const lesson = mockLessons.find((l) => l.id === params.id);
@@ -14,11 +15,20 @@ export default function LessonDetailPage({ params }: { params: { id: string } })
 
   return (
     <div className="container mx-auto px-4 py-12">
-      <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
-          {lesson.title}
-        </h1>
-        <p className="mt-2 text-2xl text-muted-foreground">Unit {lesson.unit}</p>
+      <div className="relative text-center mb-12">
+        <div className="absolute top-1/2 -translate-y-1/2 left-0">
+          <Link href={`/lessons/unit/${lesson.unit}`}>
+            <Button variant="outline" size="icon" aria-label="Go back to lessons list">
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </Link>
+        </div>
+        <div>
+            <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl font-headline">
+            {lesson.title}
+            </h1>
+            <p className="mt-2 text-2xl text-muted-foreground">Unit {lesson.unit}</p>
+        </div>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
