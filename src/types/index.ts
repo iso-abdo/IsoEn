@@ -78,3 +78,14 @@ export interface QuestionBank {
   true_false: QBTrueFalseQuestion[];
   fill_blank: QBFillBlankQuestion[];
 }
+
+// Gamification types
+export interface UserData {
+    totalPoints: number;
+    lessonsCompleted: string[];
+    quizzesCompleted: string[];
+    examsCompleted: string[];
+    questionBankCorrectAnswers: {
+        [key in keyof QuestionBank]: number[];
+    };
+}

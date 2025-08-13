@@ -9,6 +9,7 @@ import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
 import { CheckCircle, XCircle } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { useGamification } from '@/hooks/use-gamification';
 
 type Question = QBMCQQuestion | QBTrueFalseQuestion | QBFillBlankQuestion;
 
@@ -20,13 +21,20 @@ interface QuestionBankClientProps {
 export default function QuestionBankClient({ questions, type }: QuestionBankClientProps) {
   const [userAnswers, setUserAnswers] = useState<Record<number, string | boolean>>({});
   const [submitted, setSubmitted] = useState<Record<number, boolean>>({});
+  const { addPointsForCorrectAnswer } = useGamification();
 
   const handleAnswerChange = (index: number, value: string | boolean) => {
     setUserAnswers(prev => ({ ...prev, [index]: value }));
   };
 
-  const handleSubmit = (index: number) => {
+  const handleSubmit = (index: number, question: Question) => {
     setSubmitted(prev => ({ ...prev, [index]: true }));
+    const userAnswer = userAnswers[index];
+    const isCorrect = userAnswer?.toString().toLowerCase() === question.answer.toString().toLowerCase();
+
+    if (isCorrect) {
+      addPointsForCorrectAnswer(type, index);
+    }
   };
 
   return (
@@ -87,7 +95,7 @@ export default function QuestionBankClient({ questions, type }: QuestionBankClie
             </CardContent>
             <CardFooter className="flex-col items-stretch gap-4">
               {!isSubmitted ? (
-                 <Button onClick={() => handleSubmit(index)} disabled={userAnswer === undefined || userAnswer === ''}>
+                 <Button onClick={() => handleSubmit(index, q)} disabled={userAnswer === undefined || userAnswer === ''}>
                     Check Answer
                 </Button>
               ) : (

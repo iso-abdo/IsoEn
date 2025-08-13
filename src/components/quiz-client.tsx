@@ -1,7 +1,7 @@
 'use client';
 
 import type { McqQuestion, TrueFalseQuestion } from '@/types';
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
@@ -10,6 +10,7 @@ import { Progress } from '@/components/ui/progress';
 import { CheckCircle, XCircle, RefreshCw, Lightbulb } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Alert, AlertDescription, AlertTitle } from './ui/alert';
+import { useGamification } from '@/hooks/use-gamification';
 
 type CombinedQuestion = (McqQuestion & { type: 'mcq' }) | (TrueFalseQuestion & { type: 'tf' });
 
@@ -25,6 +26,7 @@ export default function QuizClient({ quiz }: QuizClientProps) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [selectedAnswers, setSelectedAnswers] = useState<Record<number, string | boolean>>({});
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const { completeQuiz } = useGamification();
 
   const currentQuestion = quiz.questions[currentQuestionIndex];
   const isLastQuestion = currentQuestionIndex === quiz.questions.length - 1;
@@ -36,6 +38,8 @@ export default function QuizClient({ quiz }: QuizClientProps) {
   };
 
   const handleSubmit = () => {
+    const correctAnswersCount = calculateCorrectAnswers();
+    completeQuiz(quiz.id, correctAnswersCount);
     setIsSubmitted(true);
   };
 
@@ -45,25 +49,27 @@ export default function QuizClient({ quiz }: QuizClientProps) {
     setIsSubmitted(false);
   };
 
-  const calculateScore = () => {
-    let correctAnswers = 0;
+  const calculateCorrectAnswers = () => {
+    let correctCount = 0;
     quiz.questions.forEach((q, index) => {
       const userAnswer = selectedAnswers[index];
-      if (q.type === 'mcq') {
-        if (userAnswer === q.answer) {
-          correctAnswers++;
-        }
-      } else if (q.type === 'tf') {
-        if (userAnswer === q.answer) {
-          correctAnswers++;
-        }
+      if (q.type === 'mcq' && userAnswer === q.answer) {
+        correctCount++;
+      } else if (q.type === 'tf' && userAnswer === q.answer) {
+        correctCount++;
       }
     });
-    return (correctAnswers / quiz.questions.length) * 100;
-  }
+    return correctCount;
+  };
   
+  const score = useMemo(() => {
+    if (!isSubmitted) return 0;
+    const correctAnswers = calculateCorrectAnswers();
+    return (correctAnswers / quiz.questions.length) * 100;
+  }, [isSubmitted, selectedAnswers, quiz.questions]);
+
+
   if (isSubmitted) {
-    const score = calculateScore();
     return (
       <Card>
         <CardHeader className="items-center">
