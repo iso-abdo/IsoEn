@@ -9,6 +9,7 @@ import { McqQuestion, TrueFalseQuestion } from '@/types';
 type CombinedQuestion = (McqQuestion & { type: 'mcq' }) | (TrueFalseQuestion & { type: 'tf' });
 
 export default function FinalExamPage({ params }: { params: { id: string } }) {
+  const { id } = params;
   const [examQuestions, setExamQuestions] = useState<CombinedQuestion[]>([]);
 
   useEffect(() => {
@@ -27,8 +28,8 @@ export default function FinalExamPage({ params }: { params: { id: string } }) {
   }
 
   const exam = {
-    id: `final-exam-${params.id}`,
-    title: `Final Exam ${params.id}`,
+    id: `final-exam-${id}`,
+    title: `Final Exam ${id}`,
     questions: examQuestions,
   };
 
