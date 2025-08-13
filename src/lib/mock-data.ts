@@ -230,9 +230,129 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
     }
 };
 
+const unit1Lesson3: Omit<Lesson, 'id'> = {
+    unit: 1,
+    lesson: 3,
+    title: "At the Tourist Information Office",
+    grammar: [
+        {
+            rule: "There is / There are",
+            details: {
+                "usage": "نستخدمها لوصف وجود أشياء أو أماكن.",
+                "structure": {
+                    "singular": "There is + singular noun",
+                    "plural": "There are + plural noun"
+                },
+                "examples": [
+                    "There is a museum in the city.",
+                    "There are many parks near my house."
+                ],
+            },
+            note: "نستخدم There is مع المفرد. نستخدم There are مع الجمع."
+        },
+        {
+            rule: "How far / How long",
+            details: {
+                "usage": {
+                    "How far": "للسؤال عن المسافة.",
+                    "How long": "للسؤال عن المدة."
+                },
+                "examples": [
+                    "How far is the station from here?",
+                    "How long does it take to get there?"
+                ],
+            },
+            note: "نستخدم 'far' مع الأماكن والمسافة. نستخدم 'long' مع الوقت أو المدة."
+        }
+    ],
+    vocabulary: [
+        {"english": "map", "arabic": "خريطة"},
+        {"english": "brochure", "arabic": "كتيب"},
+        {"english": "guide", "arabic": "مرشد"},
+        {"english": "distance", "arabic": "مسافة"},
+        {"english": "minute", "arabic": "دقيقة"},
+        {"english": "hour", "arabic": "ساعة"},
+        {"english": "walk", "arabic": "يمشي"},
+        {"english": "by bus", "arabic": "بالحافلة"},
+        {"english": "near", "arabic": "بالقرب"},
+        {"english": "far", "arabic": "بعيد"}
+    ],
+    conversations: [
+        {"text": "Excuse me, is there a museum near here?"},
+        {"text": "Yes, there is one next to the park."},
+        {"text": "How far is it from here?"},
+        {"text": "It’s about a 10-minute walk."},
+        {"text": "Do you have a map?"},
+        {"text": "Yes, here you are."}
+    ],
+    questions: {
+        mcq: [
+            {
+                "question": "There ____ a post office near the station.",
+                "options": ["is", "are", "be", "was"],
+                "answer": "is",
+                "explanation": "'There is' is used with singular nouns."
+            },
+            {
+                "question": "There ____ two cinemas in the city centre.",
+                "options": ["is", "are", "be", "was"],
+                "answer": "are",
+                "explanation": "'There are' is used with plural nouns."
+            },
+            {
+                "question": "____ far is the library from here?",
+                "options": ["How", "How far", "How long", "Where"],
+                "answer": "How far",
+                "explanation": "'How far' asks about distance."
+            },
+            {
+                "question": "____ long does it take to walk to the park?",
+                "options": ["How", "How far", "How long", "Where"],
+                "answer": "How long",
+                "explanation": "'How long' asks about time or duration."
+            },
+            {
+                "question": "Which word means 'خريطة'?",
+                "options": ["map", "brochure", "guide", "distance"],
+                "answer": "map",
+                "explanation": "'Map' means a drawing showing the layout of a place."
+            }
+        ],
+        true_false: [
+            {
+                "question": "'There are' is used with singular nouns.",
+                "answer": false,
+                "explanation": "We use 'There is' with singular nouns, 'There are' with plural nouns."
+            },
+            {
+                "question": "'How long' asks about time.",
+                "answer": true,
+                "explanation": "It’s used for duration."
+            },
+            {
+                "question": "A 'brochure' is a large book.",
+                "answer": false,
+                "explanation": "A brochure is a small booklet for giving information."
+            },
+            {
+                "question": "'Far' means قريب.",
+                "answer": false,
+                "explanation": "'Far' means بعيد."
+            },
+            {
+                "question": "'Guide' means مرشد in Arabic.",
+                "answer": true,
+                "explanation": "It refers to a person who shows places to visitors."
+            }
+        ]
+    }
+};
+
+
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
   { ...unit1Lesson2, id: `unit-${unit1Lesson2.unit}-lesson-${unit1Lesson2.lesson}` },
+  { ...unit1Lesson3, id: `unit-${unit1Lesson3.unit}-lesson-${unit1Lesson3.lesson}` },
   // Placeholder lessons for other units to ensure the UI works as expected.
   // In a real application, these would come from a database.
   { unit: 2, lesson: 1, id: 'unit-2-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
