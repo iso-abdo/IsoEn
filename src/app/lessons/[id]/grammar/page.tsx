@@ -1,3 +1,4 @@
+
 'use client';
 import { mockLessons } from '@/lib/mock-data';
 import { notFound, useParams } from 'next/navigation';
@@ -52,7 +53,7 @@ export default function LessonGrammarPage() {
                     <div className="space-y-4">
                       {Object.entries(rule.details).map(([key, value]) => (
                         <div key={key} className="space-y-2">
-                          <h4 className="font-semibold text-primary capitalize">{key}</h4>
+                          <h4 className="font-semibold text-primary capitalize">{key.replace(/_/g, ' ')}</h4>
                           {typeof value === 'string' && <p className="ml-4">{value}</p>}
                           {Array.isArray(value) && (
                             <ul className="ml-4 space-y-1 list-disc list-inside">
@@ -63,7 +64,7 @@ export default function LessonGrammarPage() {
                              <div className="ml-4 space-y-2">
                                {Object.entries(value).map(([subKey, subValue]) => (
                                  <div key={subKey}>
-                                   <span className="font-semibold">{subKey}:</span> {subValue}
+                                   <span className="font-semibold">{subKey}:</span> {subValue as React.ReactNode}
                                  </div>
                                ))}
                              </div>
@@ -73,12 +74,15 @@ export default function LessonGrammarPage() {
                     </div>
                   </div>
                   
-                  <Separator />
-
-                  <div>
-                    <h3 className="font-bold text-lg mb-2">Note</h3>
-                    <p className="font-arabic text-muted-foreground" dir="rtl">{rule.note}</p>
-                  </div>
+                  {rule.note && (
+                    <>
+                      <Separator />
+                      <div>
+                        <h3 className="font-bold text-lg mb-2">Note</h3>
+                        <p className="font-arabic text-muted-foreground" dir="rtl">{rule.note}</p>
+                      </div>
+                    </>
+                  )}
                 </CardContent>
               </AccordionContent>
             </Card>

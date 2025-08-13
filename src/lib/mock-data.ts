@@ -1,3 +1,4 @@
+
 import type { Lesson } from '@/types';
 
 const unit1Lesson1: Omit<Lesson, 'id'> = {
@@ -118,13 +119,13 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
         {
             rule: "Present Simple for Facts",
             details: {
-                usage: "نستخدمه للتعبير عن الحقائق العامة أو العادات.",
-                structure: "Subject + base verb (+ s/es مع he/she/it)",
-                examples: [
+                "usage": "نستخدمه للتعبير عن الحقائق العامة أو العادات.",
+                "structure": "Subject + base verb (+ s/es مع he/she/it)",
+                "examples": [
                     "The museum opens at 9 am.",
                     "We go to school every day."
                 ],
-                notes: [
+                "notes": [
                     "مع he/she/it نضيف s للفعل.",
                     "مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
                 ]
@@ -134,20 +135,20 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
         {
             rule: "Wh- Questions",
             details: {
-                usage: "للسؤال عن تفاصيل معينة",
-                words: {
+                "usage": "للسؤال عن تفاصيل معينة",
+                "words": {
                     "What": "ماذا",
                     "Where": "أين",
                     "When": "متى",
                     "Who": "من",
                     "How": "كيف"
                 },
-                structure: "Wh-word + do/does + subject + base verb?",
-                examples: [
+                "structure": "Wh-word + do/does + subject + base verb?",
+                "examples": [
                     "Where does the bus stop?",
                     "What time do you open?"
                 ],
-                notes: [
+                "notes": [
                     "نستخدم does مع he/she/it.",
                     "نستخدم do مع باقي الضمائر.",
                     "الفعل بعد do/does يكون في صورته الأساسية."
@@ -247,16 +248,16 @@ const unit1Lesson3: Omit<Lesson, 'id'> = {
         {
             rule: "There is / There are",
             details: {
-                usage: "نستخدمها لوصف وجود أشياء أو أماكن.",
-                structure: {
-                    singular: "There is + singular noun",
-                    plural: "There are + plural noun"
+                "usage": "نستخدمها لوصف وجود أشياء أو أماكن.",
+                "structure": {
+                    "singular": "There is + singular noun",
+                    "plural": "There are + plural noun"
                 },
-                examples: [
+                "examples": [
                     "There is a museum in the city.",
                     "There are many parks near my house."
                 ],
-                notes: [
+                "notes": [
                     "نستخدم There is مع المفرد.",
                     "نستخدم There are مع الجمع."
                 ]
@@ -266,15 +267,15 @@ const unit1Lesson3: Omit<Lesson, 'id'> = {
         {
             rule: "How far / How long",
             details: {
-                usage: {
+                "usage": {
                     "How far": "للسؤال عن المسافة.",
                     "How long": "للسؤال عن المدة."
                 },
-                examples: [
+                "examples": [
                     "How far is the station from here?",
                     "How long does it take to get there?"
                 ],
-                notes: [
+                "notes": [
                     "نستخدم 'far' مع الأماكن والمسافة.",
                     "نستخدم 'long' مع الوقت أو المدة."
                 ]
@@ -724,6 +725,339 @@ const unit2Lesson3: Omit<Lesson, 'id'> = {
     }
 };
 
+const unit3Lesson1: Omit<Lesson, 'id'> = {
+  unit: 3,
+  lesson: 1,
+  title: "Past Simple (Regular & Irregular) + Time Expressions",
+  grammar: [
+    {
+      rule: "Past Simple – Affirmative / Negative / Questions",
+      details: {
+        "usage": "بنستخدم الماضي البسيط للأحداث اللي انتهت في وقت محدد في الماضي.",
+        "structures": {
+          "affirmative": "Subject + V2 (past) | played, visited / went, saw",
+          "negative": "Subject + did not (didn't) + base verb | didn't play",
+          "question": "Did + subject + base verb? | Did you visit...?"
+        },
+        "time_expressions": ["yesterday", "last week/month/year", "two days ago", "in 2019"],
+        "notes": [
+          "الأفعال المنتظمة: +ed (play → played).",
+          "أفعال غير منتظمة لها شكل خاص (go → went, see → saw, have → had).",
+          "في النفي/السؤال نرجع الفعل لصورته الأساسية بعد did/didn't."
+        ],
+        "examples": [
+          "I visited Alexandria last summer.",
+          "She didn't go to school yesterday.",
+          "Did they see the pyramids two days ago?"
+        ]
+      },
+      note: "الماضي البسيط للأحداث المنتهية في الماضي."
+    }
+  ],
+  vocabulary: [
+    {"english": "trip", "arabic": "رحلة"},
+    {"english": "station", "arabic": "محطة"},
+    {"english": "ticket office", "arabic": "شباك التذاكر"},
+    {"english": "arrival", "arabic": "وصول"},
+    {"english": "departure", "arabic": "مغادرة"},
+    {"english": "platform", "arabic": "رصيف محطة"},
+    {"english": "luggage", "arabic": "أمتعة"},
+    {"english": "journey", "arabic": "رحلة/مسافة"},
+    {"english": "fare", "arabic": "أجرة/ثمن التذكرة"},
+    {"english": "schedule", "arabic": "جدول مواعيد"}
+  ],
+  conversations: [
+    {"text": "A: Did you travel last weekend?"},
+    {"text": "B: Yes, I went to Luxor and visited the temples."},
+    {"text": "A: How was the trip?"},
+    {"text": "B: It was great. We arrived at 9 am and spent the day sightseeing."}
+  ],
+  questions: {
+    mcq: [
+      {
+        "question": "I ____ my grandparents yesterday.",
+        "options": ["visit", "visited", "visiting", "visits"],
+        "answer": "visited",
+        "explanation": "ماضي بسيط مع yesterday → الفعل في صورة الماضي المنتظمة +ed."
+      },
+      {
+        "question": "She ____ go to the museum last week.",
+        "options": ["didn't", "doesn't", "wasn't", "hasn't"],
+        "answer": "didn't",
+        "explanation": "في النفي بالماضي بنستخدم didn't + الفعل الأساسي."
+      },
+      {
+        "question": "____ you buy the tickets two days ago?",
+        "options": ["Do", "Did", "Are", "Have"],
+        "answer": "Did",
+        "explanation": "سؤال في الماضي → Did + base verb."
+      },
+      {
+        "question": "We ____ the train at 8 o’clock and arrived at 10.",
+        "options": ["take", "takes", "took", "taken"],
+        "answer": "took",
+        "explanation": "الفعل غير المنتظم take في الماضي → took."
+      },
+      {
+        "question": "They ____ the museum because it was closed.",
+        "options": ["didn't visit", "visited not", "don't visit", "weren't visit"],
+        "answer": "didn't visit",
+        "explanation": "نفي الماضي: didn't + base verb."
+      }
+    ],
+    true_false: [
+      {
+        "question": "In Past Simple negative, the verb returns to base form after 'didn't'.",
+        "answer": true,
+        "explanation": "مثال: didn't go / didn't watch."
+      },
+      {
+        "question": "'Went' is the past of 'go'.",
+        "answer": true,
+        "explanation": "فعل غير منتظم."
+      },
+      {
+        "question": "We use 'last' and 'ago' with Present Simple.",
+        "answer": false,
+        "explanation": "بنستخدمها مع الماضي البسيط."
+      },
+      {
+        "question": "In questions with 'Did', the verb takes -ed.",
+        "answer": false,
+        "explanation": "يرجع للفعل الأساسي: Did you see...?"
+      },
+      {
+        "question": "'Visited' is an irregular verb form.",
+        "answer": false,
+        "explanation": "visited فعل منتظم (+ed)."
+      }
+    ]
+  }
+};
+
+const unit3Lesson2: Omit<Lesson, 'id'> = {
+  unit: 3,
+  lesson: 2,
+  title: "Past Continuous & When/While",
+  grammar: [
+    {
+      rule: "Past Continuous (الماضي المستمر)",
+      details: {
+        "usage": "حدث كان مستمرًا في نقطة زمنية بالماضي، أو حدث أطول انقطع بحدث أقصر (ماضي بسيط).",
+        "structure": "Subject + was/were + verb-ing",
+        "signal_words": ["while", "when", "at 7 pm yesterday", "all evening"],
+        "notes": [
+          "was مع I/he/she/it — were مع we/you/they.",
+          "while + Past Continuous (حدث أطول)، when + Past Simple (حدث قاطع)."
+        ],
+        "examples": [
+          "I was waiting at the station at 6 pm.",
+          "They were having dinner when the phone rang.",
+          "While she was reading, her brother watched TV."
+        ]
+      },
+      note: "يُستخدم لوصف حدث كان مستمرًا في الماضي."
+    }
+  ],
+  vocabulary: [
+    {"english": "waiting room", "arabic": "غرفة انتظار"},
+    {"english": "announcement", "arabic": "إعلان/تنويه"},
+    {"english": "delay", "arabic": "تأخير"},
+    {"english": "crowded", "arabic": "مزدحم"},
+    {"english": "platform number", "arabic": "رقم الرصيف"},
+    {"english": "ticket inspector", "arabic": "مفتش التذاكر"},
+    {"english": "miss (a train)", "arabic": "يفوّت (قطار)"},
+    {"english": "catch (a train)", "arabic": "يلحق (قطار)"},
+    {"english": "rain heavily", "arabic": "تمطر بغزارة"},
+    {"english": "suddenly", "arabic": "فجأة"}
+  ],
+  conversations: [
+    {"text": "A: What were you doing at 7 pm yesterday?"},
+    {"text": "B: I was waiting for the bus when it started to rain."},
+    {"text": "A: Did you catch the bus?"},
+    {"text": "B: No, I missed it because it was very crowded."}
+  ],
+  questions: {
+    mcq: [
+      {
+        "question": "I ____ TV when my friend called.",
+        "options": ["watched", "was watching", "am watching", "watch"],
+        "answer": "was watching",
+        "explanation": "حدث مستمر انقطع باتصال: Past Continuous + Past Simple."
+      },
+      {
+        "question": "They ____ football while it ____ heavily.",
+        "options": ["played / rained", "were playing / was raining", "are playing / rains", "play / was raining"],
+        "answer": "were playing / was raining",
+        "explanation": "while + ماضي مستمر. it → was raining."
+      },
+      {
+        "question": "____ you waiting at the platform at 6?",
+        "options": ["Was", "Were", "Did", "Do"],
+        "answer": "Were",
+        "explanation": "مع you في الماضي المستمر نستخدم were."
+      },
+      {
+        "question": "While she ____ the map, I bought the tickets.",
+        "options": ["reads", "read", "was reading", "is reading"],
+        "answer": "was reading",
+        "explanation": "while + ماضي مستمر."
+      },
+      {
+        "question": "The train ____ when we arrived.",
+        "options": ["left", "was leaving", "leaves", "is leaving"],
+        "answer": "was leaving",
+        "explanation": "حدث كان في طور الحدوث عند الوصول."
+      }
+    ],
+    true_false: [
+      {
+        "question": "We use 'was/were + verb-ing' to form Past Continuous.",
+        "answer": true,
+        "explanation": "الصيغة الصحيحة."
+      },
+      {
+        "question": "'When' usually introduces the longer action.",
+        "answer": false,
+        "explanation": "غالبًا while للأطول، when للقاطع/الأقصر."
+      },
+      {
+        "question": "With 'I', we use 'were' in Past Continuous.",
+        "answer": false,
+        "explanation": "مع I نستخدم was."
+      },
+      {
+        "question": "Past Continuous can describe background actions in a story.",
+        "answer": true,
+        "explanation": "يوصف الحالة المستمرة وقت الحدث."
+      },
+      {
+        "question": "We can say: 'I didn't was waiting'.",
+        "answer": false,
+        "explanation": "النفي الصحيح: wasn't/weren't + verb-ing."
+      }
+    ]
+  }
+};
+
+const unit3Lesson3: Omit<Lesson, 'id'> = {
+  unit: 3,
+  lesson: 3,
+  title: "Sequencers & Prepositions of Time",
+  grammar: [
+    {
+      rule: "Sequencers (first, then, after that, finally)",
+      details: {
+        "usage": "لترتيب الأحداث في حكي أو تعليمات.",
+        "examples": [
+          "First, buy the tickets. Then, go to platform 3. After that, wait for the announcement. Finally, get on the train."
+        ],
+        "notes": [
+          "مفيدة في كتابة الإرشادات والقصص القصيرة.",
+          "ممكن نستخدم الماضي البسيط لسرد الأحداث المتتابعة."
+        ]
+      },
+      note: "تستخدم لترتيب الأحداث في قصة أو تعليمات."
+    },
+    {
+      rule: "Prepositions of Time (in / on / at)",
+      details: {
+        "in": "شهور/سنوات/فترات طويلة: in 2020, in July, in the morning",
+        "on": "أيام/تواريخ: on Monday, on 5th May",
+        "at": "أوقات محددة/الظهيرة/الليل: at 6 o’clock, at noon, at night",
+        "notes": [
+          "استثناءات: at the weekend (بعض اللهجات on the weekend), in the afternoon."
+        ],
+        "examples": [
+          "The train leaves at 7:30.",
+          "We travelled in August.",
+          "Our trip was on Friday."
+        ]
+      },
+      note: " حروف الجر للوقت."
+    }
+  ],
+  vocabulary: [
+    {"english": "first", "arabic": "أولًا"},
+    {"english": "then", "arabic": "ثم"},
+    {"english": "after that", "arabic": "بعد ذلك"},
+    {"english": "finally", "arabic": "أخيرًا"},
+    {"english": "noon", "arabic": "الظهيرة"},
+    {"english": "midnight", "arabic": "منتصف الليل"},
+    {"english": "weekend", "arabic": "عطلة نهاية الأسبوع"},
+    {"english": "timetable", "arabic": "جدول مواعيد"},
+    {"english": "route", "arabic": "مسار/طريق"},
+    {"english": "reservation", "arabic": "حجز"}
+  ],
+  conversations: [
+    {"text": "A: When does the train to Aswan leave?"},
+    {"text": "B: It leaves at 7:30. First, go to platform 4, then wait for the announcement."},
+    {"text": "A: Thanks! I’ll make a reservation now."},
+    {"text": "B: You’re welcome."}
+  ],
+  questions: {
+    mcq: [
+      {
+        "question": "____, check the timetable. ____, buy your ticket.",
+        "options": ["Finally / Then", "First / Then", "Then / First", "After that / First"],
+        "answer": "First / Then",
+        "explanation": "الترتيب المنطقي: First ثم Then."
+      },
+      {
+        "question": "We travelled ____ July and returned ____ Monday.",
+        "options": ["on / at", "in / on", "at / in", "on / in"],
+        "answer": "in / on",
+        "explanation": "in + الشهور، on + الأيام."
+      },
+      {
+        "question": "The bus arrives ____ 9 pm.",
+        "options": ["in", "on", "at", "to"],
+        "answer": "at",
+        "explanation": "at + الوقت المحدد."
+      },
+      {
+        "question": "____, we got on the train; ____, we found our seats.",
+        "options": ["After that / First", "First / Then", "Finally / Then", "Then / Finally"],
+        "answer": "First / Then",
+        "explanation": "سرد أحداث متتابعة."
+      },
+      {
+        "question": "We stayed at the hotel ____ the weekend.",
+        "options": ["on", "in", "at", "to"],
+        "answer": "at",
+        "explanation": "شائع: at the weekend (لهجات أخرى on)."
+      }
+    ],
+    true_false: [
+      {
+        "question": "Use 'in' with months and years.",
+        "answer": true,
+        "explanation": "in July / in 2024."
+      },
+      {
+        "question": "Use 'on' with times like 7 o’clock.",
+        "answer": false,
+        "explanation": "نستخدم at مع الوقت."
+      },
+      {
+        "question": "Sequencers help to order events.",
+        "answer": true,
+        "explanation": "first / then / after that / finally."
+      },
+      {
+        "question": "'At midnight' is correct.",
+        "answer": true,
+        "explanation": "تعبير وقت محدد."
+      },
+      {
+        "question": "We say 'on the weekend' only.",
+        "answer": false,
+        "explanation": "في الإنجليزية البريطانية: at the weekend."
+      }
+    ]
+  }
+};
+
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
   { ...unit1Lesson2, id: `unit-${unit1Lesson2.unit}-lesson-${unit1Lesson2.lesson}` },
@@ -731,9 +1065,11 @@ export const mockLessons: Lesson[] = [
   { ...unit2Lesson1, id: `unit-${unit2Lesson1.unit}-lesson-${unit2Lesson1.lesson}` },
   { ...unit2Lesson2, id: `unit-${unit2Lesson2.unit}-lesson-${unit2Lesson2.lesson}` },
   { ...unit2Lesson3, id: `unit-${unit2Lesson3.unit}-lesson-${unit2Lesson3.lesson}` },
+  { ...unit3Lesson1, id: `unit-${unit3Lesson1.unit}-lesson-${unit3Lesson1.lesson}` },
+  { ...unit3Lesson2, id: `unit-${unit3Lesson2.unit}-lesson-${unit3Lesson2.lesson}` },
+  { ...unit3Lesson3, id: `unit-${unit3Lesson3.unit}-lesson-${unit3Lesson3.lesson}` },
   // Placeholder lessons for other units to ensure the UI works as expected.
   // In a real application, these would come from a database.
-  { unit: 3, lesson: 1, id: 'unit-3-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 4, lesson: 1, id: 'unit-4-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 5, lesson: 1, id: 'unit-5-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 6, lesson: 1, id: 'unit-6-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
