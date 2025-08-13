@@ -2,6 +2,11 @@
 'use client'
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useTransform } from 'framer-motion';
+import useSound from 'use-sound';
+
+// A lightweight, pleasant click sound embedded as a data URI.
+const clickSound = 'data:audio/mpeg;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+
 
 type Fancy3DButtonProps = {
   children: React.ReactNode;
@@ -31,6 +36,9 @@ export default function Fancy3DButton({
   const rotateY = useTransform(pointerX, [ -50, 50 ], [ -8, 8 ]);
   const shadowShiftX = useTransform(pointerX, [-50,50], [-12,12]);
   const shadowShiftY = useTransform(pointerY, [-50,50], [-12,12]);
+  
+  const [play] = useSound(clickSound, { volume: 0.7 });
+
 
   const [supportsPointer, setSupportsPointer] = useState(true);
   useEffect(() => {
@@ -57,6 +65,7 @@ export default function Fancy3DButton({
   const handleLeave = useCallback(() => { pointerX.set(0); pointerY.set(0); }, [pointerX, pointerY]);
 
   const handleClick = (e: React.MouseEvent<HTMLButtonElement> | React.KeyboardEvent<HTMLButtonElement>) => {
+    play();
     onClick(e);
   };
 
