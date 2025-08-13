@@ -124,10 +124,6 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
                 "examples": [
                     "The museum opens at 9 am.",
                     "We go to school every day."
-                ],
-                "notes": [
-                    "مع he/she/it نضيف s للفعل.",
-                    "مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
                 ]
             },
              note: "مع he/she/it نضيف s للفعل. مع باقي الضمائر نستخدم الفعل في صورته الأساسية."
@@ -147,11 +143,6 @@ const unit1Lesson2: Omit<Lesson, 'id'> = {
                 "examples": [
                     "Where does the bus stop?",
                     "What time do you open?"
-                ],
-                "notes": [
-                    "نستخدم does مع he/she/it.",
-                    "نستخدم do مع باقي الضمائر.",
-                    "الفعل بعد do/does يكون في صورته الأساسية."
                 ]
             },
             note: "نستخدم does مع he/she/it. نستخدم do مع باقي الضمائر. الفعل بعد do/does يكون في صورته الأساسية."
@@ -256,10 +247,6 @@ const unit1Lesson3: Omit<Lesson, 'id'> = {
                 "examples": [
                     "There is a museum in the city.",
                     "There are many parks near my house."
-                ],
-                "notes": [
-                    "نستخدم There is مع المفرد.",
-                    "نستخدم There are مع الجمع."
                 ]
             },
             note: "نستخدم There is مع المفرد. نستخدم There are مع الجمع."
@@ -274,10 +261,6 @@ const unit1Lesson3: Omit<Lesson, 'id'> = {
                 "examples": [
                     "How far is the station from here?",
                     "How long does it take to get there?"
-                ],
-                "notes": [
-                    "نستخدم 'far' مع الأماكن والمسافة.",
-                    "نستخدم 'long' مع الوقت أو المدة."
                 ]
             },
             note: "نستخدم 'far' مع الأماكن والمسافة. نستخدم 'long' مع الوقت أو المدة."
@@ -380,10 +363,6 @@ const unit2Lesson1: Omit<Lesson, 'id'> = {
             "I usually have breakfast at 7.",
             "She is often late.",
             "They never watch TV in the morning."
-          ],
-          notes: [
-            "النسبة التقريبية: always 100% — never 0%.",
-            "بعد فعل to be (am/is/are) بنحط الظرف بعده: She is usually early."
           ]
         },
         note: "تأتي هذه الظروف عادة قبل الفعل الرئيسي (مثل 'eat', 'go') ولكن بعد فعل 'to be' (am, is, are)."
@@ -396,10 +375,6 @@ const unit2Lesson1: Omit<Lesson, 'id'> = {
           examples: [
             "He goes to school by bus.",
             "We play football on Fridays."
-          ],
-          notes: [
-            "في السؤال: Do/Does + subject + base verb?",
-            "في النفي: don't/doesn't + base verb."
           ]
         },
         note: "نضيف 's' للفعل مع 'he', 'she', 'it'."
@@ -499,10 +474,6 @@ const unit2Lesson2: Omit<Lesson, 'id'> = {
           examples: [
             "She is doing her homework now.",
             "They are playing in the park."
-          ],
-          notes: [
-            "مع now / at the moment / currently.",
-            "أفعال لا تأتي غالبًا في المستمر: know, like, want, need (أفعال الحالة)."
           ]
         },
         note: "يُستخدم للتعبير عن حدث يقع الآن أو خطط مستقبلية قريبة."
@@ -615,10 +586,6 @@ const unit2Lesson3: Omit<Lesson, 'id'> = {
           examples: [
             "Countable: apple/apples, book/books",
             "Uncountable: water, milk, rice, sugar"
-          ],
-          notes: [
-            "الأسماء غير المعدودة تأتي بدون 'a/an'.",
-            "بنستخدم much/little مع غير المعدود، و many/few مع المعدود."
           ]
         },
         note: "الأسماء المعدودة يمكن عدها (one book, two books)، أما غير المعدودة فلا يمكن (water, not two waters)."
@@ -740,11 +707,6 @@ const unit3Lesson1: Omit<Lesson, 'id'> = {
           "question": "Did + subject + base verb? | Did you visit...?"
         },
         "time_expressions": ["yesterday", "last week/month/year", "two days ago", "in 2019"],
-        "notes": [
-          "الأفعال المنتظمة: +ed (play → played).",
-          "أفعال غير منتظمة لها شكل خاص (go → went, see → saw, have → had).",
-          "في النفي/السؤال نرجع الفعل لصورته الأساسية بعد did/didn't."
-        ],
         "examples": [
           "I visited Alexandria last summer.",
           "She didn't go to school yesterday.",
@@ -846,10 +808,6 @@ const unit3Lesson2: Omit<Lesson, 'id'> = {
         "usage": "حدث كان مستمرًا في نقطة زمنية بالماضي، أو حدث أطول انقطع بحدث أقصر (ماضي بسيط).",
         "structure": "Subject + was/were + verb-ing",
         "signal_words": ["while", "when", "at 7 pm yesterday", "all evening"],
-        "notes": [
-          "was مع I/he/she/it — were مع we/you/they.",
-          "while + Past Continuous (حدث أطول)، when + Past Simple (حدث قاطع)."
-        ],
         "examples": [
           "I was waiting at the station at 6 pm.",
           "They were having dinner when the phone rang.",
@@ -951,10 +909,6 @@ const unit3Lesson3: Omit<Lesson, 'id'> = {
         "usage": "لترتيب الأحداث في حكي أو تعليمات.",
         "examples": [
           "First, buy the tickets. Then, go to platform 3. After that, wait for the announcement. Finally, get on the train."
-        ],
-        "notes": [
-          "مفيدة في كتابة الإرشادات والقصص القصيرة.",
-          "ممكن نستخدم الماضي البسيط لسرد الأحداث المتتابعة."
         ]
       },
       note: "تستخدم لترتيب الأحداث في قصة أو تعليمات."
@@ -965,9 +919,6 @@ const unit3Lesson3: Omit<Lesson, 'id'> = {
         "in": "شهور/سنوات/فترات طويلة: in 2020, in July, in the morning",
         "on": "أيام/تواريخ: on Monday, on 5th May",
         "at": "أوقات محددة/الظهيرة/الليل: at 6 o’clock, at noon, at night",
-        "notes": [
-          "استثناءات: at the weekend (بعض اللهجات on the weekend), in the afternoon."
-        ],
         "examples": [
           "The train leaves at 7:30.",
           "We travelled in August.",
@@ -1071,10 +1022,6 @@ const unit4Lesson1: Omit<Lesson, 'id'> = {
             "examples": [
               "I am going to visit my uncle this weekend.",
               "Look at the clouds! It is going to rain."
-            ],
-            "notes": [
-              "am مع I، is مع he/she/it، are مع we/you/they.",
-              "بعد going to يأتي الفعل في صورته الأساسية."
             ]
           },
           note: "للنوايا والخطط المسبقة."
@@ -1087,10 +1034,6 @@ const unit4Lesson1: Omit<Lesson, 'id'> = {
             "examples": [
               "I will help you with your homework.",
               "I think Egypt will win the match."
-            ],
-            "notes": [
-              "لنفي: will not (won't) + base verb.",
-              "في السؤال: Will + subject + base verb?"
             ]
           },
           note: "للقرارات اللحظية والتنبؤات العامة."
@@ -1197,8 +1140,7 @@ const unit4Lesson2: Omit<Lesson, 'id'> = {
             "examples": [
               "You should drink more water.",
               "You shouldn't eat too much sugar."
-            ],
-            "notes": ["بعد should يأتي الفعل الأساسي بدون to."]
+            ]
           },
           note: "للنصيحة والاقتراح."
         },
@@ -1209,8 +1151,7 @@ const unit4Lesson2: Omit<Lesson, 'id'> = {
             "examples": [
               "You must wear a seat belt.",
               "You mustn't use your phone while driving."
-            ],
-            "notes": ["mustn't = ممنوع بشدة."]
+            ]
           },
           note: "للضرورة القوية والمنع الصارم."
         },
@@ -1221,8 +1162,7 @@ const unit4Lesson2: Omit<Lesson, 'id'> = {
             "examples": [
               "We have to wear uniforms at school.",
               "You don't have to come early on Friday."
-            ],
-            "notes": ["صيغة الماضي: had to / didn't have to."]
+            ]
           },
           note: "للقواعد الخارجية وغياب الضرورة."
         }
@@ -1318,10 +1258,6 @@ const unit4Lesson3: Omit<Lesson, 'id'> = {
           details: {
             "comparative": "adj + -er + than (taller than, faster than)",
             "superlative": "the + adj + -est (the tallest, the fastest)",
-            "notes": [
-              "عند انتهاء الصفة بحرف ساكن بعد vowel واحد غالبًا نُضَعِّف الحرف: big → bigger → the biggest.",
-              "صفة منتهية بـ y: happy → happier → the happiest."
-            ],
             "examples": [
               "My bike is faster than yours.",
               "Ali is the tallest in the class."
@@ -1433,6 +1369,133 @@ const unit4Lesson3: Omit<Lesson, 'id'> = {
       }
 };
 
+const unit5Lesson1: Omit<Lesson, 'id'> = {
+    unit: 5,
+    lesson: 1,
+    title: "Fruits and Vegetables",
+    grammar: [
+        {
+            rule: "Countable and Uncountable Nouns",
+            details: {
+                "Explanation": "Countable nouns are things we can count (apples, bananas). Uncountable nouns are things we cannot count (rice, milk).",
+                "Structure (Countable)": "many / a few + plural noun",
+                "Structure (Uncountable)": "much / a little + uncountable noun",
+                "Examples": [
+                    "I bought many apples.",
+                    "We need a little sugar."
+                ]
+            },
+            note: "الأسماء المعدودة هي أشياء يمكن عدها. الأسماء غير المعدودة هي أشياء لا يمكن عدها."
+        }
+    ],
+    vocabulary: [
+        { "english": "apple", "arabic": "تفاح" },
+        { "english": "banana", "arabic": "موز" },
+        { "english": "tomato", "arabic": "طماطم" },
+        { "english": "cucumber", "arabic": "خيار" },
+        { "english": "potato", "arabic": "بطاطس" },
+        { "english": "rice", "arabic": "أرز" },
+        { "english": "milk", "arabic": "حليب" },
+        { "english": "sugar", "arabic": "سكر" }
+    ],
+    conversations: [
+        { "text": "How much sugar do you want?" },
+        { "text": "Just a little, please." }
+    ],
+    questions: {
+        mcq: [
+            { "question": "I have ____ oranges in the basket.", "options": ["many", "much", "a little", "some"], "answer": "many", "explanation": "Oranges are countable, so we use 'many'." },
+            { "question": "We need ____ water for the tea.", "options": ["a few", "many", "a little", "some"], "answer": "a little", "explanation": "Water is uncountable, so we use 'a little'." }
+        ],
+        true_false: []
+    }
+};
+
+const unit5Lesson2: Omit<Lesson, 'id'> = {
+    unit: 5,
+    lesson: 2,
+    title: "Asking Prices",
+    grammar: [
+        {
+            rule: "How much / How many",
+            details: {
+                "Explanation": "'How much' is used with uncountable nouns, and 'How many' is used with countable nouns.",
+                "Structure (Uncountable)": "How much + uncountable noun + verb?",
+                "Structure (Countable)": "How many + plural noun + verb?",
+                "Examples": [
+                    "How much rice do we need?",
+                    "How many eggs are there?"
+                ]
+            },
+            note: "نستخدم 'How much' مع الأسماء غير المعدودة، و'How many' مع الأسماء المعدودة."
+        }
+    ],
+    vocabulary: [
+        { "english": "price", "arabic": "سعر" },
+        { "english": "cost", "arabic": "تكلفة" },
+        { "english": "cheap", "arabic": "رخيص" },
+        { "english": "expensive", "arabic": "غالي" },
+        { "english": "bargain", "arabic": "صفقة" },
+        { "english": "money", "arabic": "مال" },
+        { "english": "coin", "arabic": "عملة معدنية" },
+        { "english": "note", "arabic": "ورقة نقدية" }
+    ],
+    conversations: [
+        { "text": "How much does this cost?" },
+        { "text": "It costs ten pounds." }
+    ],
+    questions: {
+        mcq: [
+            { "question": "____ bread do you need?", "options": ["How many", "How much"], "answer": "How much", "explanation": "Bread is typically treated as uncountable." },
+            { "question": "____ apples are in the basket?", "options": ["How many", "How much"], "answer": "How many", "explanation": "Apples are countable." }
+        ],
+        true_false: []
+    }
+};
+
+const unit5Lesson3: Omit<Lesson, 'id'> = {
+    unit: 5,
+    lesson: 3,
+    title: "Buying and Selling",
+    grammar: [
+        {
+            rule: "There is / There are",
+            details: {
+                "Explanation": "'There is' is used with singular countable and uncountable nouns. 'There are' is used with plural countable nouns.",
+                "Structure (Singular/Uncountable)": "There is + noun",
+                "Structure (Plural)": "There are + plural noun",
+                "Examples": [
+                    "There is a shop near my house.",
+                    "There are many people in the market."
+                ]
+            },
+            note: "نستخدم 'There is' مع الأسماء المفردة وغير المعدودة. نستخدم 'There are' مع الأسماء الجمع المعدودة."
+        }
+    ],
+    vocabulary: [
+        { "english": "shop", "arabic": "متجر" },
+        { "english": "customer", "arabic": "زبون" },
+        { "english": "seller", "arabic": "بائع" },
+        { "english": "cashier", "arabic": "أمين الصندوق" },
+        { "english": "product", "arabic": "منتج" },
+        { "english": "market", "arabic": "سوق" },
+        { "english": "basket", "arabic": "سلة" },
+        { "english": "bag", "arabic": "حقيبة" }
+    ],
+    conversations: [
+        { "text": "There are many shops in the market." },
+        { "text": "There is a new bakery on the corner." }
+    ],
+    questions: {
+        mcq: [
+            { "question": "____ a new shop in town.", "options": ["There is", "There are"], "answer": "There is", "explanation": "'A new shop' is singular, so we use 'There is'." },
+            { "question": "____ many shops in this street.", "options": ["There is", "There are"], "answer": "There are", "explanation": "'Many shops' is plural, so we use 'There are'." }
+        ],
+        "true_false": []
+    }
+};
+
+
 export const mockLessons: Lesson[] = [
   { ...unit1Lesson1, id: `unit-${unit1Lesson1.unit}-lesson-${unit1Lesson1.lesson}` },
   { ...unit1Lesson2, id: `unit-${unit1Lesson2.unit}-lesson-${unit1Lesson2.lesson}` },
@@ -1446,9 +1509,11 @@ export const mockLessons: Lesson[] = [
   { ...unit4Lesson1, id: `unit-${unit4Lesson1.unit}-lesson-${unit4Lesson1.lesson}` },
   { ...unit4Lesson2, id: `unit-${unit4Lesson2.unit}-lesson-${unit4Lesson2.lesson}` },
   { ...unit4Lesson3, id: `unit-${unit4Lesson3.unit}-lesson-${unit4Lesson3.lesson}` },
+  { ...unit5Lesson1, id: `unit-${unit5Lesson1.unit}-lesson-${unit5Lesson1.lesson}` },
+  { ...unit5Lesson2, id: `unit-${unit5Lesson2.unit}-lesson-${unit5Lesson2.lesson}` },
+  { ...unit5Lesson3, id: `unit-${unit5Lesson3.unit}-lesson-${unit5Lesson3.lesson}` },
   // Placeholder lessons for other units to ensure the UI works as expected.
   // In a real application, these would come from a database.
-  { unit: 5, lesson: 1, id: 'unit-5-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
   { unit: 6, lesson: 1, id: 'unit-6-lesson-1', title: 'Placeholder Lesson', grammar: [], vocabulary: [], conversations: [], questions: { mcq: [], true_false: [] } },
 ];
 
