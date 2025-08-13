@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { BookOpen, CheckCircle, BookMarked, HelpCircle } from 'lucide-react';
+import { BookOpen, CheckCircle, BookMarked, HelpCircle, ClipboardCheck } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2">
+      <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
         <Card className="hover:shadow-lg transition-shadow duration-300">
           <CardHeader className="flex flex-row items-center gap-4">
             <BookOpen className="w-10 h-10 text-primary" />
@@ -92,6 +92,26 @@ export default function Home() {
             </p>
             <Button asChild className="w-full md:w-auto">
               <Link href="/question-bank">Go to Question Bank</Link>
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card className="hover:shadow-lg transition-shadow duration-300 col-span-1 md:col-span-2 lg:col-span-3">
+          <CardHeader className="flex flex-row items-center gap-4">
+            <ClipboardCheck className="w-10 h-10 text-primary" />
+            <div>
+              <CardTitle className="text-2xl font-headline">Final Exams</CardTitle>
+              <CardDescription>
+                Test your knowledge with comprehensive final exams.
+              </CardDescription>
+            </div>
+          </CardHeader>
+          <CardContent>
+            <p className="mb-4 text-muted-foreground">
+              Prepare for your finals with a series of exams covering all the material from the first term. Each exam contains 40 random questions.
+            </p>
+            <Button asChild className="w-full md:w-auto">
+              <Link href="/final-exams">Go to Final Exams</Link>
             </Button>
           </CardContent>
         </Card>

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { BookOpen, CheckCircle, GraduationCap, BookMarked, HelpCircle } from 'lucide-react';
+import { BookOpen, CheckCircle, GraduationCap, BookMarked, HelpCircle, ClipboardCheck } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { ThemeToggle } from './theme-toggle';
@@ -11,6 +11,7 @@ const navLinks = [
   { href: '/quizzes', label: 'Quizzes', icon: CheckCircle },
   { href: '/dictionary', label: 'Dictionary', icon: BookMarked },
   { href: '/question-bank', label: 'Question Bank', icon: HelpCircle },
+  { href: '/final-exams', label: 'Final Exams', icon: ClipboardCheck },
 ];
 
 export default function Header() {
