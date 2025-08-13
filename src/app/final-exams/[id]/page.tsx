@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
+import { useParams } from 'next/navigation';
 import { allQuestions, shuffleArray } from '@/lib/all-questions';
 import QuizClient from '@/components/quiz-client';
 import { Card, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -8,8 +9,9 @@ import { McqQuestion, TrueFalseQuestion } from '@/types';
 
 type CombinedQuestion = (McqQuestion & { type: 'mcq' }) | (TrueFalseQuestion & { type: 'tf' });
 
-export default function FinalExamPage({ params }: { params: { id: string } }) {
-  const { id } = params;
+export default function FinalExamPage() {
+  const params = useParams();
+  const id = params.id as string;
   const [examQuestions, setExamQuestions] = useState<CombinedQuestion[]>([]);
 
   useEffect(() => {
@@ -46,7 +48,7 @@ export default function FinalExamPage({ params }: { params: { id: string } }) {
           <CardDescription className="text-xl">First Term Assessment</CardDescription>
         </CardHeader>
       </Card>
-      <QuizClient quiz={exam} />
+      <QuizClient quiz={quiz} />
     </div>
   );
 }
