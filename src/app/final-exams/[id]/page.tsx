@@ -15,7 +15,7 @@ export default function FinalExamPage({ params }: { params: { id: string } }) {
     // We shuffle and slice on the client to ensure randomness on each visit
     const shuffled = shuffleArray(allQuestions);
     setExamQuestions(shuffled.slice(0, 40));
-  }, [params.id]);
+  }, []);
 
 
   if (examQuestions.length === 0) {
