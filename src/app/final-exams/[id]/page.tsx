@@ -29,7 +29,7 @@ export default function FinalExamPage() {
     )
   }
 
-  const exam = {
+  const quiz = {
     id: `final-exam-${id}`,
     title: `Final Exam ${id}`,
     questions: examQuestions,
@@ -43,7 +43,7 @@ export default function FinalExamPage() {
                 <BackButton />
             </div>
           <CardTitle className="text-3xl font-bold tracking-tight text-primary sm:text-4xl font-headline">
-            {exam.title}
+            {quiz.title}
           </CardTitle>
           <CardDescription className="text-xl">First Term Assessment</CardDescription>
         </CardHeader>
