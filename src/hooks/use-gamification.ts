@@ -18,6 +18,7 @@ const initialData: UserData = {
 };
 
 const POINTS = {
+  LESSON_COMPLETION: 10,
   CORRECT_QUIZ_ANSWER: 2,
   CORRECT_QB_ANSWER: 2,
   QUIZ_COMPLETION: 20,
@@ -79,21 +80,31 @@ export function useGamification() {
       
       let pointsToAdd = 0;
       const isExam = quizId.startsWith('final-exam');
+      const isLessonQuiz = quizId.startsWith('unit-');
 
       // Add points for correct answers
       pointsToAdd += correctAnswersCount * POINTS.CORRECT_QUIZ_ANSWER;
 
-      // Add points for completion
+      // Add points for quiz/exam completion
       pointsToAdd += isExam ? POINTS.EXAM_COMPLETION : POINTS.QUIZ_COMPLETION;
 
       const newQuizzesCompleted = [...prev.quizzesCompleted, quizId];
       const newExamsCompleted = isExam ? [...prev.examsCompleted, quizId] : prev.examsCompleted;
+      let newLessonsCompleted = prev.lessonsCompleted;
+
+      // Add points for lesson completion if it's a lesson quiz and not completed before
+      if (isLessonQuiz && !prev.lessonsCompleted.includes(quizId)) {
+          pointsToAdd += POINTS.LESSON_COMPLETION;
+          newLessonsCompleted = [...prev.lessonsCompleted, quizId];
+      }
+
 
       const newData: UserData = {
         ...prev,
         totalPoints: prev.totalPoints + pointsToAdd,
         quizzesCompleted: newQuizzesCompleted,
         examsCompleted: newExamsCompleted,
+        lessonsCompleted: newLessonsCompleted,
       };
       
       saveData(newData);
