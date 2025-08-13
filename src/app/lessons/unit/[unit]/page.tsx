@@ -2,10 +2,12 @@ import { mockLessons } from '@/lib/mock-data';
 import { notFound } from 'next/navigation';
 import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import type { Lesson } from '@/types';
 import BackButton from '@/components/back-button';
+import Fancy3DButton from '@/components/fancy-3d-button';
+
+const buttonVariants = ['primary', 'accent', 'sky', 'orange', 'ghost', 'primary'] as const;
 
 export default function UnitPage({ params }: { params: { unit: string } }) {
   const unitNumber = parseInt(params.unit, 10);
@@ -14,6 +16,8 @@ export default function UnitPage({ params }: { params: { unit: string } }) {
   if (isNaN(unitNumber) || unitNumber < 1 || unitNumber > 6) {
     notFound();
   }
+
+  const unitColor = buttonVariants[(unitNumber - 1) % buttonVariants.length];
 
   return (
     <div className="container mx-auto px-4 py-12">
@@ -39,12 +43,12 @@ export default function UnitPage({ params }: { params: { unit: string } }) {
                 <CardTitle className="text-xl font-headline">Lesson {lesson.lesson}: {lesson.title}</CardTitle>
                 <CardDescription className="text-lg">Unit {lesson.unit}</CardDescription>
               </CardHeader>
-              <CardFooter className="mt-auto">
-                <Button asChild className="w-full">
-                  <Link href={`/lessons/${lesson.id}`}>
-                    Start Lesson <ArrowRight className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
+              <CardFooter className="mt-auto flex justify-center">
+                <Link href={`/lessons/${lesson.id}`}>
+                    <Fancy3DButton variant={unitColor} size="md" icon={<ArrowRight />}>
+                        Start Lesson
+                    </Fancy3DButton>
+                </Link>
               </CardFooter>
             </Card>
           ))}

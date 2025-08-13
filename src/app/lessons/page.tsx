@@ -5,6 +5,8 @@ import { ArrowRight, BookCopy } from 'lucide-react';
 import Fancy3DButton from '@/components/fancy-3d-button';
 
 const units = Array.from({ length: 6 }, (_, i) => i + 1);
+const buttonVariants = ['primary', 'accent', 'sky', 'orange', 'ghost', 'primary'] as const;
+
 
 export default function LessonsPage() {
   return (
@@ -19,7 +21,7 @@ export default function LessonsPage() {
       </div>
 
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {units.map((unit) => (
+        {units.map((unit, index) => (
           <Card key={unit} className="flex flex-col hover:shadow-lg transition-shadow duration-300">
              <CardHeader className="flex-row items-center gap-4">
                <BookCopy className="w-10 h-10 text-primary" />
@@ -32,7 +34,7 @@ export default function LessonsPage() {
             </CardHeader>
             <CardFooter className="mt-auto flex justify-center">
                 <Link href={`/lessons/unit/${unit}`}>
-                    <Fancy3DButton variant="primary" size="md" icon={<ArrowRight />}>
+                    <Fancy3DButton variant={buttonVariants[index % buttonVariants.length]} size="md" icon={<ArrowRight />}>
                         View Lessons
                     </Fancy3DButton>
                 </Link>
